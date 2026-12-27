@@ -53,6 +53,8 @@ def main():
                                                  int(strong_summer["n_strong"].sum())],
         "dias_calor_verao_por_fase_e_periodo": djf_eras.round(1).to_dict(),
     }
+    previous = OUT / "summary.json"
+    old_energy = json.loads(previous.read_text()).get("energia") if previous.exists() else None
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=float))
 
     charts.oni_history(oni, events, FIG / "01_el_nino_historico.png")
@@ -60,7 +62,7 @@ def main():
     charts.spring_rainy_days(table, FIG / "03_primavera_dias_com_chuva.png")
     charts.heat_by_era(eras, FIG / "04_calor_verao_por_periodo.png")
     charts.trend_vs_elnino(effects, FIG / "05_aquecimento_vs_el_nino.png")
-    energy = build_energy()
+    energy = build_energy() or old_energy  # without the ANEEL download, keep the last published numbers
     if energy:
         summary["energia"] = energy
         (OUT / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=str))
