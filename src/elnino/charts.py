@@ -14,16 +14,22 @@ plt.rcParams.update({
     "axes.spines.right": False, "axes.titleweight": "bold", "axes.titlesize": 14,
     "axes.titlelocation": "left", "figure.dpi": 150, "savefig.bbox": "tight",
 })
-CITY_LABEL = {"Sao Paulo": "São Paulo", "Ribeirao Preto": "Ribeirão Preto",
-              "Sao Jose dos Campos": "São José dos Campos", "Presidente Prudente": "Pres. Prudente",
-              "Campinas": "Campinas", "Santos": "Santos"}
+from . import data as _data
+
+
+def _labels(cities) -> dict:
+    names = _data.labels()
+    return {c: names.get(c, c) for c in cities}
 SOURCE = "Fonte: NOAA CPC (ONI) e reanálise ERA5 via Open-Meteo. github.com/tavarestn/elnino-sao-paulo"
 
 
-def _finish(fig, path: Path, subtitle: str | None = None):
+SOURCE_ENERGY = "Fonte: ANEEL, interrupções nas redes de distribuição; reanálise ERA5 via Open-Meteo. github.com/tavarestn/elnino-sao-paulo"
+
+
+def _finish(fig, path: Path, subtitle: str | None = None, source: str = SOURCE):
     if subtitle:
         fig.text(0.0, -0.02, subtitle, fontsize=9, color="#525252", ha="left", va="top", wrap=True)
-    fig.text(0.0, -0.07 if subtitle else -0.03, SOURCE, fontsize=8, color="#737373", ha="left", va="top")
+    fig.text(0.0, -0.08 if subtitle else -0.03, source, fontsize=8, color="#737373", ha="left", va="top")
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path)
     plt.close(fig)
@@ -50,8 +56,12 @@ def oni_history(oni: pd.DataFrame, events: pd.DataFrame, path: Path):
 
 def spring_rain(table: pd.DataFrame, path: Path, threshold: float = 1.5):
     t = table[table["season"] == "SON"]
-    cities = list(CITY_LABEL)
-    fig, axes = plt.subplots(2, 3, figsize=(12, 6.6), sharex=True)
+    cities = [c for c in _data.cities()["cidade"] if c in set(t["city"])]
+    label = _labels(cities)
+    rows = int(np.ceil(len(cities) / 3))
+    fig, axes = plt.subplots(rows, 3, figsize=(12, 3.3 * rows), sharex=True, squeeze=False)
+    for ax in axes.flat[len(cities):]:
+        ax.set_visible(False)
     for ax, city in zip(axes.flat, cities):
         d = t[t["city"] == city]
         median = d["rain"].median()
@@ -64,8 +74,8 @@ def spring_rain(table: pd.DataFrame, path: Path, threshold: float = 1.5):
                     xytext=(-8, 4), textcoords="offset points", ha="right", fontsize=9, fontweight="bold")
         ax.axhline(median, color="#d4d4d4", lw=0.8, ls="--")
         ax.axvline(threshold, color="#fde2d4", lw=6, zorder=0)
-        ax.set_title(CITY_LABEL[city], fontsize=11)
-    for ax in axes[1]:
+        ax.set_title(label[city], fontsize=11)
+    for ax in axes[-1]:
         ax.set_xlabel("El Niño na primavera (ONI set-nov, °C)")
     for ax in axes[:, 0]:
         ax.set_ylabel("Chuva set-nov (mm)")
@@ -92,7 +102,7 @@ def heat_by_era(eras_df: pd.DataFrame, path: Path):
     ax.set_xticks(x, d.columns)
     ax.set_ylabel("Dias de calor extremo por verão")
     ax.set_title("Hoje, um verão sem El Niño já é mais quente que um verão com El Niño antes de 1989")
-    _finish(fig, path, "Média das 6 cidades. Dia de calor extremo = máxima acima da que só 10% dos dias de verão "
+    _finish(fig, path, f"Média das {eras_df['city'].nunique()} cidades. Dia de calor extremo = máxima acima da que só 10% dos dias de verão "
                        "passavam em 1961-1990, em cada cidade.")
 
 
@@ -100,8 +110,9 @@ def trend_vs_elnino(effects_df: pd.DataFrame, path: Path, oni_strong: float = 2.
     """Compare what 75 years of trend added with what a strong El Niño adds, per city."""
     items = [("DJF", "hot_days", "Dias de calor extremo no verão"),
              ("DJF", "warm_nights", "Noites abafadas no verão")]
-    fig, axes = plt.subplots(1, 2, figsize=(12, 4.6), sharey=True)
-    cities = list(CITY_LABEL)
+    fig, axes = plt.subplots(1, 2, figsize=(12, 2.2 + 0.4 * len(set(effects_df["city"]))), sharey=True)
+    cities = [c for c in _data.cities()["cidade"] if c in set(effects_df["city"])]
+    label = _labels(cities)
     y = np.arange(len(cities))
     for ax, (season, ind, title) in zip(axes, items):
         e = effects_df[(effects_df["season"] == season) & (effects_df["indicator"] == ind)].set_index("city").loc[cities]
@@ -109,7 +120,7 @@ def trend_vs_elnino(effects_df: pd.DataFrame, path: Path, oni_strong: float = 2.
         nino = e["per_oni"] * oni_strong
         ax.barh(y + 0.2, trend, 0.38, color=ACCENT, label="Aquecimento de 1951 a 2026")
         ax.barh(y - 0.2, nino, 0.38, color=WARM, label=f"Um El Niño forte (+{oni_strong:.0f} °C)")
-        ax.set_yticks(y, [CITY_LABEL[c] for c in cities])
+        ax.set_yticks(y, [label[c] for c in cities])
         ax.set_title(title, fontsize=12)
         ax.set_xlabel("Dias a mais por verão")
         ax.axvline(0, color="#525252", lw=0.8)
@@ -133,5 +144,49 @@ def spring_rainy_days(table: pd.DataFrame, path: Path, city: str = "Sao Paulo"):
                 textcoords="offset points", ha="right", fontweight="bold")
     ax.set_ylim(0, d["rainy_days"].max() * 1.15)
     ax.set_ylabel("Dias com chuva (set-nov)")
-    ax.set_title(f"Primavera de {last} em {CITY_LABEL[city]}: a de mais dias com chuva desde 1950")
+    ax.set_title(f"Primavera de {last} em {_labels([city])[city]}: a de mais dias com chuva desde 1950")
     _finish(fig, path, "Dia com chuva = pelo menos 1 mm. Laranja = primaveras com El Niño forte (ONI ≥ 1,5).")
+
+
+def outages_daily(d: pd.DataFrame, worst: pd.DataFrame, path: Path):
+    fig, ax = plt.subplots(figsize=(11, 4.2))
+    ax.bar(d["data"], d["clientes_horas"] / 1e6, width=1.0, color=GREY)
+    for _, w in worst.head(3).iterrows():
+        ax.bar(w["data"], w["clientes_horas"] / 1e6, width=3, color=WARM)
+        ax.annotate(f"{w['data']:%d/%m/%Y}\n{w['parcela_do_ano']:.0%} do ano", (w["data"], w["clientes_horas"] / 1e6),
+                    xytext=(6, -2), textcoords="offset points", fontsize=9, va="top")
+    ax.set_ylabel("Milhões de clientes-hora sem luz")
+    ax.set_title("Três temporais respondem por cerca de 40% das horas sem luz de cada ano")
+    _finish(fig, path, "Área da Enel SP (24 municípios). Cada barra é um dia; clientes-hora = clientes sem luz × horas até a volta. "
+                       "Só interrupções não programadas.", SOURCE_ENERGY)
+
+
+def outages_by_area(area: pd.DataFrame, year: int, path: Path, n: int = 15):
+    a = area[(area["ano"] == year) & (area["clientes"] >= 5000)].sort_values("horas_por_cliente")
+    show = pd.concat([a.head(5), a.tail(n)])
+    fig, ax = plt.subplots(figsize=(10, 7))
+    y = np.arange(len(show))
+    colors = [COLD] * 5 + [WARM] * n
+    ax.barh(y, show["horas_por_cliente"], color=colors)
+    for yi, (_, r) in zip(y, show.iterrows()):
+        ax.text(r["horas_por_cliente"] + 0.8, yi, f"{r['horas_por_cliente']:.0f} h", va="center", fontsize=9)
+    ax.set_yticks(y, [c.title() for c in show["conjunto"]])
+    ax.axhline(4.5, color="#d4d4d4", lw=0.8, ls="--")
+    ax.set_xlabel(f"Horas sem luz por cliente em {year}")
+    ax.set_title(f"Quem mais ficou sem luz na área da Enel SP em {year}")
+    _finish(fig, path, f"Laranja: as {n} áreas com mais horas sem luz por cliente; azul: as 5 com menos. "
+                       "Área = conjunto elétrico da ANEEL, com 5 mil clientes ou mais.", SOURCE_ENERGY)
+
+
+def outages_by_gust(g: pd.DataFrame, path: Path):
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    bars = ax.bar(g["faixa"].astype(str), g["mediana"] / 1e3, color=[GREY, GREY, "#f3b38f", WARM, "#7c2d12"])
+    for b, (_, r) in zip(bars, g.iterrows()):
+        ax.text(b.get_x() + b.get_width() / 2, b.get_height(), f"{r['mediana'] / 1e3:.0f} mil\n({r['dias']} dias)",
+                ha="center", va="bottom", fontsize=9)
+    ax.set_xlabel("Rajada máxima do dia (km/h, ERA5)")
+    ax.set_ylabel("Mil clientes-hora sem luz (mediana)")
+    ax.set_ylim(0, g["mediana"].max() / 1e3 * 1.3)
+    ax.set_title("Rajadas fortes multiplicam as horas sem luz")
+    _finish(fig, path, "Dias desde 2023, área da Enel SP. A ERA5 subestima rajadas: 11/10/2024 aparece com 42 km/h.",
+            SOURCE_ENERGY)

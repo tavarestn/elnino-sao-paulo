@@ -2,10 +2,12 @@
 
 ![tests](https://github.com/tavarestn/elnino-sao-paulo/actions/workflows/ci.yml/badge.svg)
 ![atualização semanal](https://github.com/tavarestn/elnino-sao-paulo/actions/workflows/update.yml/badge.svg)
-![dados](https://img.shields.io/badge/dados-NOAA%20·%20ERA5-0d2619)
+![dados](https://img.shields.io/badge/dados-NOAA%20·%20ERA5%20·%20ANEEL-0d2619)
+![contribuições](https://img.shields.io/badge/contribuições-bem--vindas-c5f03a)
 
 **O El Niño de 2026 é o mais forte desde 1950. Este repositório mede, com 76 anos de dados abertos, o que
-ele de fato muda no calor e na chuva de seis cidades paulistas, e o que já vinha mudando sem ele.**
+ele de fato muda no calor e na chuva de seis cidades paulistas, o que já vinha mudando sem ele, e quem fica
+sem luz quando o tempo fecha.**
 
 > *English summary: the 2026 El Niño is the strongest since 1950 (ONI +2.73 °C in Sep-Nov). Using NOAA's
 > index and ERA5 daily weather for six cities in São Paulo state since 1950, this project separates what
@@ -18,6 +20,7 @@ ele de fato muda no calor e na chuva de seis cidades paulistas, e o que já vinh
 | **Método** | Índice Oceânico Niño (ONI) da NOAA cruzado com o clima diário de 6 cidades desde 1950, por estação do ano. Uma regressão separa a tendência de longo prazo do efeito do El Niño. |
 | **Resultado** | El Niño forte deixa a primavera mais chuvosa (33 de 36 casos). No calor do verão pesa mais o aquecimento: hoje, um verão neutro tem mais dias de calor extremo que um verão de El Niño antes de 1989. |
 | **Ver** | [Página para leigos](https://tavarestn.github.io/elnino-sao-paulo/) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
+| **Falta de luz** | Na área da Enel SP, três temporais concentram cerca de 40% das horas sem luz de cada ano, e um cliente de Juquitiba ficou 101 horas sem luz em 2025, contra 1 hora no Brigadeiro. |
 | **Atualização** | Toda segunda-feira o próprio GitHub baixa os dias novos, refaz as contas e os gráficos. |
 
 ## O que os dados mostram
@@ -62,6 +65,36 @@ calor extremo, o El Niño soma só de 1 a 4. Em São Paulo, a máxima média do 
 **Em uma frase:** o El Niño explica bem por que esta primavera choveu tanto, mas o calor que vem crescendo
 há décadas não depende dele. O verão 2026/27 junta as duas coisas: tendência de aquecimento e o El Niño mais forte da série.
 
+## Falta de luz: quem sofre quando o tempo fecha
+
+Cruzando cada interrupção de energia registrada pela ANEEL na área da Enel SP (24 municípios, 8 milhões de clientes)
+com o tempo do mesmo dia:
+
+![Temporais](docs/figures/06_luz_temporais.png)
+
+**6. Poucos dias concentram quase tudo.** Os temporais de 03/11/2023, 11/10/2024 e 10/12/2025 responderam, cada um,
+por 42%, 40% e 33% das horas sem luz do seu ano inteiro.
+
+![Vento](docs/figures/08_luz_vento.png)
+
+**7. Vento e árvores são a causa principal.** Cerca de **80%** dos clientes-hora sem luz de 2023 a 2025 têm causa
+registrada como vento, árvore ou raio. Num dia com rajadas acima de 60 km/h, a mediana de horas sem luz é quase
+10 vezes a de um dia calmo.
+
+![Áreas](docs/figures/07_luz_por_area.png)
+
+**8. A periferia e a franja verde ficam muito mais tempo no escuro.** Em 2025, um cliente típico de Juquitiba
+ficou **101 horas** sem luz; de Parelheiros, 61; de Caucaia (Cotia), 59. No Centro foram 3, no Brigadeiro, 1.
+Uma explicação provável, que estes dados sozinhos não provam: são áreas com rede aérea mais longa, mais árvores
+perto dos fios e mais distantes das equipes.
+
+**9. A maior parte não entra no indicador oficial.** Cerca de **70%** dessas horas sem luz caíram em dias que a
+regra da ANEEL permite tirar do indicador usado para as metas da distribuidora e as compensações aos clientes (os "expurgos" de dias críticos e emergências).
+O cliente ficou sem luz do mesmo jeito. A tabela por área está em `data/processed/energia_por_area_ano.csv`.
+
+> Falta de água: a Sabesp não publica em dados abertos onde e por quanto tempo faltou água. Deixamos pronto um
+> [pedido pela Lei de Acesso à Informação](docs/PEDIDO_LAI_SABESP.md) para quem quiser ajudar a abrir esses dados.
+
 ## Como ler e o que não dá para concluir
 
 - **ERA5 não é estação meteorológica.** É uma reanálise: um modelo que junta observações num quadriculado de
@@ -73,6 +106,8 @@ há décadas não depende dele. O verão 2026/27 junta as duas coisas: tendênci
   Chuva forte é um dia acima do 1% mais chuvoso de 1961-1990.
 - **Correlação não é causa.** A regressão separa tendência e El Niño, mas outros fatores (urbanização,
   Atlântico Sul) também contam. Os intervalos e p-valores estão em `data/processed/efeitos_tendencia_el_nino.csv`.
+- **Falta de luz começa em 2023 e 2026 vai até outubro.** São os meses que a ANEEL já publicou. A área de cada
+  "conjunto elétrico" é definida pela distribuidora e nem sempre coincide com o bairro de mesmo nome.
 - **A primavera de 2026 pesa muito.** Sem ela, a relação linear entre ONI e chuva da primavera só passa no
   teste estatístico na capital e em São José dos Campos. A comparação "El Niño forte vs. mediana" (33 de 36)
   já exclui 2026.
@@ -90,24 +125,38 @@ há décadas não depende dele. O verão 2026/27 junta as duas coisas: tendênci
 | `data/processed/primavera_2026_ranking.csv` | Posição da primavera de 2026 em cada cidade |
 | `data/processed/summary.json` | Os números citados neste README |
 
-O dicionário de cada coluna está em [docs/DICIONARIO_DE_DADOS.md](docs/DICIONARIO_DE_DADOS.md).
+| `data/processed/energia_*.csv` | Falta de luz na Enel SP: por dia, por área e ano, piores dias e faixas de vento |
+
+O dicionário de cada coluna está em [docs/DICIONARIO_DE_DADOS.md](docs/DICIONARIO_DE_DADOS.md), e cada conta é
+explicada para leigos em [docs/METODOLOGIA.md](docs/METODOLOGIA.md).
+
+## Contribua
+
+- **Quer sua cidade aqui?** Acrescente uma linha em [`config/cidades.csv`](config/cidades.csv) pelo navegador, ou
+  [peça por uma issue](../../issues/new?template=adicionar-cidade.yml). Serve qualquer cidade do Brasil.
+- **Achou um erro?** [Erro nos dados](../../issues/new?template=erro-nos-dados.yml).
+- **Conhece uma fonte pública útil?** [Nova fonte de dados](../../issues/new?template=nova-fonte.yml).
+
+Detalhes em [CONTRIBUTING.md](CONTRIBUTING.md). Mudanças de método e correções ficam no [CHANGELOG](CHANGELOG.md).
 
 ## Rodar
 
 ```bash
 pip install -r requirements.txt pytest
-python scripts/fetch.py    # baixa ONI e ERA5 (alguns minutos)
-python scripts/build.py    # refaz tabelas, summary.json e gráficos
+python scripts/fetch.py           # baixa ONI e ERA5 (alguns minutos)
+python scripts/fetch_energia.py   # baixa as interrupções da ANEEL (cerca de 1,2 GB)
+python scripts/build.py           # refaz tabelas, summary.json e gráficos
 pytest -q
 ```
 
 ## Fontes
 
 - NOAA Climate Prediction Center, [Oceanic Niño Index](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt)
+- ANEEL, [Interrupções de energia elétrica nas redes de distribuição](https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao) (dados abertos)
 - Hersbach et al. (2020), ERA5 reanalysis, Copernicus Climate Change Service, acessada pela
   [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api)
 
 ## Licença
 
-Código sob MIT. Os dados seguem as licenças das fontes (NOAA: domínio público; ERA5: licença Copernicus,
-via Open-Meteo sob CC BY 4.0).
+Código sob MIT. Os dados seguem as licenças das fontes (NOAA: domínio público; ANEEL: dados abertos do governo
+federal; ERA5: licença Copernicus, via Open-Meteo sob CC BY 4.0).

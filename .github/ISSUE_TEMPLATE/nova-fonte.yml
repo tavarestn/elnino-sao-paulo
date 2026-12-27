@@ -1,0 +1,21 @@
+name: Nova fonte de dados
+description: Sugira um dado público que deixaria o projeto mais útil
+title: "Fonte: "
+labels: ["nova fonte"]
+body:
+  - type: input
+    id: fonte
+    attributes:
+      label: Nome e link da fonte
+    validations:
+      required: true
+  - type: input
+    id: licenca
+    attributes:
+      label: Licença ou condição de uso, se souber
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Que pergunta esse dado ajudaria a responder?
+    validations:
+      required: true

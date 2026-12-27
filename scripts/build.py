@@ -60,7 +60,49 @@ def main():
     charts.spring_rainy_days(table, FIG / "03_primavera_dias_com_chuva.png")
     charts.heat_by_era(eras, FIG / "04_calor_verao_por_periodo.png")
     charts.trend_vs_elnino(effects, FIG / "05_aquecimento_vs_el_nino.png")
+    energy = build_energy()
+    if energy:
+        summary["energia"] = energy
+        (OUT / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=str))
     print(json.dumps(summary, indent=1, ensure_ascii=False, default=float)[:2500])
+
+
+def build_energy():
+    """Enel SP outages: rebuilt only where scripts/fetch_energia.py has left the interim file."""
+    from elnino import energia
+    if not energia.EVENTS.exists():
+        print("energia: interim file missing, keeping the committed tables")
+        return None
+    import pandas as pd
+    d = energia.daily()
+    area = energia.by_area()
+    worst = energia.worst_days(d)
+    gust = energia.by_gust(d)
+    d.round(1).to_csv(OUT / "energia_diario.csv", index=False)
+    area.round(3).to_csv(OUT / "energia_por_area_ano.csv", index=False)
+    worst.round(3).to_csv(OUT / "energia_piores_dias.csv", index=False)
+    gust.round(0).to_csv(OUT / "energia_por_rajada.csv", index=False)
+    d["ano"] = d["data"].dt.year
+    years = d.groupby("ano")[["clientes_horas", "clientes_horas_clima", "clientes_horas_expurgadas"]].sum()
+    full = [y for y in years.index if y < d["data"].max().year or d["data"].max().month == 12]
+    last_full = max(full)
+    a = area[(area["ano"] == last_full) & (area["clientes"] >= 5000)].sort_values("horas_por_cliente")
+    top3 = worst.head(3)
+    charts.outages_daily(d, worst, FIG / "06_luz_temporais.png")
+    charts.outages_by_area(area, last_full, FIG / "07_luz_por_area.png")
+    charts.outages_by_gust(gust, FIG / "08_luz_vento.png")
+    return {
+        "dados_ate": d["data"].max().strftime("%Y-%m-%d"),
+        "ultimo_ano_completo": int(last_full),
+        "por_ano": {int(y): {"milhoes_clientes_horas": round(r.clientes_horas / 1e6, 1),
+                             "parcela_clima": round(r.clientes_horas_clima / r.clientes_horas, 3),
+                             "parcela_expurgada": round(r.clientes_horas_expurgadas / r.clientes_horas, 3)}
+                    for y, r in years.iterrows()},
+        "tres_piores_dias": [{"data": r.data.strftime("%Y-%m-%d"), "parcela_do_ano": round(r.parcela_do_ano, 3)}
+                             for r in top3.itertuples()],
+        "area_mais_atingida": {"area": a.iloc[-1]["conjunto"], "horas_por_cliente": round(a.iloc[-1]["horas_por_cliente"], 1)},
+        "area_menos_atingida": {"area": a.iloc[0]["conjunto"], "horas_por_cliente": round(a.iloc[0]["horas_por_cliente"], 1)},
+    }
 
 
 if __name__ == "__main__":

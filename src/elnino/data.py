@@ -6,6 +6,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
+CITIES_FILE = ROOT / "config" / "cidades.csv"
 SEASON_CENTRE = {"DJF": 1, "JFM": 2, "FMA": 3, "MAM": 4, "AMJ": 5, "MJJ": 6,
                  "JJA": 7, "JAS": 8, "ASO": 9, "SON": 10, "OND": 11, "NDJ": 12}
 
@@ -28,7 +29,10 @@ def phase(value: float) -> str:
 
 def weather() -> pd.DataFrame:
     frames = []
-    for path in sorted(RAW.glob("era5_*.json")):
+    for city in cities()["cidade"]:
+        path = RAW / f"era5_{city.lower().replace(' ', '_')}.json"
+        if not path.exists():
+            continue  # a city just added to the list is downloaded by the next update run
         d = json.loads(path.read_text())
         df = pd.DataFrame(d["daily"]).rename(columns={
             "time": "date", "temperature_2m_max": "tmax", "temperature_2m_min": "tmin",
@@ -37,3 +41,14 @@ def weather() -> pd.DataFrame:
         df.insert(0, "city", d["city"])
         frames.append(df)
     return pd.concat(frames, ignore_index=True)
+
+
+def cities() -> pd.DataFrame:
+    """The list of cities in config/cidades.csv, in file order."""
+    return pd.read_csv(CITIES_FILE)
+
+
+def labels() -> dict:
+    """City id to the name shown in charts, with accents."""
+    c = cities()
+    return dict(zip(c["cidade"], c["nome"]))

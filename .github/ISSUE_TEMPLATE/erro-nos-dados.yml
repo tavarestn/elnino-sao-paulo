@@ -1,0 +1,22 @@
+name: Erro nos dados
+description: Algum número, gráfico ou explicação parece errado
+title: "Erro: "
+labels: ["erro nos dados"]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está o número
+      description: Arquivo, gráfico ou trecho do README
+    validations:
+      required: true
+  - type: textarea
+    id: o-que
+    attributes:
+      label: O que parece errado e qual seria o valor certo
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte do valor que você acha certo (link)

@@ -1,4 +1,5 @@
 """Download the raw inputs: NOAA's Oceanic Niño Index and daily ERA5 weather for six SP cities."""
+import csv
 import datetime as dt
 import json
 import os
@@ -7,14 +8,17 @@ import urllib.request
 from pathlib import Path
 
 RAW = Path(__file__).resolve().parents[1] / "data" / "raw"
-CITIES = {
-    "Sao Paulo": (-23.50, -46.62),
-    "Campinas": (-22.91, -47.06),
-    "Ribeirao Preto": (-21.18, -47.81),
-    "Presidente Prudente": (-22.12, -51.39),
-    "Sao Jose dos Campos": (-23.18, -45.89),
-    "Santos": (-23.96, -46.33),
-}
+CITIES_FILE = Path(__file__).resolve().parents[1] / "config" / "cidades.csv"
+
+
+def slug(name: str) -> str:
+    return name.lower().replace(" ", "_")
+
+
+def cities() -> dict:
+    """Read config/cidades.csv: one row per city, with its name, state and coordinates."""
+    with open(CITIES_FILE, encoding="utf-8") as f:
+        return {row["cidade"]: (float(row["latitude"]), float(row["longitude"])) for row in csv.DictReader(f)}
 START = "1950-01-01"
 # ERA5 arrives about five days late; the weekly job asks for everything up to six days ago.
 END = (os.environ.get("END_DATE") if os.environ.get("END_DATE", "auto") != "auto"
@@ -39,9 +43,12 @@ def get(url, tries=4):
 def main():
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / "oni.ascii.txt").write_bytes(get(ONI_URL))
-    for name, (lat, lon) in CITIES.items():
+    only = os.environ.get("ONLY_NEW") == "1"
+    for name, (lat, lon) in cities().items():
+        out = RAW / f"era5_{slug(name)}.json"
+        if only and out.exists():
+            continue
         data = json.loads(get(ARCHIVE.format(lat=lat, lon=lon, start=START, end=END)))
-        out = RAW / f"era5_{name.lower().replace(' ', '_')}.json"
         out.write_text(json.dumps({"city": name, "latitude": lat, "longitude": lon, "daily": data["daily"]}))
         print(name, len(data["daily"]["time"]))
         time.sleep(2)

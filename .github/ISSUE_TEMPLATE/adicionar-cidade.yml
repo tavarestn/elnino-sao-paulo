@@ -1,0 +1,22 @@
+name: Adicionar cidade
+description: Peça para incluir uma cidade na análise
+title: "Cidade: "
+labels: ["cidade nova"]
+body:
+  - type: input
+    id: cidade
+    attributes:
+      label: Cidade e estado
+      placeholder: "Londrina, PR"
+    validations:
+      required: true
+  - type: input
+    id: coordenadas
+    attributes:
+      label: Latitude e longitude (opcional)
+      description: No Google Maps, clique com o botão direito no centro da cidade e copie os números.
+      placeholder: "-23.31, -51.16"
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que essa cidade? (opcional)

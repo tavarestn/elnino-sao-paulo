@@ -130,3 +130,56 @@ Mesmas colunas da tabela anterior: `city`, `season`, `indicator`, `median`, `str
 
 Os números citados no README: data do último dado, último ONI, os maiores El Niños, o ranking da última
 primavera, as contagens de El Niño forte acima da mediana e os dias de calor por fase e período.
+
+## Falta de luz (Enel SP, dados da ANEEL)
+
+Termos: **clientes-hora** = clientes sem luz × horas até a energia voltar, somados. **Clima** = interrupções cuja
+causa registrada é vento, árvore ou vegetação, descarga atmosférica, inundação ou alagamento. **Expurgada** =
+interrupção que a regra da ANEEL permite tirar do indicador oficial (dia crítico, emergência e outras). Só entram
+interrupções não programadas.
+
+## data/processed/energia_diario.csv
+
+| Coluna | Descrição |
+|---|---|
+| `data` | Dia (início da interrupção) |
+| `chuva_mm` | Chuva do dia no centro de São Paulo, ERA5 |
+| `rajada_kmh` | Rajada máxima do dia, ERA5 (subestima rajadas fortes) |
+| `tmax` | Máxima do dia, °C |
+| `interrupcoes` | Número de interrupções que começaram no dia |
+| `clientes_horas` | Clientes-hora sem luz das interrupções que começaram no dia |
+| `clientes_horas_clima` | Parte com causa climática |
+| `clientes_horas_expurgadas` | Parte que pode ser tirada do indicador oficial |
+| `maior_interrupcao_clientes` | Clientes atingidos pela maior interrupção do dia |
+
+## data/processed/energia_por_area_ano.csv
+
+| Coluna | Descrição |
+|---|---|
+| `conjunto_id` | Código do conjunto elétrico na ANEEL |
+| `conjunto` | Nome do conjunto (em geral o bairro ou a cidade atendida) |
+| `ano` | Ano |
+| `clientes` | Clientes do conjunto naquele ano |
+| `clientes_horas` | Clientes-hora sem luz no ano |
+| `horas_por_cliente` | Horas sem luz de um cliente típico no ano, contando os expurgos |
+| `parcela_clima` | Parte dos clientes-hora com causa climática |
+| `parcela_expurgada` | Parte que pode ser tirada do indicador oficial |
+| `mediana_minutos_100_mais` | Duração mediana, em minutos, das interrupções que atingiram 100 clientes ou mais |
+
+## data/processed/energia_piores_dias.csv
+
+Os 10 dias com mais clientes-hora sem luz. Mesmas colunas de `energia_diario.csv`, mais:
+
+| Coluna | Descrição |
+|---|---|
+| `ano` | Ano do dia |
+| `parcela_do_ano` | Parte dos clientes-hora do ano inteiro que caiu nesse dia |
+
+## data/processed/energia_por_rajada.csv
+
+| Coluna | Descrição |
+|---|---|
+| `faixa` | Faixa de rajada máxima do dia, km/h |
+| `dias` | Dias nessa faixa |
+| `mediana` | Clientes-hora sem luz num dia típico da faixa |
+| `media` | Média de clientes-hora (puxada pelos piores dias) |
