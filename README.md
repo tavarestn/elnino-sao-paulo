@@ -19,7 +19,7 @@ sem luz quando o tempo fecha.**
 | **Pergunta** | O calor e a chuva extrema em São Paulo são culpa do El Niño, ou do aquecimento de fundo? |
 | **Método** | Índice Oceânico Niño (ONI) da NOAA cruzado com o clima diário de 6 cidades desde 1950, por estação do ano. Uma regressão separa a tendência de longo prazo do efeito do El Niño. |
 | **Resultado** | El Niño forte deixa a primavera mais chuvosa (33 de 36 casos). No calor do verão pesa mais o aquecimento: hoje, um verão neutro tem mais dias de calor extremo que um verão de El Niño antes de 1989. |
-| **Ver** | [Página para leigos](https://tavarestn.github.io/elnino-sao-paulo/) · [interactive page in English](https://tavarestn.github.io/elnino-sao-paulo/en/) · [o que esperar e o que fazer (EN)](docs/ACTIONS.md) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
+| **Ver** | [Página interativa](https://tavarestn.github.io/elnino-sao-paulo/) · [interactive page in English](https://tavarestn.github.io/elnino-sao-paulo/en/) · [o que esperar e o que fazer (EN)](docs/ACTIONS.md) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
 | **Falta de luz** | Na área da Enel SP, as horas sem luz triplicaram desde 2023 enquanto o indicador oficial ficou parado em cerca de 7 horas por cliente. Um único temporal chega a 40% das horas de um ano, e um cliente de Juquitiba ficou 101 horas sem luz em 2025, contra 1 hora no Brigadeiro. |
 | **Atualização** | Toda segunda-feira o próprio GitHub baixa os dias novos, refaz as contas e os gráficos. |
 
@@ -106,12 +106,13 @@ vendaval, mais um sinal de que é o vento, e não a chuva, que derruba a rede.
 regra da ANEEL permite tirar do indicador usado para as metas da distribuidora e as compensações aos clientes (os "expurgos" de dias críticos e emergências).
 O cliente ficou sem luz do mesmo jeito. A tabela por área está em `data/processed/energia_por_area_ano.csv`.
 
-> Falta de água: a Sabesp não publica em dados abertos onde e por quanto tempo faltou água. Deixamos pronto um
-> [pedido pela Lei de Acesso à Informação](docs/PEDIDO_LAI_SABESP.md) para quem quiser ajudar a abrir esses dados.
+> Falta de água: a Sabesp não publica em dados abertos onde e por quanto tempo faltou água. A ARSESP recebe esses
+> registros, mas só divulga relatórios anuais e painéis agregados. Deixamos pronto um
+> [pedido pela Lei de Acesso à Informação](docs/PEDIDO_LAI_SABESP.md) para quem quiser ajudar a abrir a base completa.
 
 ## O que esperar deste verão e o que fazer
 
-A [página interativa em inglês](https://tavarestn.github.io/elnino-sao-paulo/en/) deixa escolher a cidade e a força
+A [página interativa](https://tavarestn.github.io/elnino-sao-paulo/) ([em inglês](https://tavarestn.github.io/elnino-sao-paulo/en/)) deixa escolher a cidade e a força
 do El Niño e mostra a faixa esperada para o verão de dezembro de 2026 a fevereiro de 2027. Para São Paulo, com o
 El Niño mais forte já visto num verão, a estimativa é de **24 dias de calor extremo** (faixa de 80%: 10 a 37) e
 **29 noites abafadas** (19 a 38), contra 8 e 9 num verão típico de 1961-1990.

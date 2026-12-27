@@ -2,112 +2,342 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta property="og:title" content="El Niño ou aquecimento? O clima de São Paulo em dados">
+<meta property="og:title" content="El Niño ou aquecimento? Calor, chuva e falta de luz em São Paulo">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tavarestn.github.io/elnino-sao-paulo/">
 <meta property="og:image" content="https://tavarestn.github.io/elnino-sao-paulo/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>El Niño ou aquecimento? O clima de São Paulo em dados</title>
-<meta name="description" content="O El Niño de 2026 é o mais forte desde 1950. O que ele muda no calor e na chuva de São Paulo, e o que já vinha mudando sem ele.">
+<title>El Niño ou aquecimento? Calor, chuva e falta de luz em São Paulo</title>
+<meta name="description" content="Página interativa com dados abertos: o que o El Niño recorde de 2026 muda em São Paulo, o que o aquecimento já mudou, o que esperar do verão, quem fica sem luz nos temporais e o que dá para fazer.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly-basic.min.js"></script>
 <style>
-  :root { --bg:#0d2619; --lime:#c5f03a; --ink:#f4f7f1; --muted:#b7c4b9; --card:#13331f; }
+  :root { --bg:#0d2619; --lime:#c5f03a; --ink:#f4f7f1; --muted:#b7c4b9; --card:#13331f; --line:#2a4a35; --warm:#f08a4b; --cold:#7aa7ff; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
-  header, main, footer { max-width:880px; margin:0 auto; padding:0 20px; }
-  header { padding-top:48px; }
-  .kicker { color:var(--lime); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
-  h1 { font-size:clamp(1.9rem,5vw,2.9rem); line-height:1.1; margin:.3em 0; }
-  .lead { color:var(--muted); font-size:1.1rem; max-width:680px; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:32px 0; }
-  .stat { background:var(--card); border-radius:14px; padding:18px; }
-  .stat b { display:block; font-size:2rem; color:var(--lime); line-height:1.1; }
-  .stat span { color:var(--muted); font-size:.92rem; }
-  section { margin:44px 0; }
-  h2 { font-size:1.35rem; margin-bottom:.3em; }
-  section p { color:var(--muted); }
-  figure { margin:16px 0 0; background:#fff; border-radius:12px; padding:10px; }
-  figure img { width:100%; height:auto; display:block; }
-  table { width:100%; border-collapse:collapse; font-size:.95rem; margin-top:12px; }
-  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #2a4a35; }
-  th { color:var(--lime); font-weight:600; }
-  .note { background:var(--card); border-left:4px solid var(--lime); padding:14px 18px; border-radius:8px; color:var(--muted); }
+  header, main, footer { max-width:960px; margin:0 auto; padding:0 18px; }
+  header { padding-top:40px; }
+  nav { display:flex; gap:14px; flex-wrap:wrap; font-size:.9rem; margin-bottom:22px; }
+  nav a { color:var(--muted); text-decoration:none; } nav a:hover { color:var(--lime); }
+  .kicker { color:var(--lime); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
+  h1 { font-size:clamp(1.8rem,5vw,2.8rem); line-height:1.1; margin:.3em 0; }
+  h2 { font-size:1.45rem; margin:0 0 .3em; }
+  h3 { font-size:1.05rem; margin:1.2em 0 .3em; color:var(--lime); }
+  .lead { color:var(--muted); font-size:1.08rem; max-width:720px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:28px 0; }
+  .stat, .card { background:var(--card); border-radius:14px; padding:16px; }
+  .stat b { display:block; font-size:1.9rem; color:var(--lime); line-height:1.1; }
+  .stat span, .muted { color:var(--muted); font-size:.92rem; }
+  section { margin:56px 0; scroll-margin-top:16px; }
+  section > p { color:var(--muted); max-width:760px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; align-items:center; }
+  select, input[type=search] { background:#0a1f14; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:.95rem; }
+  input[type=range] { width:220px; accent-color:var(--lime); }
+  .chart { background:#fff; border-radius:12px; min-height:340px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card .big { font-size:1.7rem; font-weight:700; color:var(--lime); }
+  .card .range { color:var(--muted); font-size:.88rem; }
+  .card .then { font-size:.85rem; color:var(--ink); margin-top:6px; }
+  .flag { background:#3a2a10; border-left:4px solid var(--warm); padding:10px 14px; border-radius:8px; margin:12px 0; font-size:.92rem; }
+  .note { background:var(--card); border-left:4px solid var(--lime); padding:12px 16px; border-radius:8px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--lime); font-weight:600; cursor:pointer; user-select:none; }
+  td.num, th.num { text-align:right; }
+  .bar { display:inline-block; height:8px; background:var(--warm); border-radius:4px; vertical-align:middle; }
+  .tablewrap { max-height:420px; overflow:auto; background:var(--card); border-radius:12px; padding:6px 10px; }
+  .actions { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; }
+  .actions .card h3 { margin-top:0; }
+  .actions ul { padding-left:18px; margin:6px 0 0; }
+  .actions li { margin:6px 0; color:var(--ink); }
+  .tag { display:inline-block; font-size:.72rem; padding:2px 8px; border-radius:10px; background:#24452f; color:var(--lime); margin-left:6px; }
   a { color:var(--lime); }
-  footer { padding:32px 20px 56px; color:var(--muted); font-size:.9rem; }
+  footer { padding:28px 18px 56px; color:var(--muted); font-size:.88rem; }
 </style>
 </head>
 <body>
 <header>
-  <div class="kicker">Dados abertos · 6 cidades · 1950 a 2026 · <a href="en/">English, interactive</a></div>
-  <h1>El Niño ou aquecimento? O clima de São Paulo em dados</h1>
-  <p class="lead">O El Niño de 2026 é o mais forte desde 1950. Ele explica a primavera encharcada, mas o calor que cresce há décadas não depende dele.</p>
-  <div class="stats">
-    <div class="stat"><b>+2,73 °C</b><span>pico do El Niño em set-nov de 2026, o maior da série</span></div>
-    <div class="stat"><b>33 de 36</b><span>primaveras com El Niño forte choveram acima do normal</span></div>
-    <div class="stat"><b>16 × 11</b><span>dias de calor extremo: verão neutro de hoje contra verão de El Niño antes de 1989</span></div>
+  <nav><a href="#semana">Próximos 7 dias</a><a href="#explore">Explore uma cidade</a><a href="#outlook">O que esperar</a><a href="#power">Falta de luz</a><a href="#actions">O que fazer</a><a href="#method">Como funciona</a><a href="en/">English</a></nav>
+  <div class="kicker">Dados abertos · 6 cidades paulistas · 1950 a 2026</div>
+  <h1>El Niño ou aquecimento? Calor, chuva e falta de luz em São Paulo</h1>
+  <p class="lead">O El Niño de 2026 é o mais forte já registrado. Esta página separa o que o El Niño muda do que décadas de aquecimento já mudaram, estima o que este verão pode trazer, mostra quem fica sem luz quando vem o temporal e lista o que dá para fazer. Todo número vem de dados públicos e de código aberto.</p>
+  <div class="stats" id="stats">
+    <div class="stat"><b>+2,73 °C</b><span>índice do El Niño em set-nov de 2026, o maior desde o início da série, em 1950</span></div>
+    <div class="stat"><b>16 x 11</b><span>dias de calor extremo: um verão <em>sem</em> El Niño hoje contra um verão <em>com</em> El Niño antes de 1989</span></div>
+    <div class="stat"><b>6,8 x 20</b><span>horas sem luz por cliente em 2025: o número oficial da ANEEL contra todas as horas que o cliente realmente ficou sem luz</span></div>
   </div>
 </header>
 <main>
-  <section>
-    <h2>1. Este El Niño é recorde</h2>
-    <p>O índice da NOAA mede quanto o Pacífico central está mais quente que o normal. Em set-nov de 2026 chegou a +2,73 °C, acima de 2015, 1997 e 1982-83.</p>
-    <figure><img src="figures/01_el_nino_historico.png" alt="Índice ONI de 1950 a 2026, com o pico de 2026 em +2,73 °C" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>2. Na chuva, o El Niño pesa na primavera</h2>
-    <p>Nas primaveras com El Niño forte antes de 2026, choveu acima da mediana em 33 de 36 casos nas seis cidades. No verão o sinal some: 23 de 42.</p>
-    <figure><img src="figures/02_primavera_chuva_el_nino.png" alt="Chuva da primavera contra o índice do El Niño, por cidade" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>3. A primavera de 2026 foi fora da curva</h2>
-    <p>Choveu quase todo dia. Em cinco das seis cidades foi a primavera com mais dias de chuva desde 1950.</p>
-    <figure><img src="figures/03_primavera_dias_com_chuva.png" alt="Dias com chuva na primavera em São Paulo, 1950 a 2026" loading="lazy"></figure>
-    <table>
-      <tr><th>Cidade</th><th>Chuva set-nov</th><th>Normal</th><th>Dias com chuva</th></tr>
-      <tr><td>São Paulo</td><td>715 mm (1ª)</td><td>366 mm</td><td>66 (1ª)</td></tr>
-      <tr><td>Santos</td><td>837 mm (1ª)</td><td>478 mm</td><td>75 (1ª)</td></tr>
-      <tr><td>São José dos Campos</td><td>731 mm (1ª)</td><td>336 mm</td><td>67 (1ª)</td></tr>
-      <tr><td>Presidente Prudente</td><td>584 mm (2ª)</td><td>310 mm</td><td>57 (1ª)</td></tr>
-      <tr><td>Campinas</td><td>613 mm (3ª)</td><td>373 mm</td><td>63 (1ª)</td></tr>
-      <tr><td>Ribeirão Preto</td><td>459 mm (16ª)</td><td>363 mm</td><td>58 (4ª)</td></tr>
-    </table>
-  </section>
-  <section>
-    <h2>4. No calor, pesa mais o aquecimento</h2>
-    <p>Um verão neutro de 1989 a 2026 teve, em média, 16 dias de calor extremo. Um verão com El Niño antes de 1989 tinha 11.</p>
-    <figure><img src="figures/04_calor_verao_por_periodo.png" alt="Dias de calor extremo no verão por fase do El Niño, antes e depois de 1989" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>5. Noites abafadas: os dois empurram para cima</h2>
-    <p>A tendência de 75 anos acrescentou de 13 a 23 noites abafadas por verão; um El Niño forte soma mais 7 a 9. O verão 2026/27 junta as duas coisas.</p>
-    <figure><img src="figures/05_aquecimento_vs_el_nino.png" alt="Quanto o aquecimento e um El Niño forte acrescentam em dias quentes e noites abafadas" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>6. Falta de luz: um temporal pode valer 40% do ano</h2>
-    <p>Na área da Enel SP, cada um dos temporais de 03/11/2023, 11/10/2024 e 10/12/2025 concentrou entre um terço e mais de 40% das horas sem luz do ano inteiro. Cerca de 80% das horas sem luz têm causa registrada como vento, árvore ou raio.</p>
-    <figure><img src="figures/06_luz_temporais.png" alt="Horas sem luz por dia na área da Enel SP, com três picos nos temporais" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>7. O indicador oficial ficou parado; as horas sem luz triplicaram</h2>
-    <p>Em 2020 e 2021, somar todas as interrupções dá quase o mesmo que o indicador oficial da ANEEL (cerca de 7 horas por cliente). De 2023 em diante, o oficial continuou perto de 7 horas, mas o cliente passou cerca de 20 horas sem luz por ano.</p>
-    <figure><img src="figures/09_luz_oficial_vs_real.png" alt="Indicador oficial contra horas reais sem luz por cliente, 2020 a 2026" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>8. Quem fica mais tempo no escuro</h2>
-    <p>Em 2025, um cliente de Juquitiba ficou 101 horas sem luz; no Centro, 3. E cerca de 70% dessas horas caíram em dias que a regra da ANEEL permite tirar do indicador oficial.</p>
-    <figure><img src="figures/07_luz_por_area.png" alt="Horas sem luz por cliente em 2025, por área da Enel SP" loading="lazy"></figure>
-  </section>
-  <section>
-    <h2>Sua cidade não está aqui?</h2>
-    <p>Qualquer pessoa pode incluir uma cidade do Brasil, apontar um erro ou sugerir uma fonte. Veja <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/CONTRIBUTING.md">como contribuir</a> e o <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/METODOLOGIA.md">guia do método para leigos</a>.</p>
-  </section>
-  <section>
-    <div class="note"><b>Como ler:</b> os dados de clima vêm da reanálise ERA5, um modelo que junta observações num quadriculado de cerca de 30 km. Serve bem para comparar anos e tendências, mas suaviza temporais localizados e pode diferir da estação oficial do INMET. "Calor extremo" é relativo a cada cidade: um dia acima do que só 10% dos dias passavam em 1961-1990.</div>
-  </section>
+
+<section id="semana">
+  <h2>Os próximos 7 dias</h2>
+  <p>Previsão ao vivo para cada cidade, conferida com as mesmas réguas do resto da página: 🔥 é um dia mais quente que 90% dos dias da estação em 1961-1990, 🌙 é uma noite acima da régua equivalente para a mínima, e 💨 marca rajadas fortes o bastante para, no passado, multiplicar a falta de luz na área da Enel SP. A previsão vem direto da <a href="https://open-meteo.com/">Open-Meteo</a> para o seu navegador.</p>
+  <div class="tablewrap" style="max-height:none"><table id="weekTable"><thead></thead><tbody><tr><td class="muted">Carregando a previsão…</td></tr></tbody></table></div>
+  <p class="muted" id="weekNote" style="font-size:.85rem"></p>
+</section>
+
+<section id="explore">
+  <h2>Explore uma cidade</h2>
+  <p>Cada barra é uma estação do ano. Laranja teve El Niño, azul teve La Niña, cinza foi neutra. A linha é a tendência de longo prazo. Escolha a cidade e o indicador.</p>
+  <div class="controls">
+    <select id="city" aria-label="Cidade"></select>
+    <select id="season" aria-label="Estação"><option value="DJF">Verão (dez-fev)</option><option value="SON">Primavera (set-nov)</option></select>
+    <select id="indicator" aria-label="Indicador"></select>
+  </div>
+  <div id="history" class="chart"></div>
+  <p class="muted" id="historyNote"></p>
+  <h3>O El Niño faz diferença?</h3>
+  <p class="muted">As mesmas estações, agora pela força do El Niño (à esquerda, La Niña; à direita, El Niño forte). Se os pontos sobem para a direita, o El Niño empurra esse indicador para cima.</p>
+  <div id="scatter" class="chart"></div>
+</section>
+
+<section id="outlook">
+  <h2>O que esperar deste verão</h2>
+  <p>Uma estimativa estatística para <strong id="nextSummer"></strong>, feita com 76 verões: a tendência de longo prazo mais o efeito do El Niño. Mexa no controle para ver quanto a força do El Niño muda o quadro. A Organização Meteorológica Mundial prevê o El Niño deste verão perto de +3,7 °C na região Niño 3.4, acima de tudo o que já foi registrado.</p>
+  <div class="controls">
+    <select id="cityOutlook" aria-label="Cidade da estimativa"></select>
+    <label class="muted">Força do El Niño (ONI): <strong id="oniValue"></strong> °C</label>
+    <input type="range" id="oni" min="0" max="3.5" step="0.1" value="2.5">
+  </div>
+  <div id="extrapolation" class="flag" hidden></div>
+  <div class="grid" id="outlookCards"></div>
+  <div class="note" style="margin-top:14px" id="skillNote"></div>
+</section>
+
+<section id="power">
+  <h2>Falta de luz: quem fica no escuro</h2>
+  <p>Todas as interrupções não programadas que a Enel SP (distribuidora da capital e de mais 23 municípios, cerca de 8 milhões de clientes) informou à ANEEL, medidas em <em>clientes-hora</em>: clientes sem luz vezes as horas até a energia voltar.</p>
+  <h3>Piorando, enquanto o número oficial fica parado</h3>
+  <p class="muted">Em 2020 e 2021, somar todas as interrupções dá quase exatamente o indicador oficial da ANEEL (DEC), o que confirma que as duas contas medem a mesma coisa. De 2023 em diante, o oficial ficou perto de 7 horas por ano, enquanto as horas que o cliente realmente passou sem luz triplicaram: a maior parte das horas a mais caiu em dias de temporal, que a regra permite tirar do indicador.</p>
+  <div id="officialChart" class="chart" style="min-height:300px"></div>
+  <h3>Poucos temporais, quase todo o estrago</h3>
+  <div id="outageDaily" class="chart"></div>
+  <h3>A temporada de temporais vai de outubro a dezembro</h3>
+  <p class="muted" id="monthNote"></p>
+  <div id="outageMonth" class="chart" style="min-height:280px"></div>
+  <h3>Procure a sua área</h3>
+  <p class="muted">Horas que um cliente típico de cada área passou sem luz, contando todas as interrupções, inclusive as que a ANEEL deixa tirar do indicador oficial ("expurgos" de dias críticos e emergências). As áreas são os "conjuntos" da ANEEL, em geral com o nome do bairro ou da cidade atendida. "Clima" é a parte causada por vento, árvore ou raio; "Expurgado" é a parte que ficou fora do indicador oficial. Toque numa coluna para ordenar.</p>
+  <div class="controls">
+    <input type="search" id="areaSearch" placeholder="Procure uma área, ex.: Parelheiros" aria-label="Procurar área">
+    <select id="areaYear" aria-label="Ano"></select>
+  </div>
+  <div class="tablewrap"><table id="areaTable"><thead><tr>
+    <th data-k="conjunto">Área</th><th class="num" data-k="clientes">Clientes</th><th class="num" data-k="horas_por_cliente">Horas / cliente ▾</th><th class="num" data-k="parcela_clima">Clima</th><th class="num" data-k="parcela_expurgada">Expurgado</th>
+  </tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="actions">
+  <h2>O que dá para fazer</h2>
+  <p>Os dados mostram dois problemas diferentes, que pedem respostas diferentes. O calor sobe devagar e sem parar, piora com o El Niño e atinge sobretudo idosos, quem trabalha ao ar livre, crianças em salas quentes e quem não tem abrigo. A falta de luz vem de poucos dias de vento forte por ano e castiga mais a periferia arborizada. Abaixo, o que cada um pode fazer, com exemplos que já existem em outros lugares.</p>
+  <div class="actions">
+    <div class="card"><h3>Prefeituras e governo do estado</h3><ul>
+      <li><b>Acionar as medidas de calor pela previsão, não pelo termômetro.</b> O Rio de Janeiro e, desde 2025, a cidade de São Paulo têm protocolos de calor com níveis de alerta; nos níveis mais altos, o de São Paulo prevê suspender aulas e restringir eventos ao ar livre. Os dados daqui mostram que essas réguas vêm sendo ultrapassadas cada vez mais a cada década.</li>
+      <li><b>Restringir trabalho ao ar livre nas horas mais quentes.</b> Na onda de calor de junho e julho de 2025 na Europa, mais da metade das regiões da Itália proibiu trabalho ao ar livre das 12h30 às 16h.</li>
+      <li><b>Pontos de resfriamento onde as pessoas moram.</b> As mortes de idosos por calor se concentram na periferia de São Paulo, onde também acontecem muitas das faltas de luz mais longas.</li>
+      <li><b>Podar antes da temporada de temporais.</b> 63% das horas sem luz de 2023 a 2025 caíram entre outubro e dezembro. Poda feita no inverno rende na primavera.</li>
+    </ul></div>
+    <div class="card"><h3>Escolas</h3><ul>
+      <li><b>Planejar o dia de calor como se planeja o dia de chuva:</b> horário reduzido, educação física de manhã ou aula remota nos piores dias. A França fechou quase 1.900 escolas na onda de calor de 2025.</li>
+      <li><b>Arrumar o prédio, não só o calendário:</b> sombra, ventilação, bebedouros e climatização, começando pelas escolas mais quentes. Levantamentos nas capitais brasileiras mostram muitas escolas em ilhas de calor vários graus mais quentes que a média da cidade.</li>
+    </ul></div>
+    <div class="card"><h3>Empresas</h3><ul>
+      <li><b>Trabalho remoto ou híbrido nos dias de alerta</b>, onde a função permite: menos gente se deslocando no calor extremo ou no temporal, e menos pressão no transporte.</li>
+      <li><b>Levar o trabalho externo e de galpão</b> para as horas mais frescas, com água, sombra e pausas.</li>
+      <li><b>Ter um plano para falta de luz</b> de outubro a dezembro: energia de reserva para o que é crítico e uma regra para liberar as pessoas antes de um temporal previsto.</li>
+    </ul></div>
+    <div class="card"><h3>A distribuidora e a ANEEL</h3><ul>
+      <li><b>Publicar o quadro completo.</b> De 2023 a 2025, o indicador oficial dizia cerca de 7 horas por cliente por ano; contando tudo, foram cerca de 20. Mostrar os dois números lado a lado, todo mês, mostraria o que o cliente realmente passa.</li>
+      <li><b>Atacar as piores áreas.</b> Um cliente de Juquitiba ficou cerca de 100 horas sem luz em 2025; um do Centro, cerca de 3. Rede subterrânea, postes mais fortes e mais equipes deveriam ir primeiro para onde as horas são maiores.</li>
+      <li><b>Deixar equipes de prontidão</b> quando a previsão mostra rajadas fortes: o tamanho do estrago depende de quanto tempo leva para religar.</li>
+    </ul></div>
+    <div class="card"><h3>Você</h3><ul>
+      <li><b>Ligue para parentes e vizinhos idosos</b> nos dias quentes, principalmente à noite: as noites abafadas são o que mais cresce, e o corpo não consegue se recuperar.</li>
+      <li><b>Procure a sua área</b> na tabela acima. Se ela fica sem luz com frequência, prepare-se: remédio que precisa de geladeira, carga de celular, água se o prédio depende de bomba.</li>
+      <li><b>Receba os alertas da Defesa Civil</b> (SMS para 40199 com o seu CEP) e, em emergência, ligue 199.</li>
+    </ul></div>
+    <div class="card"><h3>Pesquisadores e jornalistas</h3><ul>
+      <li><b>Reaproveite tudo.</b> Tabelas, código e gráficos são abertos. Inclua uma cidade, teste outra pergunta ou confira os números.</li>
+      <li><b>Ajude a abrir o dado que falta:</b> a Sabesp não publica as faltas de água por bairro, e a ARSESP só divulga relatórios e painéis agregados. Há um <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/PEDIDO_LAI_SABESP.md">pedido pela Lei de Acesso à Informação</a> pronto no repositório.</li>
+    </ul></div>
+  </div>
+  <p class="muted" style="margin-top:16px">A versão completa, com as fontes, está em <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/ACTIONS.md">ACTIONS.md</a> (em inglês).</p>
+</section>
+
+<section id="method">
+  <h2>Como funciona, e o que os dados não dizem</h2>
+  <div class="note">
+    <p><b>Dados.</b> El Niño: Índice Oceânico Niño (ONI) da NOAA. Clima: a reanálise ERA5 (um modelo que refaz o passado a partir de milhões de observações, num quadriculado de cerca de 30 km), dia a dia desde 1950. Falta de luz: todas as interrupções registradas na ANEEL, de 2018 em diante, e o DEC oficial da ANEEL.</p>
+    <p><b>"Calor extremo" é relativo a cada cidade:</b> um dia mais quente que 90% dos dias da mesma estação em 1961-1990, naquela cidade. A "noite abafada" usa a mesma regra para a mínima.</p>
+    <p><b>Como se separa El Niño de aquecimento:</b> uma regressão de cada indicador no ano e no índice do El Niño. O termo do ano é a tendência; o do índice, o efeito do El Niño.</p>
+    <p><b>Limites.</b> A ERA5 suaviza temporais locais e subestima rajadas. Prever uma estação inteira é difícil: a estimativa mal supera a média dos 30 anos anteriores, então leia como mudança de chances, não como promessa. Os dados de luz vão de 2018 até o último mês publicado pela ANEEL, e o nome de uma área nem sempre coincide com os limites do bairro.</p>
+    <p>Guia do método para leigos: <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/METODOLOGIA.md">METODOLOGIA.md</a>. Dicionário de dados: <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/DICIONARIO_DE_DADOS.md">DICIONARIO_DE_DADOS.md</a>.</p>
+  </div>
+</section>
+
 </main>
 <footer>
-  Fontes: NOAA Climate Prediction Center (ONI), ANEEL (interrupções de energia) e ERA5/Copernicus via Open-Meteo. Código, dados e método em
-  <a href="https://github.com/tavarestn/elnino-sao-paulo">github.com/tavarestn/elnino-sao-paulo</a>. Atualizado toda semana.
+  Fontes: NOAA Climate Prediction Center (ONI); ERA5 / Copernicus via Open-Meteo (CC BY 4.0); dados abertos da ANEEL sobre interrupções de energia.
+  Código, dados e método: <a href="https://github.com/tavarestn/elnino-sao-paulo">github.com/tavarestn/elnino-sao-paulo</a>. Atualizado toda semana (clima) e todo mês (falta de luz). Quer a sua cidade aqui? <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/CONTRIBUTING.md">Inclua</a>.
 </footer>
+
+<script>
+const LABEL = {rain:"Chuva total (mm)", tmax:"Máxima média (°C)", hot_days:"Dias de calor extremo",
+  warm_nights:"Noites abafadas", heavy_rain_days:"Dias de chuva forte", rainy_days:"Dias com chuva"};
+const PHASE_COLOR = {"El Niño":"#c2410c", "La Niña":"#1d4ed8", "Neutro":"#a3a3a3"};
+const PHASE_EN = {"El Niño":"El Niño", "La Niña":"La Niña", "Neutro":"Neutro"};
+const CFG = {displayModeBar:false, responsive:true};
+const $ = id => document.getElementById(id);
+let C, M, P;
+
+function fit(xs, ys) {
+  const n = xs.length, mx = xs.reduce((a,b)=>a+b,0)/n, my = ys.reduce((a,b)=>a+b,0)/n;
+  let sxy = 0, sxx = 0; xs.forEach((x,i)=>{ sxy += (x-mx)*(ys[i]-my); sxx += (x-mx)**2; });
+  const b = sxy/sxx; return {a: my - b*mx, b};
+}
+const rows = (season, city) => C.seasons[season].filter(r => r.city === city);
+const cityName = id => (C.cities.find(c => c.id === id) || {name:id}).name;
+const fmt = (v, ind) => ind === "tmax" ? v.toFixed(1).replace(".", ",") + " °C" : ind === "rain" ? Math.round(v) + " mm" : Math.round(v);
+
+function drawHistory() {
+  const city = $("city").value, season = $("season").value, ind = $("indicator").value;
+  const r = rows(season, city);
+  const xs = r.map(d=>d.year), ys = r.map(d=>d[ind]), t = fit(xs, ys);
+  Plotly.react("history", [
+    {type:"bar", x:xs, y:ys, marker:{color:r.map(d=>PHASE_COLOR[d.phase])},
+     text:r.map(d=>PHASE_EN[d.phase] + ", ONI " + String(d.oni).replace(".", ",")), hovertemplate:"%{x}: %{y}<br>%{text}<extra></extra>"},
+    {type:"scatter", mode:"lines", x:[xs[0], xs[xs.length-1]], y:[t.a+t.b*xs[0], t.a+t.b*xs[xs.length-1]],
+     line:{color:"#0d2619", width:2}, hoverinfo:"skip"}],
+    {margin:{t:30,r:10,b:40,l:50}, showlegend:false, title:{text:cityName(city) + ": " + LABEL[ind], x:0, font:{size:15}},
+     yaxis:{title:LABEL[ind]}}, CFG);
+  const per = t.b*10;
+  $("historyNote").textContent = `Tendência: ${per >= 0 ? "+" : ""}${ind === "tmax" ? per.toFixed(2).replace(".", ",") + " °C" : per.toFixed(1).replace(".", ",")} por década (${xs[0]}-${xs[xs.length-1]}).`;
+  Plotly.react("scatter", [{type:"scatter", mode:"markers", x:r.map(d=>d.oni), y:ys,
+     marker:{color:r.map(d=>PHASE_COLOR[d.phase]), size:r.map(d=>d.year === xs[xs.length-1] ? 13 : 8),
+             line:{color:"#0d2619", width:r.map(d=>d.year === xs[xs.length-1] ? 2 : 0)}},
+     text:xs, hovertemplate:"%{text}: %{y}<br>ONI %{x}<extra></extra>"}],
+    {margin:{t:10,r:10,b:45,l:50}, xaxis:{title:"Índice do El Niño (ONI, °C)"}, yaxis:{title:LABEL[ind]}}, CFG);
+}
+
+function predict(p, oni) {
+  const x = [1, M.next_summer, oni];
+  const centre = x.reduce((s,v,i)=>s+v*p.beta[i],0);
+  let q = 0; for (let i=0;i<3;i++) for (let j=0;j<3;j++) q += x[i]*p.xtx_inv[i][j]*x[j];
+  const half = M.z80 * p.sigma * Math.sqrt(1+q);
+  const low = p.indicator === "tmax" ? centre-half : Math.max(0, centre-half);
+  return {centre, low, high: centre+half};
+}
+
+function drawOutlook() {
+  const city = $("cityOutlook").value, oni = parseFloat($("oni").value);
+  $("oniValue").textContent = oni.toFixed(1).replace(".", ",");
+  const base = rows("DJF", city).filter(d => d.year >= C.base_period[0] && d.year <= C.base_period[1]);
+  const cards = ["hot_days","warm_nights","tmax","rain"].map(ind => {
+    const p = M.params.find(q => q.city === city && q.indicator === ind);
+    const v = predict(p, oni), b = base.reduce((s,d)=>s+d[ind],0)/base.length;
+    return `<div class="card"><div class="muted">${LABEL[ind]}</div><div class="big">${fmt(v.centre, ind)}</div>
+      <div class="range">Faixa de 80%: ${fmt(v.low, ind)} a ${fmt(v.high, ind)}</div>
+      <div class="then">Verão típico de ${C.base_period[0]}-${C.base_period[1]}: ${fmt(b, ind)}</div></div>`;
+  });
+  $("outlookCards").innerHTML = cards.join("");
+  const p0 = M.params.find(q => q.city === city);
+  const fl = $("extrapolation");
+  if (oni > p0.max_oni) { fl.hidden = false;
+    fl.textContent = `Além do recorde: o El Niño de verão mais forte desde 1950 teve índice de ${p0.max_oni.toFixed(1).replace(".", ",")} °C. Acima disso, a estimativa supõe que a relação em linha reta do passado continua valendo, o que ninguém consegue conferir ainda.`;
+  } else fl.hidden = true;
+  const sk = M.skill.filter(s => s.city === city && s.season === "DJF");
+  const hd = sk.find(s => s.indicator === "hot_days"), wn = sk.find(s => s.indicator === "warm_nights");
+  $("skillNote").innerHTML = `<b>Quanto isso acerta?</b> Estimamos cada verão passado de ${cityName(city)} sem deixar o modelo ver aquele ano. ` +
+    `Nos dias de calor extremo, o erro típico foi de ${hd.model_mae.toFixed(1).replace(".", ",")} dias, contra ${hd.naive_mae.toFixed(1).replace(".", ",")} usando só a média dos 30 verões anteriores; ` +
+    `nas noites abafadas, ${wn.model_mae.toFixed(1).replace(".", ",")} contra ${wn.naive_mae.toFixed(1).replace(".", ",")}. É um ganho pequeno: um verão depende muito de um tempo que ninguém consegue prever com meses de antecedência. ` +
+    `O que o modelo faz bem é dar faixas honestas: ${Math.round(hd.share_inside_80*100)}% dos verões passados caíram dentro da faixa de 80% para dias de calor.`;
+}
+
+async function drawWeek() {
+  const ids = C.cities.map(c => c.id).filter(id => C.coords[id]);
+  const lat = ids.map(id => C.coords[id][0]).join(","), lon = ids.map(id => C.coords[id][1]).join(",");
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=temperature_2m_max,temperature_2m_min,wind_gusts_10m_max,precipitation_sum&timezone=America%2FSao_Paulo&forecast_days=7`;
+  let res;
+  try { res = await (await fetch(url)).json(); } catch (e) {
+    $("weekTable").querySelector("tbody").innerHTML = '<tr><td class="muted">Não foi possível carregar a previsão agora. Tente mais tarde.</td></tr>'; return; }
+  if (!Array.isArray(res)) res = [res];
+  if (!res[0] || !res[0].daily) {
+    $("weekTable").querySelector("tbody").innerHTML = '<tr><td class="muted">O serviço de previsão está ocupado agora. Tente de novo em alguns minutos.</td></tr>'; return; }
+  const days = res[0].daily.time;
+  const month = new Date(days[0] + "T12:00").getMonth() + 1;
+  const season = [9,10,11].includes(month) ? "SON" : "DJF";
+  const wk = d => new Date(d + "T12:00").toLocaleDateString("pt-BR", {weekday:"short", day:"numeric"});
+  $("weekTable").querySelector("thead").innerHTML = "<tr><th>Cidade</th>" + days.map(d => `<th class="num">${wk(d)}</th>`).join("") + "</tr>";
+  let hot = 0, nights = 0, windy = 0;
+  const body = ids.map((id, k) => {
+    const t = C.thresholds.find(x => x.city === id && x.season === season), d = res[k].daily;
+    const cells = days.map((_, i) => {
+      const tx = d.temperature_2m_max[i], tn = d.temperature_2m_min[i], g = d.wind_gusts_10m_max[i];
+      const marks = [];
+      if (tx > t.hot_day_above) { marks.push("🔥"); hot++; }
+      if (tn > t.warm_night_above) { marks.push("🌙"); nights++; }
+      if (g >= 60) { marks.push("💨💨"); windy++; } else if (g >= 50) { marks.push("💨"); windy++; }
+      return `<td class="num" title="máx ${tx}°, mín ${tn}°, rajadas ${g} km/h, chuva ${d.precipitation_sum[i]} mm">${Math.round(tx)}°/${Math.round(tn)}°<br>${marks.join("") || "&nbsp;"}</td>`;
+    }).join("");
+    return `<tr><td>${cityName(id)}</td>${cells}</tr>`;
+  }).join("");
+  $("weekTable").querySelector("tbody").innerHTML = body;
+  const g = P.by_gust, calm = g[0].mediana, risky = g[g.length-1].mediana;
+  $("weekNote").innerHTML = `Máx°/mín° por dia. Nesta semana: ${hot} 🔥 dias-cidade, ${nights} 🌙 noites-cidade, ${windy} 💨 dias-cidade. ` +
+    `💨 = rajadas a partir de 50 km/h, 💨💨 = a partir de 60 km/h. Nos dias passados com rajadas acima de 60 km/h, as horas sem luz foram, num dia típico, cerca de ${Math.round(risky/calm)} vezes as de um dia calmo. ` +
+    `A previsão de rajadas vem de outro modelo, diferente do histórico, então trate o 💨 como um aviso aproximado. Réguas de calor usadas: as de ${season === "SON" ? "primavera" : "verão"}. Se aparecer 🔥 ou 💨💨, veja <a href="#actions">o que dá para fazer</a>.`;
+}
+
+let areaSort = {k:"horas_por_cliente", dir:-1};
+function drawAreas() {
+  const year = parseInt($("areaYear").value), q = $("areaSearch").value.trim().toLowerCase();
+  let a = P.areas.filter(r => r.ano === year && r.clientes >= 1000 && r.conjunto.toLowerCase().includes(q));
+  a.sort((x,y) => (x[areaSort.k] > y[areaSort.k] ? 1 : -1) * areaSort.dir);
+  const max = Math.max(...P.areas.filter(r=>r.ano===year).map(r=>r.horas_por_cliente));
+  const title = s => s.toLowerCase().replace(/(^|[\s_])\S/g, m => m.toUpperCase()).replace(/_/g," ");
+  $("areaTable").querySelector("tbody").innerHTML = a.map(r => `<tr><td>${title(r.conjunto)}</td>
+    <td class="num">${r.clientes.toLocaleString("pt-BR")}</td>
+    <td class="num">${r.horas_por_cliente.toFixed(1).replace(".", ",")} h <span class="bar" style="width:${Math.round(60*r.horas_por_cliente/max)}px"></span></td>
+    <td class="num">${Math.round(100*r.parcela_clima)}%</td><td class="num">${Math.round(100*r.parcela_expurgada)}%</td></tr>`).join("");
+}
+
+function drawOutages() {
+  Plotly.react("outageDaily", [{type:"bar", x:P.daily.map(d=>d.d), y:P.daily.map(d=>d.ch/1e6),
+    marker:{color:P.daily.map(d=>d.ch > 2e7 ? "#c2410c" : "#a3a3a3")},
+    customdata:P.daily.map(d=>[d.gust, d.rain]),
+    hovertemplate:"%{x}<br>%{y:.2f} milhões de clientes-hora<br>rajada %{customdata[0]} km/h, chuva %{customdata[1]} mm<extra></extra>"}],
+    {margin:{t:30,r:10,b:40,l:55}, title:{text:"Clientes-hora sem luz, por dia", x:0, font:{size:15}},
+     yaxis:{title:"Milhões"}, bargap:0}, CFG);
+  const ov = P.official_vs_real;
+  const lab = ov.map(r => r.ano + (r.meses < 12 ? "*" : ""));
+  Plotly.react("officialChart", [
+    {type:"bar", name:"Indicador oficial (DEC, com expurgos)", x:lab, y:ov.map(r=>r.oficial), marker:{color:"#a3a3a3"}, hovertemplate:"%{x}: %{y:.1f} h<extra>oficial</extra>"},
+    {type:"bar", name:"Todas as horas sem luz (registros)", x:lab, y:ov.map(r=>r.real), marker:{color:"#c2410c"}, hovertemplate:"%{x}: %{y:.1f} h<extra>todas as horas</extra>"}],
+    {barmode:"group", margin:{t:10,r:10,b:40,l:50}, xaxis:{type:"category"}, yaxis:{title:"Horas por cliente"}, legend:{orientation:"h", y:1.15}}, CFG);
+  const months = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+  const share = months.map((_,i)=>P.month_share[i+1] || 0);
+  Plotly.react("outageMonth", [{type:"bar", x:months, y:share.map(s=>s*100),
+    marker:{color:share.map((_,i)=> i>=9 ? "#c2410c" : "#a3a3a3")}, hovertemplate:"%{x}: %{y:.1f}%<extra></extra>"}],
+    {margin:{t:10,r:10,b:30,l:50}, yaxis:{title:"% das horas do ano"}}, CFG);
+  const od = share.slice(9).reduce((a,b)=>a+b,0);
+  $("monthNote").textContent = `De ${P.last_full_year-2} a ${P.last_full_year}, ${Math.round(od*100)}% de todas as horas sem luz caíram entre outubro e dezembro, quando os temporais de primavera trazem vento forte.`;
+  const years = [...new Set(P.areas.map(r=>r.ano))].sort().reverse();
+  $("areaYear").innerHTML = years.map(y => `<option value="${y}" ${y===P.last_full_year?"selected":""}>${y}${y>P.last_full_year?" (até agora)":""}</option>`).join("");
+  drawAreas();
+}
+
+Promise.all(["climate","outlook","outages"].map(n => fetch(`data/${n}.json`).then(r => r.json()))).then(([c, m, p]) => {
+  C = c; M = m; P = p;
+  const opts = C.cities.map(x => `<option value="${x.id}">${x.name} (${x.state})</option>`).join("");
+  $("city").innerHTML = opts; $("cityOutlook").innerHTML = opts;
+  $("indicator").innerHTML = Object.entries(LABEL).map(([k,v]) => `<option value="${k}" ${k==="hot_days"?"selected":""}>${v}</option>`).join("");
+  $("nextSummer").textContent = `dezembro de ${M.next_summer-1} a fevereiro de ${M.next_summer}`;
+  ["city","season","indicator"].forEach(id => $(id).addEventListener("change", drawHistory));
+  ["cityOutlook","oni"].forEach(id => $(id).addEventListener("input", drawOutlook));
+  $("areaSearch").addEventListener("input", drawAreas); $("areaYear").addEventListener("change", drawAreas);
+  document.querySelectorAll("#areaTable th").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.k; areaSort = {k, dir: areaSort.k === k ? -areaSort.dir : (k === "conjunto" ? 1 : -1)}; drawAreas(); }));
+  drawHistory(); drawOutlook(); drawOutages(); drawWeek();
+});
+</script>
 </body>
 </html>

@@ -1,6 +1,10 @@
 # Pedido de acesso à informação: falta de água por bairro (Sabesp)
 
 A Sabesp publica o nível dos reservatórios, mas **não publica em dados abertos onde e por quanto tempo faltou água**.
+A ARSESP, que fiscaliza a Sabesp, recebe da empresa o registro de cada incidente e de cada interrupção programada
+(Deliberação ARSESP 846/2018, pelo sistema SAFI), mas divulga só relatórios analíticos anuais e painéis agregados
+em Power BI, na sua página de [Painéis de Dados](https://www.arsesp.sp.gov.br/arsesp/transparencia/paineis_de_dados),
+sem a planilha com cada ocorrência, a duração e o bairro.
 Este é um modelo de pedido pela Lei de Acesso à Informação (Lei 12.527/2011) para obter esses dados.
 Qualquer pessoa pode enviar, sem justificar o motivo.
 
@@ -18,7 +22,8 @@ Prezados,
 Com base na Lei 12.527/2011, solicito, em formato aberto (CSV ou planilha), os seguintes dados que a ARSESP recebe ou fiscaliza, para os
 municípios atendidos pela Sabesp na Região Metropolitana de São Paulo, de janeiro de 2023 até a data da resposta:
 
-1. Cada ocorrência de interrupção ou falta de abastecimento de água registrada, com: data e hora de início,
+1. Os registros de incidentes e de interrupções programadas informados pela Sabesp no sistema SAFI, nos termos da
+   Deliberação ARSESP 846/2018, ou seja, cada ocorrência de interrupção ou falta de abastecimento de água, com: data e hora de início,
    data e hora de normalização, município, bairro ou setor de abastecimento, número estimado de imóveis ou
    ligações afetadas e causa registrada (por exemplo, falta de energia, rompimento de adutora, manutenção,
    redução de pressão).
