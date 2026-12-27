@@ -1,0 +1,217 @@
+city,season,year,oni,indicator,expected,low80,high80,extrapolated,max_oni_observed
+Campinas,DJF,2027,0.0,rain,602.11,423.75,780.47,False,2.5
+Campinas,DJF,2027,1.0,rain,608.82,429.29,788.35,False,2.5
+Campinas,DJF,2027,2.0,rain,615.53,432.54,798.53,False,2.5
+Campinas,DJF,2027,2.5,rain,618.89,433.34,804.43,False,2.5
+Campinas,DJF,2027,3.0,rain,622.24,433.63,810.86,True,2.5
+Campinas,DJF,2027,3.5,rain,625.6,433.42,817.78,True,2.5
+Campinas,DJF,2027,0.0,tmax,28.24,26.99,29.48,False,2.5
+Campinas,DJF,2027,1.0,tmax,28.33,27.07,29.58,False,2.5
+Campinas,DJF,2027,2.0,tmax,28.42,27.14,29.7,False,2.5
+Campinas,DJF,2027,2.5,tmax,28.46,27.17,29.76,False,2.5
+Campinas,DJF,2027,3.0,tmax,28.51,27.19,29.83,True,2.5
+Campinas,DJF,2027,3.5,tmax,28.55,27.21,29.9,True,2.5
+Campinas,DJF,2027,0.0,hot_days,20.35,4.37,36.32,False,2.5
+Campinas,DJF,2027,1.0,hot_days,21.65,5.57,37.74,False,2.5
+Campinas,DJF,2027,2.0,hot_days,22.96,6.56,39.35,False,2.5
+Campinas,DJF,2027,2.5,hot_days,23.61,6.99,40.23,False,2.5
+Campinas,DJF,2027,3.0,hot_days,24.26,7.37,41.16,True,2.5
+Campinas,DJF,2027,3.5,hot_days,24.92,7.7,42.13,True,2.5
+Campinas,DJF,2027,0.0,warm_nights,24.45,13.7,35.2,False,2.5
+Campinas,DJF,2027,1.0,warm_nights,29.09,18.26,39.91,False,2.5
+Campinas,DJF,2027,2.0,warm_nights,33.72,22.69,44.75,False,2.5
+Campinas,DJF,2027,2.5,warm_nights,36.04,24.85,47.22,False,2.5
+Campinas,DJF,2027,3.0,warm_nights,38.36,26.99,49.73,True,2.5
+Campinas,DJF,2027,3.5,warm_nights,40.67,29.09,52.26,True,2.5
+Campinas,DJF,2027,0.0,heavy_rain_days,1.09,0.0,3.01,False,2.5
+Campinas,DJF,2027,1.0,heavy_rain_days,1.3,0.0,3.23,False,2.5
+Campinas,DJF,2027,2.0,heavy_rain_days,1.51,0.0,3.47,False,2.5
+Campinas,DJF,2027,2.5,heavy_rain_days,1.61,0.0,3.6,False,2.5
+Campinas,DJF,2027,3.0,heavy_rain_days,1.71,0.0,3.74,True,2.5
+Campinas,DJF,2027,3.5,heavy_rain_days,1.82,0.0,3.88,True,2.5
+Campinas,DJF,2027,0.0,rainy_days,58.51,47.73,69.29,False,2.5
+Campinas,DJF,2027,1.0,rainy_days,58.28,47.43,69.14,False,2.5
+Campinas,DJF,2027,2.0,rainy_days,58.06,47.0,69.12,False,2.5
+Campinas,DJF,2027,2.5,rainy_days,57.95,46.73,69.17,False,2.5
+Campinas,DJF,2027,3.0,rainy_days,57.84,46.43,69.24,True,2.5
+Campinas,DJF,2027,3.5,rainy_days,57.73,46.11,69.34,True,2.5
+Presidente Prudente,DJF,2027,0.0,rain,519.85,358.52,681.18,False,2.5
+Presidente Prudente,DJF,2027,1.0,rain,506.93,344.54,669.32,False,2.5
+Presidente Prudente,DJF,2027,2.0,rain,494.02,328.5,659.54,False,2.5
+Presidente Prudente,DJF,2027,2.5,rain,487.56,319.73,655.39,False,2.5
+Presidente Prudente,DJF,2027,3.0,rain,481.1,310.5,651.71,True,2.5
+Presidente Prudente,DJF,2027,3.5,rain,474.64,300.81,648.48,True,2.5
+Presidente Prudente,DJF,2027,0.0,tmax,30.22,29.14,31.3,False,2.5
+Presidente Prudente,DJF,2027,1.0,tmax,30.33,29.24,31.42,False,2.5
+Presidente Prudente,DJF,2027,2.0,tmax,30.44,29.33,31.55,False,2.5
+Presidente Prudente,DJF,2027,2.5,tmax,30.49,29.37,31.62,False,2.5
+Presidente Prudente,DJF,2027,3.0,tmax,30.55,29.4,31.69,True,2.5
+Presidente Prudente,DJF,2027,3.5,tmax,30.6,29.44,31.76,True,2.5
+Presidente Prudente,DJF,2027,0.0,hot_days,23.44,9.56,37.32,False,2.5
+Presidente Prudente,DJF,2027,1.0,hot_days,24.78,10.81,38.75,False,2.5
+Presidente Prudente,DJF,2027,2.0,hot_days,26.12,11.88,40.36,False,2.5
+Presidente Prudente,DJF,2027,2.5,hot_days,26.79,12.35,41.22,False,2.5
+Presidente Prudente,DJF,2027,3.0,hot_days,27.46,12.78,42.13,True,2.5
+Presidente Prudente,DJF,2027,3.5,hot_days,28.13,13.17,43.08,True,2.5
+Presidente Prudente,DJF,2027,0.0,warm_nights,21.1,11.92,30.28,False,2.5
+Presidente Prudente,DJF,2027,1.0,warm_nights,25.19,15.95,34.43,False,2.5
+Presidente Prudente,DJF,2027,2.0,warm_nights,29.28,19.86,38.69,False,2.5
+Presidente Prudente,DJF,2027,2.5,warm_nights,31.32,21.78,40.87,False,2.5
+Presidente Prudente,DJF,2027,3.0,warm_nights,33.37,23.66,43.07,True,2.5
+Presidente Prudente,DJF,2027,3.5,warm_nights,35.41,25.52,45.3,True,2.5
+Presidente Prudente,DJF,2027,0.0,heavy_rain_days,1.65,0.14,3.17,False,2.5
+Presidente Prudente,DJF,2027,1.0,heavy_rain_days,1.78,0.26,3.3,False,2.5
+Presidente Prudente,DJF,2027,2.0,heavy_rain_days,1.91,0.36,3.46,False,2.5
+Presidente Prudente,DJF,2027,2.5,heavy_rain_days,1.97,0.4,3.54,False,2.5
+Presidente Prudente,DJF,2027,3.0,heavy_rain_days,2.03,0.43,3.63,True,2.5
+Presidente Prudente,DJF,2027,3.5,heavy_rain_days,2.1,0.47,3.73,True,2.5
+Presidente Prudente,DJF,2027,0.0,rainy_days,53.63,42.02,65.25,False,2.5
+Presidente Prudente,DJF,2027,1.0,rainy_days,52.41,40.72,64.11,False,2.5
+Presidente Prudente,DJF,2027,2.0,rainy_days,51.19,39.27,63.11,False,2.5
+Presidente Prudente,DJF,2027,2.5,rainy_days,50.58,38.5,62.67,False,2.5
+Presidente Prudente,DJF,2027,3.0,rainy_days,49.97,37.69,62.26,True,2.5
+Presidente Prudente,DJF,2027,3.5,rainy_days,49.36,36.85,61.88,True,2.5
+Ribeirao Preto,DJF,2027,0.0,rain,580.42,377.32,783.52,False,2.5
+Ribeirao Preto,DJF,2027,1.0,rain,585.72,381.28,790.16,False,2.5
+Ribeirao Preto,DJF,2027,2.0,rain,591.02,382.63,799.4,False,2.5
+Ribeirao Preto,DJF,2027,2.5,rain,593.66,382.38,804.95,False,2.5
+Ribeirao Preto,DJF,2027,3.0,rain,596.31,381.53,811.1,True,2.5
+Ribeirao Preto,DJF,2027,3.5,rain,598.96,380.12,817.8,True,2.5
+Ribeirao Preto,DJF,2027,0.0,tmax,29.61,28.45,30.77,False,2.5
+Ribeirao Preto,DJF,2027,1.0,tmax,29.62,28.44,30.79,False,2.5
+Ribeirao Preto,DJF,2027,2.0,tmax,29.62,28.43,30.81,False,2.5
+Ribeirao Preto,DJF,2027,2.5,tmax,29.62,28.41,30.83,False,2.5
+Ribeirao Preto,DJF,2027,3.0,tmax,29.63,28.39,30.86,True,2.5
+Ribeirao Preto,DJF,2027,3.5,tmax,29.63,28.37,30.88,True,2.5
+Ribeirao Preto,DJF,2027,0.0,hot_days,17.59,1.81,33.37,False,2.5
+Ribeirao Preto,DJF,2027,1.0,hot_days,18.25,2.37,34.14,False,2.5
+Ribeirao Preto,DJF,2027,2.0,hot_days,18.92,2.73,35.11,False,2.5
+Ribeirao Preto,DJF,2027,2.5,hot_days,19.25,2.83,35.66,False,2.5
+Ribeirao Preto,DJF,2027,3.0,hot_days,19.58,2.89,36.27,True,2.5
+Ribeirao Preto,DJF,2027,3.5,hot_days,19.91,2.91,36.91,True,2.5
+Ribeirao Preto,DJF,2027,0.0,warm_nights,22.98,11.15,34.81,False,2.5
+Ribeirao Preto,DJF,2027,1.0,warm_nights,27.5,15.6,39.41,False,2.5
+Ribeirao Preto,DJF,2027,2.0,warm_nights,32.03,19.89,44.16,False,2.5
+Ribeirao Preto,DJF,2027,2.5,warm_nights,34.29,21.99,46.59,False,2.5
+Ribeirao Preto,DJF,2027,3.0,warm_nights,36.55,24.04,49.06,True,2.5
+Ribeirao Preto,DJF,2027,3.5,warm_nights,38.81,26.07,51.56,True,2.5
+Ribeirao Preto,DJF,2027,0.0,heavy_rain_days,1.79,0.0,3.78,False,2.5
+Ribeirao Preto,DJF,2027,1.0,heavy_rain_days,2.08,0.07,4.09,False,2.5
+Ribeirao Preto,DJF,2027,2.0,heavy_rain_days,2.37,0.32,4.41,False,2.5
+Ribeirao Preto,DJF,2027,2.5,heavy_rain_days,2.51,0.44,4.59,False,2.5
+Ribeirao Preto,DJF,2027,3.0,heavy_rain_days,2.66,0.55,4.77,True,2.5
+Ribeirao Preto,DJF,2027,3.5,heavy_rain_days,2.8,0.65,4.95,True,2.5
+Ribeirao Preto,DJF,2027,0.0,rainy_days,59.67,48.32,71.02,False,2.5
+Ribeirao Preto,DJF,2027,1.0,rainy_days,59.65,48.23,71.07,False,2.5
+Ribeirao Preto,DJF,2027,2.0,rainy_days,59.63,47.99,71.28,False,2.5
+Ribeirao Preto,DJF,2027,2.5,rainy_days,59.62,47.82,71.43,False,2.5
+Ribeirao Preto,DJF,2027,3.0,rainy_days,59.61,47.61,71.61,True,2.5
+Ribeirao Preto,DJF,2027,3.5,rainy_days,59.6,47.38,71.83,True,2.5
+Santos,DJF,2027,0.0,rain,769.15,491.55,1046.75,False,2.5
+Santos,DJF,2027,1.0,rain,775.21,495.78,1054.64,False,2.5
+Santos,DJF,2027,2.0,rain,781.27,496.45,1066.08,False,2.5
+Santos,DJF,2027,2.5,rain,784.3,495.51,1073.09,False,2.5
+Santos,DJF,2027,3.0,rain,787.33,493.76,1080.89,True,2.5
+Santos,DJF,2027,3.5,rain,790.36,491.24,1089.47,True,2.5
+Santos,DJF,2027,0.0,tmax,28.48,27.54,29.41,False,2.5
+Santos,DJF,2027,1.0,tmax,28.64,27.7,29.58,False,2.5
+Santos,DJF,2027,2.0,tmax,28.81,27.85,29.77,False,2.5
+Santos,DJF,2027,2.5,tmax,28.89,27.92,29.86,False,2.5
+Santos,DJF,2027,3.0,tmax,28.98,27.99,29.96,True,2.5
+Santos,DJF,2027,3.5,tmax,29.06,28.05,30.06,True,2.5
+Santos,DJF,2027,0.0,hot_days,12.87,6.18,19.55,False,2.5
+Santos,DJF,2027,1.0,hot_days,14.48,7.75,21.21,False,2.5
+Santos,DJF,2027,2.0,hot_days,16.09,9.23,22.95,False,2.5
+Santos,DJF,2027,2.5,hot_days,16.89,9.94,23.85,False,2.5
+Santos,DJF,2027,3.0,hot_days,17.7,10.63,24.77,True,2.5
+Santos,DJF,2027,3.5,hot_days,18.5,11.3,25.71,True,2.5
+Santos,DJF,2027,0.0,warm_nights,18.23,8.94,27.53,False,2.5
+Santos,DJF,2027,1.0,warm_nights,21.99,12.63,31.34,False,2.5
+Santos,DJF,2027,2.0,warm_nights,25.74,16.2,35.28,False,2.5
+Santos,DJF,2027,2.5,warm_nights,27.62,17.94,37.29,False,2.5
+Santos,DJF,2027,3.0,warm_nights,29.49,19.66,39.32,True,2.5
+Santos,DJF,2027,3.5,warm_nights,31.37,21.35,41.38,True,2.5
+Santos,DJF,2027,0.0,heavy_rain_days,1.39,0.0,3.37,False,2.5
+Santos,DJF,2027,1.0,heavy_rain_days,1.53,0.0,3.53,False,2.5
+Santos,DJF,2027,2.0,heavy_rain_days,1.68,0.0,3.72,False,2.5
+Santos,DJF,2027,2.5,heavy_rain_days,1.76,0.0,3.82,False,2.5
+Santos,DJF,2027,3.0,heavy_rain_days,1.83,0.0,3.93,True,2.5
+Santos,DJF,2027,3.5,heavy_rain_days,1.91,0.0,4.04,True,2.5
+Santos,DJF,2027,0.0,rainy_days,65.02,55.8,74.24,False,2.5
+Santos,DJF,2027,1.0,rainy_days,63.84,54.56,73.12,False,2.5
+Santos,DJF,2027,2.0,rainy_days,62.66,53.2,72.12,False,2.5
+Santos,DJF,2027,2.5,rainy_days,62.07,52.48,71.66,False,2.5
+Santos,DJF,2027,3.0,rainy_days,61.48,51.73,71.23,True,2.5
+Santos,DJF,2027,3.5,rainy_days,60.89,50.95,70.82,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,rain,583.01,415.61,750.42,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,rain,585.23,416.72,753.73,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,rain,587.44,415.69,759.2,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,rain,588.55,414.4,762.7,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,rain,589.66,412.63,766.69,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,rain,590.76,410.39,771.14,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,tmax,28.35,27.21,29.48,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,tmax,28.48,27.33,29.62,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,tmax,28.61,27.44,29.77,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,tmax,28.67,27.49,29.86,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,tmax,28.74,27.54,29.94,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,tmax,28.8,27.58,30.03,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,hot_days,20.27,7.67,32.87,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,hot_days,22.08,9.39,34.76,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,hot_days,23.88,10.95,36.81,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,hot_days,24.79,11.67,37.9,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,hot_days,25.69,12.36,39.02,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,hot_days,26.59,13.01,40.17,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,warm_nights,19.78,9.59,29.96,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,warm_nights,23.97,13.72,34.22,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,warm_nights,28.17,17.72,38.62,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,warm_nights,30.27,19.68,40.86,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,warm_nights,32.37,21.6,43.14,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,warm_nights,34.47,23.5,45.44,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,heavy_rain_days,2.03,0.2,3.86,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,heavy_rain_days,2.2,0.36,4.04,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,heavy_rain_days,2.37,0.5,4.25,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,heavy_rain_days,2.46,0.56,4.36,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,heavy_rain_days,2.55,0.61,4.48,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,heavy_rain_days,2.63,0.66,4.6,True,2.5
+Sao Jose dos Campos,DJF,2027,0.0,rainy_days,61.01,51.03,70.98,False,2.5
+Sao Jose dos Campos,DJF,2027,1.0,rainy_days,60.67,50.63,70.72,False,2.5
+Sao Jose dos Campos,DJF,2027,2.0,rainy_days,60.34,50.11,70.58,False,2.5
+Sao Jose dos Campos,DJF,2027,2.5,rainy_days,60.18,49.8,70.56,False,2.5
+Sao Jose dos Campos,DJF,2027,3.0,rainy_days,60.01,49.46,70.56,True,2.5
+Sao Jose dos Campos,DJF,2027,3.5,rainy_days,59.85,49.1,70.6,True,2.5
+Sao Paulo,DJF,2027,0.0,rain,579.94,417.29,742.6,False,2.5
+Sao Paulo,DJF,2027,1.0,rain,594.48,430.76,758.21,False,2.5
+Sao Paulo,DJF,2027,2.0,rain,609.02,442.14,775.91,False,2.5
+Sao Paulo,DJF,2027,2.5,rain,616.29,447.08,785.51,False,2.5
+Sao Paulo,DJF,2027,3.0,rain,623.56,451.55,795.58,True,2.5
+Sao Paulo,DJF,2027,3.5,rain,630.83,455.57,806.1,True,2.5
+Sao Paulo,DJF,2027,0.0,tmax,27.04,25.88,28.19,False,2.5
+Sao Paulo,DJF,2027,1.0,tmax,27.14,25.98,28.31,False,2.5
+Sao Paulo,DJF,2027,2.0,tmax,27.25,26.06,28.44,False,2.5
+Sao Paulo,DJF,2027,2.5,tmax,27.3,26.1,28.51,False,2.5
+Sao Paulo,DJF,2027,3.0,tmax,27.36,26.14,28.58,True,2.5
+Sao Paulo,DJF,2027,3.5,tmax,27.41,26.17,28.66,True,2.5
+Sao Paulo,DJF,2027,0.0,hot_days,18.63,5.51,31.75,False,2.5
+Sao Paulo,DJF,2027,1.0,hot_days,20.7,7.49,33.91,False,2.5
+Sao Paulo,DJF,2027,2.0,hot_days,22.77,9.31,36.23,False,2.5
+Sao Paulo,DJF,2027,2.5,hot_days,23.81,10.15,37.46,False,2.5
+Sao Paulo,DJF,2027,3.0,hot_days,24.84,10.96,38.72,True,2.5
+Sao Paulo,DJF,2027,3.5,hot_days,25.88,11.74,40.01,True,2.5
+Sao Paulo,DJF,2027,0.0,warm_nights,18.89,9.46,28.32,False,2.5
+Sao Paulo,DJF,2027,1.0,warm_nights,22.75,13.25,32.24,False,2.5
+Sao Paulo,DJF,2027,2.0,warm_nights,26.61,16.93,36.28,False,2.5
+Sao Paulo,DJF,2027,2.5,warm_nights,28.53,18.72,38.34,False,2.5
+Sao Paulo,DJF,2027,3.0,warm_nights,30.46,20.49,40.44,True,2.5
+Sao Paulo,DJF,2027,3.5,warm_nights,32.39,22.23,42.55,True,2.5
+Sao Paulo,DJF,2027,0.0,heavy_rain_days,1.29,0.0,2.92,False,2.5
+Sao Paulo,DJF,2027,1.0,heavy_rain_days,1.58,0.0,3.22,False,2.5
+Sao Paulo,DJF,2027,2.0,heavy_rain_days,1.86,0.19,3.53,False,2.5
+Sao Paulo,DJF,2027,2.5,heavy_rain_days,2.0,0.31,3.7,False,2.5
+Sao Paulo,DJF,2027,3.0,heavy_rain_days,2.15,0.43,3.87,True,2.5
+Sao Paulo,DJF,2027,3.5,heavy_rain_days,2.29,0.54,4.04,True,2.5
+Sao Paulo,DJF,2027,0.0,rainy_days,64.31,55.23,73.4,False,2.5
+Sao Paulo,DJF,2027,1.0,rainy_days,63.99,54.85,73.14,False,2.5
+Sao Paulo,DJF,2027,2.0,rainy_days,63.67,54.35,72.99,False,2.5
+Sao Paulo,DJF,2027,2.5,rainy_days,63.51,54.06,72.96,False,2.5
+Sao Paulo,DJF,2027,3.0,rainy_days,63.35,53.75,72.96,True,2.5
+Sao Paulo,DJF,2027,3.5,rainy_days,63.19,53.4,72.98,True,2.5

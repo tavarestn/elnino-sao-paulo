@@ -19,7 +19,7 @@ sem luz quando o tempo fecha.**
 | **Pergunta** | O calor e a chuva extrema em São Paulo são culpa do El Niño, ou do aquecimento de fundo? |
 | **Método** | Índice Oceânico Niño (ONI) da NOAA cruzado com o clima diário de 6 cidades desde 1950, por estação do ano. Uma regressão separa a tendência de longo prazo do efeito do El Niño. |
 | **Resultado** | El Niño forte deixa a primavera mais chuvosa (33 de 36 casos). No calor do verão pesa mais o aquecimento: hoje, um verão neutro tem mais dias de calor extremo que um verão de El Niño antes de 1989. |
-| **Ver** | [Página para leigos](https://tavarestn.github.io/elnino-sao-paulo/) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
+| **Ver** | [Página para leigos](https://tavarestn.github.io/elnino-sao-paulo/) · [interactive page in English](https://tavarestn.github.io/elnino-sao-paulo/en/) · [o que esperar e o que fazer (EN)](docs/ACTIONS.md) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
 | **Falta de luz** | Na área da Enel SP, três temporais concentram cerca de 40% das horas sem luz de cada ano, e um cliente de Juquitiba ficou 101 horas sem luz em 2025, contra 1 hora no Brigadeiro. |
 | **Atualização** | Toda segunda-feira o próprio GitHub baixa os dias novos, refaz as contas e os gráficos. |
 
@@ -94,6 +94,20 @@ O cliente ficou sem luz do mesmo jeito. A tabela por área está em `data/proces
 
 > Falta de água: a Sabesp não publica em dados abertos onde e por quanto tempo faltou água. Deixamos pronto um
 > [pedido pela Lei de Acesso à Informação](docs/PEDIDO_LAI_SABESP.md) para quem quiser ajudar a abrir esses dados.
+
+## O que esperar deste verão e o que fazer
+
+A [página interativa em inglês](https://tavarestn.github.io/elnino-sao-paulo/en/) deixa escolher a cidade e a força
+do El Niño e mostra a faixa esperada para o verão de dezembro de 2026 a fevereiro de 2027. Para São Paulo, com o
+El Niño mais forte já visto num verão, a estimativa é de **24 dias de calor extremo** (faixa de 80%: 10 a 37) e
+**29 noites abafadas** (19 a 38), contra 8 e 9 num verão típico de 1961-1990.
+
+Testado em cada verão passado, o modelo erra quase tanto quanto uma média simples dos 30 anos anteriores, porque um
+verão depende de tempo que não dá para prever com meses de antecedência. O que ele faz bem é dar faixas honestas:
+cerca de 80% dos verões passados caíram dentro da faixa de 80%. O teste está em `data/processed/perspectiva_teste_de_acerto.csv`.
+
+O que governos, escolas, empresas, a distribuidora e cada pessoa podem fazer, com exemplos de outros países e as
+fontes, está em [docs/ACTIONS.md](docs/ACTIONS.md) (em inglês, para circular fora do Brasil).
 
 ## Como ler e o que não dá para concluir
 

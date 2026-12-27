@@ -1,0 +1,73 @@
+city,season,indicator,seasons_tested,model_mae,naive_mae,skill,share_inside_80
+Campinas,DJF,rain,66,109.053,108.457,-0.005,0.833
+Campinas,DJF,tmax,66,0.712,0.703,-0.014,0.864
+Campinas,DJF,hot_days,66,8.711,8.913,0.023,0.879
+Campinas,DJF,warm_nights,66,6.898,7.618,0.094,0.773
+Campinas,DJF,heavy_rain_days,66,1.191,1.222,0.026,0.848
+Campinas,DJF,rainy_days,66,6.951,7.053,0.015,0.773
+Presidente Prudente,DJF,rain,66,102.081,104.614,0.024,0.758
+Presidente Prudente,DJF,tmax,66,0.655,0.674,0.028,0.758
+Presidente Prudente,DJF,hot_days,66,8.293,8.296,0.0,0.818
+Presidente Prudente,DJF,warm_nights,66,5.894,6.324,0.068,0.818
+Presidente Prudente,DJF,heavy_rain_days,66,0.964,0.938,-0.028,0.788
+Presidente Prudente,DJF,rainy_days,66,7.667,7.916,0.031,0.742
+Ribeirao Preto,DJF,rain,66,126.555,129.353,0.022,0.788
+Ribeirao Preto,DJF,tmax,66,0.631,0.632,0.001,0.848
+Ribeirao Preto,DJF,hot_days,66,8.57,8.167,-0.049,0.909
+Ribeirao Preto,DJF,warm_nights,66,7.25,8.218,0.118,0.788
+Ribeirao Preto,DJF,heavy_rain_days,66,1.273,1.305,0.024,0.788
+Ribeirao Preto,DJF,rainy_days,66,6.533,6.531,-0.0,0.773
+Santos,DJF,rain,66,160.719,165.935,0.031,0.848
+Santos,DJF,tmax,66,0.589,0.62,0.049,0.773
+Santos,DJF,hot_days,66,4.133,4.314,0.042,0.818
+Santos,DJF,warm_nights,66,6.338,6.597,0.039,0.742
+Santos,DJF,heavy_rain_days,66,1.193,1.202,0.007,0.833
+Santos,DJF,rainy_days,66,5.835,6.386,0.086,0.788
+Sao Jose dos Campos,DJF,rain,66,105.824,102.934,-0.028,0.773
+Sao Jose dos Campos,DJF,tmax,66,0.684,0.729,0.063,0.773
+Sao Jose dos Campos,DJF,hot_days,66,7.24,7.607,0.048,0.879
+Sao Jose dos Campos,DJF,warm_nights,66,6.665,6.937,0.039,0.727
+Sao Jose dos Campos,DJF,heavy_rain_days,66,1.139,1.105,-0.031,0.833
+Sao Jose dos Campos,DJF,rainy_days,66,6.532,6.467,-0.01,0.803
+Sao Paulo,DJF,rain,66,105.647,102.855,-0.027,0.758
+Sao Paulo,DJF,tmax,66,0.708,0.726,0.025,0.803
+Sao Paulo,DJF,hot_days,66,7.435,7.753,0.041,0.864
+Sao Paulo,DJF,warm_nights,66,6.311,6.593,0.043,0.773
+Sao Paulo,DJF,heavy_rain_days,66,1.052,1.041,-0.011,0.864
+Sao Paulo,DJF,rainy_days,66,6.007,5.935,-0.012,0.682
+Campinas,SON,rain,67,77.952,83.794,0.07,0.806
+Campinas,SON,tmax,67,1.178,1.208,0.025,0.851
+Campinas,SON,hot_days,67,9.295,9.472,0.019,0.91
+Campinas,SON,warm_nights,67,6.347,7.241,0.123,0.91
+Campinas,SON,heavy_rain_days,67,0.856,0.88,0.027,0.896
+Campinas,SON,rainy_days,67,5.847,6.133,0.047,0.821
+Presidente Prudente,SON,rain,67,91.092,89.957,-0.013,0.791
+Presidente Prudente,SON,tmax,67,1.309,1.308,-0.001,0.836
+Presidente Prudente,SON,hot_days,67,10.073,10.198,0.012,0.896
+Presidente Prudente,SON,warm_nights,67,7.411,7.777,0.047,0.836
+Presidente Prudente,SON,heavy_rain_days,67,1.073,1.032,-0.039,0.866
+Presidente Prudente,SON,rainy_days,67,6.012,6.261,0.04,0.776
+Ribeirao Preto,SON,rain,67,79.216,82.355,0.038,0.851
+Ribeirao Preto,SON,tmax,67,1.131,1.175,0.037,0.866
+Ribeirao Preto,SON,hot_days,67,9.709,10.361,0.063,0.896
+Ribeirao Preto,SON,warm_nights,67,8.449,8.73,0.032,0.896
+Ribeirao Preto,SON,heavy_rain_days,67,0.856,0.846,-0.011,0.821
+Ribeirao Preto,SON,rainy_days,67,6.844,7.092,0.035,0.821
+Santos,SON,rain,67,87.982,91.245,0.036,0.806
+Santos,SON,tmax,67,0.492,0.598,0.177,0.791
+Santos,SON,hot_days,67,3.403,3.86,0.119,0.836
+Santos,SON,warm_nights,67,4.0,5.143,0.222,0.806
+Santos,SON,heavy_rain_days,67,0.587,0.589,0.003,0.91
+Santos,SON,rainy_days,67,6.132,6.121,-0.002,0.791
+Sao Jose dos Campos,SON,rain,67,65.148,68.764,0.053,0.776
+Sao Jose dos Campos,SON,tmax,67,1.114,1.12,0.006,0.821
+Sao Jose dos Campos,SON,hot_days,67,8.791,8.571,-0.026,0.881
+Sao Jose dos Campos,SON,warm_nights,67,5.214,6.45,0.192,0.791
+Sao Jose dos Campos,SON,heavy_rain_days,67,0.789,0.789,-0.001,0.881
+Sao Jose dos Campos,SON,rainy_days,67,5.798,5.91,0.019,0.836
+Sao Paulo,SON,rain,67,73.559,76.339,0.036,0.806
+Sao Paulo,SON,tmax,67,1.024,1.052,0.027,0.851
+Sao Paulo,SON,hot_days,67,6.95,6.968,0.003,0.866
+Sao Paulo,SON,warm_nights,67,4.591,5.473,0.161,0.836
+Sao Paulo,SON,heavy_rain_days,67,1.027,1.031,0.005,0.866
+Sao Paulo,SON,rainy_days,67,6.421,6.435,0.002,0.791

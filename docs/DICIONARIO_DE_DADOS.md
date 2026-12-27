@@ -183,3 +183,58 @@ Os 10 dias com mais clientes-hora sem luz. Mesmas colunas de `energia_diario.csv
 | `dias` | Dias nessa faixa |
 | `mediana` | Clientes-hora sem luz num dia típico da faixa |
 | `media` | Média de clientes-hora (puxada pelos piores dias) |
+
+## O que esperar (perspectiva e teste de acerto)
+
+## data/processed/perspectiva_proximo_verao.csv
+
+Estimativa para o próximo verão, com a mesma regressão de `efeitos_tendencia_el_nino.csv`, em vários cenários de El Niño.
+
+| Coluna | Descrição |
+|---|---|
+| `city` | Cidade |
+| `season` | `DJF` |
+| `year` | Ano do verão (o de janeiro) |
+| `oni` | Cenário de força do El Niño, em °C |
+| `indicator` | Indicador estimado |
+| `expected` | Valor central |
+| `low80` | Limite inferior da faixa de 80% |
+| `high80` | Limite superior da faixa de 80% |
+| `extrapolated` | `True` se o cenário passa do maior ONI já visto nessa estação (a reta pode não valer) |
+| `max_oni_observed` | Maior ONI observado nessa estação desde 1950 |
+
+## data/processed/perspectiva_teste_de_acerto.csv
+
+Cada estação passada é prevista sem que o modelo a veja, e o erro é comparado com um palpite simples: a média dos 30 anos anteriores.
+
+| Coluna | Descrição |
+|---|---|
+| `city` | Cidade |
+| `season` | `DJF` ou `SON` |
+| `indicator` | Indicador |
+| `seasons_tested` | Estações testadas |
+| `model_mae` | Erro médio do modelo (em módulo) |
+| `naive_mae` | Erro médio do palpite simples |
+| `skill` | Ganho do modelo sobre o palpite simples (0 = nenhum, 0,10 = 10% menos erro) |
+| `share_inside_80` | Parte das estações que caiu dentro da faixa de 80% (o ideal é perto de 0,8) |
+
+## data/processed/verao_el_nino_forte_analogos.csv
+
+Verões passados com El Niño forte (ONI ≥ 1,5), para comparar com o atual.
+
+| Coluna | Descrição |
+|---|---|
+| `city` | Cidade |
+| `season` | `DJF` |
+| `year` | Ano |
+| `oni` | ONI daquele verão |
+| `indicator` | Indicador |
+| `observed` | Valor observado |
+| `above_trend` | Quanto ficou acima (ou abaixo) do que a tendência sozinha daria naquele ano |
+
+## data/processed/energia_por_mes.csv
+
+| Coluna | Descrição |
+|---|---|
+| `mes` | Mês (1 a 12) |
+| `parcela` | Parte das horas sem luz do período que caiu nesse mês |

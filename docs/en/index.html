@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Niño or warming? São Paulo's heat, rain and blackouts in open data</title>
+<meta name="description" content="Interactive, open-data look at São Paulo state: what the record 2026 El Niño changes, what long-term warming already changed, what to expect this summer, who loses power in storms, and what can be done.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly-basic.min.js"></script>
+<style>
+  :root { --bg:#0d2619; --lime:#c5f03a; --ink:#f4f7f1; --muted:#b7c4b9; --card:#13331f; --line:#2a4a35; --warm:#f08a4b; --cold:#7aa7ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  header, main, footer { max-width:960px; margin:0 auto; padding:0 18px; }
+  header { padding-top:40px; }
+  nav { display:flex; gap:14px; flex-wrap:wrap; font-size:.9rem; margin-bottom:22px; }
+  nav a { color:var(--muted); text-decoration:none; } nav a:hover { color:var(--lime); }
+  .kicker { color:var(--lime); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
+  h1 { font-size:clamp(1.8rem,5vw,2.8rem); line-height:1.1; margin:.3em 0; }
+  h2 { font-size:1.45rem; margin:0 0 .3em; }
+  h3 { font-size:1.05rem; margin:1.2em 0 .3em; color:var(--lime); }
+  .lead { color:var(--muted); font-size:1.08rem; max-width:720px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:28px 0; }
+  .stat, .card { background:var(--card); border-radius:14px; padding:16px; }
+  .stat b { display:block; font-size:1.9rem; color:var(--lime); line-height:1.1; }
+  .stat span, .muted { color:var(--muted); font-size:.92rem; }
+  section { margin:56px 0; scroll-margin-top:16px; }
+  section > p { color:var(--muted); max-width:760px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; align-items:center; }
+  select, input[type=search] { background:#0a1f14; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:.95rem; }
+  input[type=range] { width:220px; accent-color:var(--lime); }
+  .chart { background:#fff; border-radius:12px; min-height:340px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card .big { font-size:1.7rem; font-weight:700; color:var(--lime); }
+  .card .range { color:var(--muted); font-size:.88rem; }
+  .card .then { font-size:.85rem; color:var(--ink); margin-top:6px; }
+  .flag { background:#3a2a10; border-left:4px solid var(--warm); padding:10px 14px; border-radius:8px; margin:12px 0; font-size:.92rem; }
+  .note { background:var(--card); border-left:4px solid var(--lime); padding:12px 16px; border-radius:8px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--lime); font-weight:600; cursor:pointer; user-select:none; }
+  td.num, th.num { text-align:right; }
+  .bar { display:inline-block; height:8px; background:var(--warm); border-radius:4px; vertical-align:middle; }
+  .tablewrap { max-height:420px; overflow:auto; background:var(--card); border-radius:12px; padding:6px 10px; }
+  .actions { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; }
+  .actions .card h3 { margin-top:0; }
+  .actions ul { padding-left:18px; margin:6px 0 0; }
+  .actions li { margin:6px 0; color:var(--ink); }
+  .tag { display:inline-block; font-size:.72rem; padding:2px 8px; border-radius:10px; background:#24452f; color:var(--lime); margin-left:6px; }
+  a { color:var(--lime); }
+  footer { padding:28px 18px 56px; color:var(--muted); font-size:.88rem; }
+</style>
+</head>
+<body>
+<header>
+  <nav><a href="#explore">Explore a city</a><a href="#outlook">What to expect</a><a href="#power">Power cuts</a><a href="#actions">What can be done</a><a href="#method">How it works</a><a href="../">Português</a></nav>
+  <div class="kicker">Open data · 6 cities in São Paulo state · 1950 to 2026</div>
+  <h1>El Niño or warming? São Paulo's heat, rain and blackouts</h1>
+  <p class="lead">The 2026 El Niño is the strongest on record. This page separates what El Niño changes from what decades of warming already changed, estimates what this summer may bring, shows who loses power when storms hit, and lists what can be done about it. Every number comes from public data and open code.</p>
+  <div class="stats" id="stats">
+    <div class="stat"><b>+2.73 °C</b><span>El Niño index in Sep-Nov 2026, the highest since records began in 1950</span></div>
+    <div class="stat"><b>16 vs 11</b><span>extreme-heat days: a summer <em>without</em> El Niño today vs a summer <em>with</em> El Niño before 1989</span></div>
+    <div class="stat"><b>~40%</b><span>of a year's hours without power in Enel SP's area came from a single storm, in 2023, 2024 and 2025</span></div>
+  </div>
+</header>
+<main>
+
+<section id="explore">
+  <h2>Explore a city</h2>
+  <p>Each bar is one season. Orange seasons had El Niño, blue had La Niña, grey were neutral. The line is the long-term trend. Pick a city and a measure.</p>
+  <div class="controls">
+    <select id="city" aria-label="City"></select>
+    <select id="season" aria-label="Season"><option value="DJF">Summer (Dec-Feb)</option><option value="SON">Spring (Sep-Nov)</option></select>
+    <select id="indicator" aria-label="Measure"></select>
+  </div>
+  <div id="history" class="chart"></div>
+  <p class="muted" id="historyNote"></p>
+  <h3>Does El Niño make a difference?</h3>
+  <p class="muted">Same seasons, now placed by the strength of El Niño (left: La Niña, right: strong El Niño). If the dots climb to the right, El Niño pushes this measure up.</p>
+  <div id="scatter" class="chart"></div>
+</section>
+
+<section id="outlook">
+  <h2>What to expect this summer</h2>
+  <p>A statistical outlook for <strong id="nextSummer"></strong>, built from 76 summers: the long-term trend plus the effect of El Niño. Move the slider to see how much El Niño strength changes the picture. Forecasts from the World Meteorological Organization put this summer's El Niño near +3.7 °C in the Niño 3.4 region, beyond anything in the record.</p>
+  <div class="controls">
+    <select id="cityOutlook" aria-label="City for outlook"></select>
+    <label class="muted">El Niño strength (ONI): <strong id="oniValue"></strong> °C</label>
+    <input type="range" id="oni" min="0" max="3.5" step="0.1" value="2.5">
+  </div>
+  <div id="extrapolation" class="flag" hidden></div>
+  <div class="grid" id="outlookCards"></div>
+  <div class="note" style="margin-top:14px" id="skillNote"></div>
+</section>
+
+<section id="power">
+  <h2>Power cuts: who stays in the dark</h2>
+  <p>Every unplanned power cut that Enel SP (the utility for São Paulo city and 23 nearby municipalities, about 8 million customers) reported to the regulator ANEEL, measured in <em>customer-hours</em>: customers without power times the hours until it came back.</p>
+  <div id="outageDaily" class="chart"></div>
+  <h3>Storm season is October to December</h3>
+  <p class="muted" id="monthNote"></p>
+  <div id="outageMonth" class="chart" style="min-height:280px"></div>
+  <h3>Find your area</h3>
+  <p class="muted">Hours a typical customer of each area spent without power, counting every cut, including those the regulator lets the utility leave out of its official target ("exclusions" for critical days and emergencies). Areas are ANEEL's "conjuntos", usually named after the neighbourhood or town they serve. "Weather" is the share caused by wind, trees or lightning; "Excluded" is the share left out of the official target. Tap a column to sort.</p>
+  <div class="controls">
+    <input type="search" id="areaSearch" placeholder="Search an area, e.g. Parelheiros" aria-label="Search area">
+    <select id="areaYear" aria-label="Year"></select>
+  </div>
+  <div class="tablewrap"><table id="areaTable"><thead><tr>
+    <th data-k="conjunto">Area</th><th class="num" data-k="clientes">Customers</th><th class="num" data-k="horas_por_cliente">Hours / customer ▾</th><th class="num" data-k="parcela_clima">Weather</th><th class="num" data-k="parcela_expurgada">Excluded</th>
+  </tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="actions">
+  <h2>What can be done</h2>
+  <p>The data point to two different problems that need different answers. Heat is a slow, steady rise, made worse by El Niño, and mostly hurts the elderly, outdoor workers, children in hot classrooms and people without shelter. Blackouts come from a few windy days a year, and hit outlying, tree-lined areas hardest. Below, what each group can do, with examples already in use elsewhere.</p>
+  <div class="actions">
+    <div class="card"><h3>City and state governments</h3><ul>
+      <li><b>Trigger heat measures from the forecast, not the thermometer.</b> Rio de Janeiro and, since 2025, São Paulo city have heat protocols with alert levels; at its top alert levels São Paulo's protocol foresees suspending classes and restricting outdoor events. The data here show these thresholds have been crossed more often every decade.</li>
+      <li><b>Restrict outdoor work in the hottest hours.</b> In the June-July 2025 European heatwave, more than half of Italy's regions banned outdoor work from 12:30 to 16:00.</li>
+      <li><b>Cooling centres where people live.</b> Heat deaths among the elderly concentrate in São Paulo's outskirts, which is also where many of the longest blackouts happen.</li>
+      <li><b>Prune before storm season.</b> 63% of the hours without power in 2023-2025 fell in October to December. Tree work done in winter pays off in spring.</li>
+    </ul></div>
+    <div class="card"><h3>Schools</h3><ul>
+      <li><b>Plan for heat days the way you plan for rain days:</b> shorter hours, moving sports and outdoor time to the morning, or remote classes on the worst days. France closed nearly 1,900 schools during the 2025 heatwave.</li>
+      <li><b>Fix the building, not just the calendar:</b> shade, ventilation, water fountains and cooling in the hottest schools first. Studies of Brazilian capitals found many schools sit in urban heat islands several degrees hotter than the city average.</li>
+    </ul></div>
+    <div class="card"><h3>Employers</h3><ul>
+      <li><b>Remote or hybrid work on alert days</b> for jobs that allow it: fewer people commuting in extreme heat or through a storm, and less load on transport.</li>
+      <li><b>Shift outdoor and warehouse work</b> to the cooler hours, with water, shade and breaks.</li>
+      <li><b>Have a blackout plan</b> for October to December: backup power for critical equipment, and a rule for sending people home safely before a forecast storm.</li>
+    </ul></div>
+    <div class="card"><h3>The power utility and the regulator</h3><ul>
+      <li><b>Publish the full picture.</b> About 70% of the hours without power fell on days that can be excluded from the official indicator. Reporting both numbers side by side would show what customers actually go through.</li>
+      <li><b>Target the worst areas.</b> A customer in Juquitiba lost about 100 hours of power in 2025, one in the city centre about 3. Undergrounding, stronger poles and more crews should go first where the hours are highest.</li>
+      <li><b>Pre-position crews</b> when forecasts show strong gusts: the cost of a storm is driven by how long restoration takes.</li>
+    </ul></div>
+    <div class="card"><h3>You</h3><ul>
+      <li><b>Check on older neighbours and relatives</b> on hot days, especially at night: warm nights are rising fastest, and the body does not get to recover.</li>
+      <li><b>Look up your area</b> in the table above. If it loses power often, plan for it: medicines that need a fridge, phone charging, water if your building pumps it.</li>
+      <li><b>Follow Defesa Civil alerts</b> (SMS to 40199 with your postcode) and, in an emergency, call 199.</li>
+    </ul></div>
+    <div class="card"><h3>Researchers and journalists</h3><ul>
+      <li><b>Reuse everything.</b> Tables, code and charts are open. Add a city, test a new question, or check our numbers.</li>
+      <li><b>Help open the missing data:</b> water shortages by neighbourhood are not published. A ready-made <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/PEDIDO_LAI_SABESP.md">access-to-information request</a> is in the repository.</li>
+    </ul></div>
+  </div>
+  <p class="muted" style="margin-top:16px">A full version with sources is in <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/ACTIONS.md">ACTIONS.md</a>.</p>
+</section>
+
+<section id="method">
+  <h2>How it works, and what it cannot tell you</h2>
+  <div class="note">
+    <p><b>Data.</b> El Niño: NOAA's Oceanic Niño Index. Weather: the ERA5 reanalysis (a weather model that rebuilds the past from millions of observations on a ~30 km grid), daily since 1950. Power cuts: ANEEL's record of every interruption, 2023 onwards.</p>
+    <p><b>"Extreme heat" is relative to each city:</b> a day hotter than all but the warmest 10% of days of the same season in 1961-1990, in that city. A "warm night" uses the same rule for the minimum.</p>
+    <p><b>Separating El Niño from warming:</b> a regression of each measure on the year and on the El Niño index. The year term is the trend; the index term is El Niño's effect.</p>
+    <p><b>Limits.</b> ERA5 smooths local storms and underestimates gusts. Forecasting one season is hard: the outlook barely beats a 30-year average, so read it as shifted odds, not a promise. The power data start in 2023, and an area's name does not always match the neighbourhood's borders.</p>
+    <p>Plain-language method guide (Portuguese): <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/METODOLOGIA.md">METODOLOGIA.md</a>. Data dictionary: <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/DICIONARIO_DE_DADOS.md">DICIONARIO_DE_DADOS.md</a>.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  Sources: NOAA Climate Prediction Center (ONI); ERA5 / Copernicus via Open-Meteo (CC BY 4.0); ANEEL open data on power interruptions.
+  Code, data and method: <a href="https://github.com/tavarestn/elnino-sao-paulo">github.com/tavarestn/elnino-sao-paulo</a>. Updated weekly (weather) and monthly (power cuts). Want your city here? <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/CONTRIBUTING.md">Add it</a>.
+</footer>
+
+<script>
+const LABEL = {rain:"Total rain (mm)", tmax:"Average daily maximum (°C)", hot_days:"Extreme-heat days",
+  warm_nights:"Warm nights", heavy_rain_days:"Heavy-rain days", rainy_days:"Days with rain"};
+const PHASE_COLOR = {"El Niño":"#c2410c", "La Niña":"#1d4ed8", "Neutro":"#a3a3a3"};
+const PHASE_EN = {"El Niño":"El Niño", "La Niña":"La Niña", "Neutro":"Neutral"};
+const CFG = {displayModeBar:false, responsive:true};
+const $ = id => document.getElementById(id);
+let C, M, P;
+
+function fit(xs, ys) {
+  const n = xs.length, mx = xs.reduce((a,b)=>a+b,0)/n, my = ys.reduce((a,b)=>a+b,0)/n;
+  let sxy = 0, sxx = 0; xs.forEach((x,i)=>{ sxy += (x-mx)*(ys[i]-my); sxx += (x-mx)**2; });
+  const b = sxy/sxx; return {a: my - b*mx, b};
+}
+const rows = (season, city) => C.seasons[season].filter(r => r.city === city);
+const cityName = id => (C.cities.find(c => c.id === id) || {name:id}).name;
+const fmt = (v, ind) => ind === "tmax" ? v.toFixed(1) + " °C" : ind === "rain" ? Math.round(v) + " mm" : Math.round(v);
+
+function drawHistory() {
+  const city = $("city").value, season = $("season").value, ind = $("indicator").value;
+  const r = rows(season, city);
+  const xs = r.map(d=>d.year), ys = r.map(d=>d[ind]), t = fit(xs, ys);
+  Plotly.react("history", [
+    {type:"bar", x:xs, y:ys, marker:{color:r.map(d=>PHASE_COLOR[d.phase])},
+     text:r.map(d=>PHASE_EN[d.phase] + ", ONI " + d.oni), hovertemplate:"%{x}: %{y}<br>%{text}<extra></extra>"},
+    {type:"scatter", mode:"lines", x:[xs[0], xs[xs.length-1]], y:[t.a+t.b*xs[0], t.a+t.b*xs[xs.length-1]],
+     line:{color:"#0d2619", width:2}, hoverinfo:"skip"}],
+    {margin:{t:30,r:10,b:40,l:50}, showlegend:false, title:{text:cityName(city) + ": " + LABEL[ind], x:0, font:{size:15}},
+     yaxis:{title:LABEL[ind]}}, CFG);
+  const per = t.b*10;
+  $("historyNote").textContent = `Trend: ${per >= 0 ? "+" : ""}${ind === "tmax" ? per.toFixed(2) + " °C" : per.toFixed(1)} per decade (${xs[0]}-${xs[xs.length-1]}).`;
+  Plotly.react("scatter", [{type:"scatter", mode:"markers", x:r.map(d=>d.oni), y:ys,
+     marker:{color:r.map(d=>PHASE_COLOR[d.phase]), size:r.map(d=>d.year === xs[xs.length-1] ? 13 : 8),
+             line:{color:"#0d2619", width:r.map(d=>d.year === xs[xs.length-1] ? 2 : 0)}},
+     text:xs, hovertemplate:"%{text}: %{y}<br>ONI %{x}<extra></extra>"}],
+    {margin:{t:10,r:10,b:45,l:50}, xaxis:{title:"El Niño index (ONI, °C)"}, yaxis:{title:LABEL[ind]}}, CFG);
+}
+
+function predict(p, oni) {
+  const x = [1, M.next_summer, oni];
+  const centre = x.reduce((s,v,i)=>s+v*p.beta[i],0);
+  let q = 0; for (let i=0;i<3;i++) for (let j=0;j<3;j++) q += x[i]*p.xtx_inv[i][j]*x[j];
+  const half = M.z80 * p.sigma * Math.sqrt(1+q);
+  const low = p.indicator === "tmax" ? centre-half : Math.max(0, centre-half);
+  return {centre, low, high: centre+half};
+}
+
+function drawOutlook() {
+  const city = $("cityOutlook").value, oni = parseFloat($("oni").value);
+  $("oniValue").textContent = oni.toFixed(1);
+  const base = rows("DJF", city).filter(d => d.year >= C.base_period[0] && d.year <= C.base_period[1]);
+  const cards = ["hot_days","warm_nights","tmax","rain"].map(ind => {
+    const p = M.params.find(q => q.city === city && q.indicator === ind);
+    const v = predict(p, oni), b = base.reduce((s,d)=>s+d[ind],0)/base.length;
+    return `<div class="card"><div class="muted">${LABEL[ind]}</div><div class="big">${fmt(v.centre, ind)}</div>
+      <div class="range">80% range: ${fmt(v.low, ind)} to ${fmt(v.high, ind)}</div>
+      <div class="then">Typical summer in ${C.base_period[0]}-${C.base_period[1]}: ${fmt(b, ind)}</div></div>`;
+  });
+  $("outlookCards").innerHTML = cards.join("");
+  const p0 = M.params.find(q => q.city === city);
+  const fl = $("extrapolation");
+  if (oni > p0.max_oni) { fl.hidden = false;
+    fl.textContent = `Beyond the record: the strongest summer El Niño since 1950 had an index of ${p0.max_oni.toFixed(1)} °C. Above that, the outlook assumes the past straight-line relationship keeps going, which nobody can check yet.`;
+  } else fl.hidden = true;
+  const sk = M.skill.filter(s => s.city === city && s.season === "DJF");
+  const hd = sk.find(s => s.indicator === "hot_days"), wn = sk.find(s => s.indicator === "warm_nights");
+  $("skillNote").innerHTML = `<b>How good is this?</b> We predicted each past summer in ${cityName(city)} without letting the model see it. ` +
+    `For extreme-heat days the typical error was ${hd.model_mae.toFixed(1)} days, against ${hd.naive_mae.toFixed(1)} for simply using the average of the previous 30 summers; ` +
+    `for warm nights, ${wn.model_mae.toFixed(1)} against ${wn.naive_mae.toFixed(1)}. That is a small gain: a single summer depends a lot on weather nobody can forecast months ahead. ` +
+    `What the model does well is give honest ranges: ${Math.round(hd.share_inside_80*100)}% of past summers fell inside its 80% range for heat days.`;
+}
+
+let areaSort = {k:"horas_por_cliente", dir:-1};
+function drawAreas() {
+  const year = parseInt($("areaYear").value), q = $("areaSearch").value.trim().toLowerCase();
+  let a = P.areas.filter(r => r.ano === year && r.clientes >= 1000 && r.conjunto.toLowerCase().includes(q));
+  a.sort((x,y) => (x[areaSort.k] > y[areaSort.k] ? 1 : -1) * areaSort.dir);
+  const max = Math.max(...P.areas.filter(r=>r.ano===year).map(r=>r.horas_por_cliente));
+  const title = s => s.toLowerCase().replace(/(^|[\s_])\S/g, m => m.toUpperCase()).replace(/_/g," ");
+  $("areaTable").querySelector("tbody").innerHTML = a.map(r => `<tr><td>${title(r.conjunto)}</td>
+    <td class="num">${r.clientes.toLocaleString("en")}</td>
+    <td class="num">${r.horas_por_cliente.toFixed(1)} h <span class="bar" style="width:${Math.round(60*r.horas_por_cliente/max)}px"></span></td>
+    <td class="num">${Math.round(100*r.parcela_clima)}%</td><td class="num">${Math.round(100*r.parcela_expurgada)}%</td></tr>`).join("");
+}
+
+function drawOutages() {
+  Plotly.react("outageDaily", [{type:"bar", x:P.daily.map(d=>d.d), y:P.daily.map(d=>d.ch/1e6),
+    marker:{color:P.daily.map(d=>d.ch > 2e7 ? "#c2410c" : "#a3a3a3")},
+    customdata:P.daily.map(d=>[d.gust, d.rain]),
+    hovertemplate:"%{x}<br>%{y:.2f} million customer-hours<br>gust %{customdata[0]} km/h, rain %{customdata[1]} mm<extra></extra>"}],
+    {margin:{t:30,r:10,b:40,l:55}, title:{text:"Customer-hours without power, per day", x:0, font:{size:15}},
+     yaxis:{title:"Millions"}, bargap:0}, CFG);
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const share = months.map((_,i)=>P.month_share[i+1] || 0);
+  Plotly.react("outageMonth", [{type:"bar", x:months, y:share.map(s=>s*100),
+    marker:{color:share.map((_,i)=> i>=9 ? "#c2410c" : "#a3a3a3")}, hovertemplate:"%{x}: %{y:.1f}%<extra></extra>"}],
+    {margin:{t:10,r:10,b:30,l:50}, yaxis:{title:"% of the year's hours"}}, CFG);
+  const od = share.slice(9).reduce((a,b)=>a+b,0);
+  $("monthNote").textContent = `In 2023-${P.last_full_year}, ${Math.round(od*100)}% of all hours without power fell between October and December, when spring storms bring strong winds.`;
+  const years = [...new Set(P.areas.map(r=>r.ano))].sort().reverse();
+  $("areaYear").innerHTML = years.map(y => `<option value="${y}" ${y===P.last_full_year?"selected":""}>${y}${y>P.last_full_year?" (so far)":""}</option>`).join("");
+  drawAreas();
+}
+
+Promise.all(["climate","outlook","outages"].map(n => fetch(`../data/${n}.json`).then(r => r.json()))).then(([c, m, p]) => {
+  C = c; M = m; P = p;
+  const opts = C.cities.map(x => `<option value="${x.id}">${x.name} (${x.state})</option>`).join("");
+  $("city").innerHTML = opts; $("cityOutlook").innerHTML = opts;
+  $("indicator").innerHTML = Object.entries(LABEL).map(([k,v]) => `<option value="${k}" ${k==="hot_days"?"selected":""}>${v}</option>`).join("");
+  $("nextSummer").textContent = `December ${M.next_summer-1} to February ${M.next_summer}`;
+  ["city","season","indicator"].forEach(id => $(id).addEventListener("change", drawHistory));
+  ["cityOutlook","oni"].forEach(id => $(id).addEventListener("input", drawOutlook));
+  $("areaSearch").addEventListener("input", drawAreas); $("areaYear").addEventListener("change", drawAreas);
+  document.querySelectorAll("#areaTable th").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.k; areaSort = {k, dir: areaSort.k === k ? -areaSort.dir : (k === "conjunto" ? 1 : -1)}; drawAreas(); }));
+  drawHistory(); drawOutlook(); drawOutages();
+});
+</script>
+</body>
+</html>

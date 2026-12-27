@@ -81,3 +81,17 @@ def test_summary_matches_tables():
     summary = json.loads((ROOT / "data" / "processed" / "summary.json").read_text())
     events = pd.read_csv(ROOT / "data" / "processed" / "eventos_el_nino.csv")
     assert summary["maiores_el_ninos"][0]["peak_oni"] == events["peak_oni"].iloc[0]
+
+
+def test_outlook_ranges_are_honest(table):
+    """About 80% of past summers should fall inside the 80% range; the model must not be overconfident."""
+    from elnino import outlook
+    h = outlook.hindcast(table, "DJF")
+    assert h["share_inside_80"].between(0.65, 0.95).all()
+
+
+def test_outlook_flags_extrapolation(table):
+    from elnino import outlook
+    p = outlook.predict(table, "DJF", 2027, [1.0, 3.5])
+    assert not p[p["oni"] == 1.0]["extrapolated"].any()
+    assert p[p["oni"] == 3.5]["extrapolated"].all()

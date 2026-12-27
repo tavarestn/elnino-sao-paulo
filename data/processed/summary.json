@@ -163,6 +163,7 @@
         "parcela_do_ano": 0.329
       }
     ],
+    "parcela_out_a_dez": 0.63,
     "area_mais_atingida": {
       "area": "JUQUITIBA",
       "horas_por_cliente": 101.1

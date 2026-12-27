@@ -1,0 +1,253 @@
+city,season,year,oni,indicator,observed,above_trend
+Campinas,DJF,1958,1.69,rain,678.9,31.79
+Campinas,DJF,1973,1.55,rain,411.5,-225.82
+Campinas,DJF,1983,2.14,rain,1002.1,371.3
+Campinas,DJF,1992,1.54,rain,796.9,171.98
+Campinas,DJF,1998,2.22,rain,631.2,10.19
+Campinas,DJF,2016,2.5,rain,711.9,102.64
+Campinas,DJF,2024,1.84,rain,423.5,-180.54
+Campinas,DJF,1958,1.69,tmax,27.6,0.82
+Campinas,DJF,1973,1.55,tmax,28.01,0.91
+Campinas,DJF,1983,2.14,tmax,26.19,-1.13
+Campinas,DJF,1992,1.54,tmax,27.05,-0.45
+Campinas,DJF,1998,2.22,tmax,27.91,0.28
+Campinas,DJF,2016,2.5,tmax,27.69,-0.31
+Campinas,DJF,2024,1.84,tmax,30.02,1.85
+Campinas,DJF,1958,1.69,hot_days,12.0,7.13
+Campinas,DJF,1973,1.55,hot_days,14.0,5.76
+Campinas,DJF,1983,2.14,hot_days,2.0,-8.48
+Campinas,DJF,1992,1.54,hot_days,4.0,-8.5
+Campinas,DJF,1998,2.22,hot_days,16.0,2.16
+Campinas,DJF,2016,2.5,hot_days,17.0,-0.88
+Campinas,DJF,2024,1.84,hot_days,47.0,27.33
+Campinas,DJF,1958,1.69,warm_nights,16.0,12.18
+Campinas,DJF,1973,1.55,warm_nights,19.0,10.7
+Campinas,DJF,1983,2.14,warm_nights,10.0,-1.29
+Campinas,DJF,1992,1.54,warm_nights,9.0,-4.98
+Campinas,DJF,1998,2.22,warm_nights,40.0,24.23
+Campinas,DJF,2016,2.5,warm_nights,44.0,22.85
+Campinas,DJF,2024,1.84,warm_nights,30.0,6.46
+Campinas,DJF,1958,1.69,heavy_rain_days,2.0,0.36
+Campinas,DJF,1973,1.55,heavy_rain_days,0.0,-1.52
+Campinas,DJF,1983,2.14,heavy_rain_days,7.0,5.56
+Campinas,DJF,1992,1.54,heavy_rain_days,4.0,2.63
+Campinas,DJF,1998,2.22,heavy_rain_days,2.0,0.68
+Campinas,DJF,2016,2.5,heavy_rain_days,3.0,1.82
+Campinas,DJF,2024,1.84,heavy_rain_days,0.0,-1.11
+Campinas,DJF,1958,1.69,rainy_days,57.0,-8.73
+Campinas,DJF,1973,1.55,rainy_days,60.0,-4.16
+Campinas,DJF,1983,2.14,rainy_days,74.0,10.88
+Campinas,DJF,1992,1.54,rainy_days,68.0,5.83
+Campinas,DJF,1998,2.22,rainy_days,74.0,12.46
+Campinas,DJF,2016,2.5,rainy_days,65.0,5.34
+Campinas,DJF,2024,1.84,rainy_days,47.0,-11.82
+Presidente Prudente,DJF,1958,1.69,rain,538.8,-31.24
+Presidente Prudente,DJF,1973,1.55,rain,353.7,-205.44
+Presidente Prudente,DJF,1983,2.14,rain,580.6,28.73
+Presidente Prudente,DJF,1992,1.54,rain,410.0,-135.33
+Presidente Prudente,DJF,1998,2.22,rain,608.4,67.43
+Presidente Prudente,DJF,2016,2.5,rain,622.1,94.21
+Presidente Prudente,DJF,2024,1.84,rain,371.2,-150.88
+Presidente Prudente,DJF,1958,1.69,tmax,29.24,0.84
+Presidente Prudente,DJF,1973,1.55,tmax,29.77,0.98
+Presidente Prudente,DJF,1983,2.14,tmax,28.05,-1.01
+Presidente Prudente,DJF,1992,1.54,tmax,29.39,0.1
+Presidente Prudente,DJF,1998,2.22,tmax,29.53,0.08
+Presidente Prudente,DJF,2016,2.5,tmax,29.16,-0.77
+Presidente Prudente,DJF,2024,1.84,tmax,32.64,2.5
+Presidente Prudente,DJF,1958,1.69,hot_days,15.0,11.85
+Presidente Prudente,DJF,1973,1.55,hot_days,15.0,7.44
+Presidente Prudente,DJF,1983,2.14,hot_days,0.0,-10.5
+Presidente Prudente,DJF,1992,1.54,hot_days,10.0,-3.15
+Presidente Prudente,DJF,1998,2.22,hot_days,13.0,-1.91
+Presidente Prudente,DJF,2016,2.5,hot_days,6.0,-14.2
+Presidente Prudente,DJF,2024,1.84,hot_days,63.0,40.45
+Presidente Prudente,DJF,1958,1.69,warm_nights,11.0,7.04
+Presidente Prudente,DJF,1973,1.55,warm_nights,21.0,13.32
+Presidente Prudente,DJF,1983,2.14,warm_nights,8.0,-2.16
+Presidente Prudente,DJF,1992,1.54,warm_nights,10.0,-2.4
+Presidente Prudente,DJF,1998,2.22,warm_nights,43.0,29.12
+Presidente Prudente,DJF,2016,2.5,warm_nights,36.0,17.65
+Presidente Prudente,DJF,2024,1.84,warm_nights,39.0,18.66
+Presidente Prudente,DJF,1958,1.69,heavy_rain_days,3.0,1.95
+Presidente Prudente,DJF,1973,1.55,heavy_rain_days,0.0,-1.18
+Presidente Prudente,DJF,1983,2.14,heavy_rain_days,0.0,-1.27
+Presidente Prudente,DJF,1992,1.54,heavy_rain_days,0.0,-1.35
+Presidente Prudente,DJF,1998,2.22,heavy_rain_days,1.0,-0.4
+Presidente Prudente,DJF,2016,2.5,heavy_rain_days,2.0,0.44
+Presidente Prudente,DJF,2024,1.84,heavy_rain_days,2.0,0.37
+Presidente Prudente,DJF,1958,1.69,rainy_days,62.0,-0.61
+Presidente Prudente,DJF,1973,1.55,rainy_days,42.0,-18.66
+Presidente Prudente,DJF,1983,2.14,rainy_days,68.0,8.64
+Presidente Prudente,DJF,1992,1.54,rainy_days,48.0,-10.19
+Presidente Prudente,DJF,1998,2.22,rainy_days,63.0,5.59
+Presidente Prudente,DJF,2016,2.5,rainy_days,63.0,7.93
+Presidente Prudente,DJF,2024,1.84,rainy_days,40.0,-14.03
+Ribeirao Preto,DJF,1958,1.69,rain,728.6,49.14
+Ribeirao Preto,DJF,1973,1.55,rain,425.7,-232.23
+Ribeirao Preto,DJF,1983,2.14,rain,886.3,242.73
+Ribeirao Preto,DJF,1992,1.54,rain,759.6,128.95
+Ribeirao Preto,DJF,1998,2.22,rain,665.6,43.56
+Ribeirao Preto,DJF,2016,2.5,rain,775.9,179.71
+Ribeirao Preto,DJF,2024,1.84,rain,311.2,-273.51
+Ribeirao Preto,DJF,1958,1.69,tmax,28.85,0.5
+Ribeirao Preto,DJF,1973,1.55,tmax,29.67,1.06
+Ribeirao Preto,DJF,1983,2.14,tmax,27.39,-1.41
+Ribeirao Preto,DJF,1992,1.54,tmax,28.23,-0.74
+Ribeirao Preto,DJF,1998,2.22,tmax,29.37,0.3
+Ribeirao Preto,DJF,2016,2.5,tmax,29.24,-0.17
+Ribeirao Preto,DJF,2024,1.84,tmax,31.59,2.04
+Ribeirao Preto,DJF,1958,1.69,hot_days,12.0,5.75
+Ribeirao Preto,DJF,1973,1.55,hot_days,12.0,3.28
+Ribeirao Preto,DJF,1983,2.14,hot_days,2.0,-8.36
+Ribeirao Preto,DJF,1992,1.54,hot_days,2.0,-9.84
+Ribeirao Preto,DJF,1998,2.22,hot_days,15.0,2.18
+Ribeirao Preto,DJF,2016,2.5,hot_days,9.0,-6.78
+Ribeirao Preto,DJF,2024,1.84,hot_days,47.0,29.91
+Ribeirao Preto,DJF,1958,1.69,warm_nights,13.0,8.86
+Ribeirao Preto,DJF,1973,1.55,warm_nights,14.0,5.77
+Ribeirao Preto,DJF,1983,2.14,warm_nights,2.0,-8.96
+Ribeirao Preto,DJF,1992,1.54,warm_nights,5.0,-8.42
+Ribeirao Preto,DJF,1998,2.22,warm_nights,38.0,22.95
+Ribeirao Preto,DJF,2016,2.5,warm_nights,47.0,27.04
+Ribeirao Preto,DJF,2024,1.84,warm_nights,38.0,15.86
+Ribeirao Preto,DJF,1958,1.69,heavy_rain_days,2.0,0.26
+Ribeirao Preto,DJF,1973,1.55,heavy_rain_days,2.0,0.25
+Ribeirao Preto,DJF,1983,2.14,heavy_rain_days,3.0,1.24
+Ribeirao Preto,DJF,1992,1.54,heavy_rain_days,3.0,1.23
+Ribeirao Preto,DJF,1998,2.22,heavy_rain_days,1.0,-0.77
+Ribeirao Preto,DJF,2016,2.5,heavy_rain_days,3.0,1.22
+Ribeirao Preto,DJF,2024,1.84,heavy_rain_days,0.0,-1.79
+Ribeirao Preto,DJF,1958,1.69,rainy_days,67.0,-1.16
+Ribeirao Preto,DJF,1973,1.55,rainy_days,59.0,-7.32
+Ribeirao Preto,DJF,1983,2.14,rainy_days,78.0,12.92
+Ribeirao Preto,DJF,1992,1.54,rainy_days,65.0,1.02
+Ribeirao Preto,DJF,1998,2.22,rainy_days,76.0,12.76
+Ribeirao Preto,DJF,2016,2.5,rainy_days,67.0,5.98
+Ribeirao Preto,DJF,2024,1.84,rainy_days,44.0,-16.04
+Santos,DJF,1958,1.69,rain,955.9,51.77
+Santos,DJF,1973,1.55,rain,723.2,-151.59
+Santos,DJF,1983,2.14,rain,914.3,59.08
+Santos,DJF,1992,1.54,rain,746.0,-91.61
+Santos,DJF,1998,2.22,rain,808.0,-17.87
+Santos,DJF,2016,2.5,rain,1010.1,219.45
+Santos,DJF,2024,1.84,rain,643.3,-131.7
+Santos,DJF,1958,1.69,tmax,28.16,0.64
+Santos,DJF,1973,1.55,tmax,28.83,1.1
+Santos,DJF,1983,2.14,tmax,27.9,0.03
+Santos,DJF,1992,1.54,tmax,28.33,0.34
+Santos,DJF,1998,2.22,tmax,29.3,1.22
+Santos,DJF,2016,2.5,tmax,28.64,0.32
+Santos,DJF,2024,1.84,tmax,28.88,0.45
+Santos,DJF,1958,1.69,hot_days,7.0,0.07
+Santos,DJF,1973,1.55,hot_days,21.0,12.78
+Santos,DJF,1983,2.14,hot_days,8.0,-1.08
+Santos,DJF,1992,1.54,hot_days,11.0,1.15
+Santos,DJF,1998,2.22,hot_days,20.0,9.63
+Santos,DJF,2016,2.5,hot_days,15.0,3.08
+Santos,DJF,2024,1.84,hot_days,13.0,0.39
+Santos,DJF,1958,1.69,warm_nights,11.0,4.87
+Santos,DJF,1973,1.55,warm_nights,25.0,16.24
+Santos,DJF,1983,2.14,warm_nights,17.0,6.49
+Santos,DJF,1992,1.54,warm_nights,12.0,-0.09
+Santos,DJF,1998,2.22,warm_nights,35.0,21.86
+Santos,DJF,2016,2.5,warm_nights,34.0,17.71
+Santos,DJF,2024,1.84,warm_nights,15.0,-2.69
+Santos,DJF,1958,1.69,heavy_rain_days,3.0,0.98
+Santos,DJF,1973,1.55,heavy_rain_days,1.0,-0.88
+Santos,DJF,1983,2.14,heavy_rain_days,1.0,-0.79
+Santos,DJF,1992,1.54,heavy_rain_days,3.0,1.3
+Santos,DJF,1998,2.22,heavy_rain_days,0.0,-1.65
+Santos,DJF,2016,2.5,heavy_rain_days,3.0,1.51
+Santos,DJF,2024,1.84,heavy_rain_days,1.0,-0.41
+Santos,DJF,1958,1.69,rainy_days,67.0,-8.17
+Santos,DJF,1973,1.55,rainy_days,68.0,-4.96
+Santos,DJF,1983,2.14,rainy_days,82.0,10.51
+Santos,DJF,1992,1.54,rainy_days,63.0,-7.17
+Santos,DJF,1998,2.22,rainy_days,80.0,10.71
+Santos,DJF,2016,2.5,rainy_days,64.0,-2.64
+Santos,DJF,2024,1.84,rainy_days,57.0,-8.47
+Sao Jose dos Campos,DJF,1958,1.69,rain,628.3,51.08
+Sao Jose dos Campos,DJF,1973,1.55,rain,469.8,-108.68
+Sao Jose dos Campos,DJF,1983,2.14,rain,774.8,195.48
+Sao Jose dos Campos,DJF,1992,1.54,rain,657.2,77.13
+Sao Jose dos Campos,DJF,1998,2.22,rain,537.0,-43.57
+Sao Jose dos Campos,DJF,2016,2.5,rain,624.2,42.12
+Sao Jose dos Campos,DJF,2024,1.84,rain,475.2,-107.55
+Sao Jose dos Campos,DJF,1958,1.69,tmax,27.73,0.85
+Sao Jose dos Campos,DJF,1973,1.55,tmax,28.18,0.98
+Sao Jose dos Campos,DJF,1983,2.14,tmax,26.48,-0.93
+Sao Jose dos Campos,DJF,1992,1.54,tmax,27.46,-0.15
+Sao Jose dos Campos,DJF,1998,2.22,tmax,28.5,0.77
+Sao Jose dos Campos,DJF,2016,2.5,tmax,27.9,-0.21
+Sao Jose dos Campos,DJF,2024,1.84,tmax,30.16,1.88
+Sao Jose dos Campos,DJF,1958,1.69,hot_days,11.0,5.43
+Sao Jose dos Campos,DJF,1973,1.55,hot_days,20.0,11.24
+Sao Jose dos Campos,DJF,1983,2.14,hot_days,8.0,-2.89
+Sao Jose dos Campos,DJF,1992,1.54,hot_days,8.0,-4.81
+Sao Jose dos Campos,DJF,1998,2.22,hot_days,22.0,7.91
+Sao Jose dos Campos,DJF,2016,2.5,hot_days,14.0,-3.92
+Sao Jose dos Campos,DJF,2024,1.84,hot_days,42.0,22.37
+Sao Jose dos Campos,DJF,1958,1.69,warm_nights,18.0,12.71
+Sao Jose dos Campos,DJF,1973,1.55,warm_nights,23.0,14.57
+Sao Jose dos Campos,DJF,1983,2.14,warm_nights,8.0,-2.53
+Sao Jose dos Campos,DJF,1992,1.54,warm_nights,13.0,0.58
+Sao Jose dos Campos,DJF,1998,2.22,warm_nights,41.0,27.32
+Sao Jose dos Campos,DJF,2016,2.5,warm_nights,26.0,8.55
+Sao Jose dos Campos,DJF,2024,1.84,warm_nights,20.0,0.87
+Sao Jose dos Campos,DJF,1958,1.69,heavy_rain_days,1.0,-0.44
+Sao Jose dos Campos,DJF,1973,1.55,heavy_rain_days,1.0,-0.57
+Sao Jose dos Campos,DJF,1983,2.14,heavy_rain_days,3.0,1.35
+Sao Jose dos Campos,DJF,1992,1.54,heavy_rain_days,4.0,2.27
+Sao Jose dos Campos,DJF,1998,2.22,heavy_rain_days,0.0,-1.78
+Sao Jose dos Campos,DJF,2016,2.5,heavy_rain_days,1.0,-0.93
+Sao Jose dos Campos,DJF,2024,1.84,heavy_rain_days,1.0,-1.0
+Sao Jose dos Campos,DJF,1958,1.69,rainy_days,62.0,-2.49
+Sao Jose dos Campos,DJF,1973,1.55,rainy_days,59.0,-4.73
+Sao Jose dos Campos,DJF,1983,2.14,rainy_days,71.0,7.78
+Sao Jose dos Campos,DJF,1992,1.54,rainy_days,57.0,-5.77
+Sao Jose dos Campos,DJF,1998,2.22,rainy_days,73.0,10.53
+Sao Jose dos Campos,DJF,2016,2.5,rainy_days,66.0,4.44
+Sao Jose dos Campos,DJF,2024,1.84,rainy_days,56.0,-5.16
+Sao Paulo,DJF,1958,1.69,rain,760.8,140.22
+Sao Paulo,DJF,1973,1.55,rain,451.8,-159.94
+Sao Paulo,DJF,1983,2.14,rain,763.6,157.76
+Sao Paulo,DJF,1992,1.54,rain,558.6,-41.93
+Sao Paulo,DJF,1998,2.22,rain,579.1,-17.89
+Sao Paulo,DJF,2016,2.5,rain,713.4,127.03
+Sao Paulo,DJF,2024,1.84,rain,453.6,-128.06
+Sao Paulo,DJF,1958,1.69,tmax,26.78,0.99
+Sao Paulo,DJF,1973,1.55,tmax,27.11,1.05
+Sao Paulo,DJF,1983,2.14,tmax,25.57,-0.67
+Sao Paulo,DJF,1992,1.54,tmax,26.35,-0.06
+Sao Paulo,DJF,1998,2.22,tmax,27.28,0.77
+Sao Paulo,DJF,2016,2.5,tmax,26.7,-0.14
+Sao Paulo,DJF,2024,1.84,tmax,28.27,1.29
+Sao Paulo,DJF,1958,1.69,hot_days,16.0,10.14
+Sao Paulo,DJF,1973,1.55,hot_days,17.0,8.37
+Sao Paulo,DJF,1983,2.14,hot_days,5.0,-5.48
+Sao Paulo,DJF,1992,1.54,hot_days,7.0,-5.15
+Sao Paulo,DJF,1998,2.22,hot_days,23.0,9.74
+Sao Paulo,DJF,2016,2.5,hot_days,16.0,-0.59
+Sao Paulo,DJF,2024,1.84,hot_days,38.0,19.93
+Sao Paulo,DJF,1958,1.69,warm_nights,13.0,7.72
+Sao Paulo,DJF,1973,1.55,warm_nights,24.0,15.76
+Sao Paulo,DJF,1983,2.14,warm_nights,10.0,-0.21
+Sao Paulo,DJF,1992,1.54,warm_nights,11.0,-0.98
+Sao Paulo,DJF,1998,2.22,warm_nights,39.0,25.84
+Sao Paulo,DJF,2016,2.5,warm_nights,29.0,12.29
+Sao Paulo,DJF,2024,1.84,warm_nights,17.0,-1.28
+Sao Paulo,DJF,1958,1.69,heavy_rain_days,4.0,2.57
+Sao Paulo,DJF,1973,1.55,heavy_rain_days,1.0,-0.4
+Sao Paulo,DJF,1983,2.14,heavy_rain_days,2.0,0.62
+Sao Paulo,DJF,1992,1.54,heavy_rain_days,2.0,0.64
+Sao Paulo,DJF,1998,2.22,heavy_rain_days,1.0,-0.35
+Sao Paulo,DJF,2016,2.5,heavy_rain_days,1.0,-0.31
+Sao Paulo,DJF,2024,1.84,heavy_rain_days,0.0,-1.3
+Sao Paulo,DJF,1958,1.69,rainy_days,65.0,-4.2
+Sao Paulo,DJF,1973,1.55,rainy_days,63.0,-5.14
+Sao Paulo,DJF,1983,2.14,rainy_days,76.0,8.57
+Sao Paulo,DJF,1992,1.54,rainy_days,69.0,2.21
+Sao Paulo,DJF,1998,2.22,rainy_days,79.0,12.63
+Sao Paulo,DJF,2016,2.5,rainy_days,66.0,0.91
+Sao Paulo,DJF,2024,1.84,rainy_days,54.0,-10.53
