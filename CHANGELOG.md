@@ -2,6 +2,13 @@
 
 Mudanças nos dados, nos métodos e erros corrigidos. As atualizações semanais de dados não entram aqui.
 
+## 0.4.0 (dezembro de 2026)
+
+- Falta de luz desde 2018 (antes, 2023) e comparação com o DEC oficial da ANEEL: em 2020-2021 as duas contas batem; de 2023 em diante o oficial ficou em cerca de 7 horas e o real foi a cerca de 20.
+- Painel dos próximos 7 dias na página em inglês, com as réguas de calor de cada cidade e aviso de vento.
+- Imagem de prévia para compartilhar o link.
+- Correção: até 2022 a causa da interrupção vinha separada por " - "; antes ela era lida vazia nesses anos.
+
 ## 0.3.0 (dezembro de 2026)
 
 - Página interativa em inglês (`docs/en/`): explorar cidade, estimar o verão com a força do El Niño, buscar a área de luz.

@@ -188,5 +188,38 @@ def outages_by_gust(g: pd.DataFrame, path: Path):
     ax.set_ylabel("Mil clientes-hora sem luz (mediana)")
     ax.set_ylim(0, g["mediana"].max() / 1e3 * 1.3)
     ax.set_title("Rajadas fortes multiplicam as horas sem luz")
-    _finish(fig, path, "Dias desde 2023, área da Enel SP. A ERA5 subestima rajadas: 11/10/2024 aparece com 42 km/h.",
+    _finish(fig, path, "Dias desde 2018, área da Enel SP. A ERA5 subestima rajadas: 11/10/2024 aparece com 42 km/h.",
+            SOURCE_ENERGY)
+
+
+def official_vs_real(s: pd.DataFrame, path: Path):
+    fig, ax = plt.subplots(figsize=(10, 4.4))
+    x = np.arange(len(s))
+    w = 0.38
+    b1 = ax.bar(x - w / 2, s["oficial"], w, color=GREY, label="Indicador oficial da ANEEL (DEC, com expurgos)")
+    b2 = ax.bar(x + w / 2, s["real"], w, color=WARM, label="Todas as horas sem luz (registros de interrupção)")
+    for bars in (b1, b2):
+        for b in bars:
+            ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 0.3, f"{b.get_height():.1f}", ha="center", fontsize=9)
+    labels = [f"{a}" + ("*" if m < 12 else "") for a, m in zip(s["ano"], s["meses"])]
+    ax.set_xticks(x, labels)
+    ax.set_ylabel("Horas sem luz por cliente no ano")
+    ax.legend(frameon=False, loc="upper left", fontsize=9)
+    ax.set_title("O indicador oficial ficou parado enquanto as horas sem luz triplicaram")
+    _finish(fig, path, "Enel SP, média ponderada pelos clientes de cada área. * ano incompleto (dados até o último mês publicado).",
+            SOURCE_ENERGY)
+
+
+def outages_by_year(y: pd.DataFrame, path: Path):
+    fig, ax = plt.subplots(figsize=(10, 4.2))
+    worst = y["pior_dia"] / 1e6
+    rest = (y["clientes_horas"] - y["pior_dia"]) / 1e6
+    ax.bar(y["ano"], rest, color=GREY, label="Todos os outros dias")
+    ax.bar(y["ano"], worst, bottom=rest, color=WARM, label="O pior dia do ano")
+    for a, r, wv, m in zip(y["ano"], rest, worst, y["meses"]):
+        ax.text(a, r + wv + 2, f"{r + wv:.0f}" + ("*" if m < 12 else ""), ha="center", fontsize=9)
+    ax.set_ylabel("Milhões de clientes-hora sem luz")
+    ax.legend(frameon=False, loc="upper left", fontsize=9)
+    ax.set_title("Desde 2023, a área da Enel SP passa o dobro ou o triplo de horas sem luz")
+    _finish(fig, path, "Só interrupções não programadas. Mesmo sem o pior dia de cada ano, o total quase dobrou. * ano incompleto.",
             SOURCE_ENERGY)

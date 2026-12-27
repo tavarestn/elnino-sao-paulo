@@ -238,3 +238,51 @@ Verões passados com El Niño forte (ONI ≥ 1,5), para comparar com o atual.
 |---|---|
 | `mes` | Mês (1 a 12) |
 | `parcela` | Parte das horas sem luz do período que caiu nesse mês |
+
+## data/processed/energia_por_ano.csv
+
+| Coluna | Descrição |
+|---|---|
+| `ano` | Ano |
+| `clientes_horas` | Clientes-hora sem luz no ano (não programadas) |
+| `clima` | Parte com causa climática |
+| `expurgadas` | Parte que pode ser tirada do indicador oficial |
+| `interrupcoes` | Número de interrupções |
+| `pior_dia` | Clientes-hora do pior dia do ano |
+| `meses` | Meses com dados (12 = ano completo) |
+| `sem_o_pior_dia` | Total do ano sem o pior dia |
+
+## data/processed/energia_oficial_vs_real.csv
+
+O DEC oficial vem do arquivo de indicadores de continuidade da ANEEL (soma dos 12 meses).
+
+| Coluna | Descrição |
+|---|---|
+| `conjunto_id` | Código do conjunto elétrico |
+| `conjunto` | Nome do conjunto |
+| `ano` | Ano |
+| `meses` | Meses com DEC oficial publicado |
+| `clientes` | Clientes do conjunto |
+| `dec_oficial` | DEC oficial: horas sem luz por cliente, depois dos expurgos |
+| `horas_por_cliente` | Todas as horas sem luz por cliente, pelos registros de interrupção |
+| `horas_fora_do_oficial` | Diferença entre as duas |
+
+## data/processed/energia_oficial_vs_real_por_ano.csv
+
+| Coluna | Descrição |
+|---|---|
+| `ano` | Ano |
+| `oficial` | DEC oficial médio, ponderado pelos clientes de cada área |
+| `real` | Horas sem luz por cliente contando tudo, mesma ponderação |
+| `meses` | Meses com dados |
+
+## data/processed/limites_calor_por_cidade.csv
+
+Os valores exatos que definem "calor extremo" e "noite abafada" em cada cidade, para aplicar a dias novos.
+
+| Coluna | Descrição |
+|---|---|
+| `city` | Cidade |
+| `season` | `DJF` ou `SON` |
+| `hot_day_above` | Máxima acima da qual o dia conta como de calor extremo, °C |
+| `warm_night_above` | Mínima acima da qual a noite conta como abafada, °C |

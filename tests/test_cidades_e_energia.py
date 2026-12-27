@@ -33,3 +33,11 @@ def test_outage_tables_add_up():
 def test_storm_days_dominate_each_full_year():
     s = json.loads((PROCESSED / "summary.json").read_text())["energia"]
     assert all(d["parcela_do_ano"] > 0.25 for d in s["tres_piores_dias"])
+
+
+def test_full_count_matches_official_indicator_before_the_big_storms():
+    """In 2020-2021, with no extreme storm, counting every interruption should land close to ANEEL's own DEC.
+    This is the check that the method measures the same thing the regulator does."""
+    s = pd.read_csv(PROCESSED / "energia_oficial_vs_real_por_ano.csv").set_index("ano")
+    for year in (2020, 2021):
+        assert abs(s.loc[year, "real"] / s.loc[year, "oficial"] - 1) < 0.10

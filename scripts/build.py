@@ -45,7 +45,9 @@ def main():
     preds.round(2).to_csv(OUT / "perspectiva_proximo_verao.csv", index=False)
     skill.round(3).to_csv(OUT / "perspectiva_teste_de_acerto.csv", index=False)
     analog.round(2).to_csv(OUT / "verao_el_nino_forte_analogos.csv", index=False)
-    export_web(table, oni, preds, skill, next_summer)
+    cuts = analysis.thresholds(weather)
+    cuts.to_csv(OUT / "limites_calor_por_cidade.csv", index=False)
+    export_web(table, oni, preds, skill, next_summer, cuts)
 
     djf_eras = eras[eras["season"] == "DJF"].groupby(["era", "phase"])["hot_days"].mean().unstack()
     summary = {
@@ -85,7 +87,7 @@ def main():
 WEB = ROOT / "docs" / "data"
 
 
-def export_web(table, oni, preds, skill, next_summer):
+def export_web(table, oni, preds, skill, next_summer, cuts):
     """Small JSON files read by the interactive English page (docs/en/)."""
     WEB.mkdir(parents=True, exist_ok=True)
     cities = data.cities()
@@ -99,6 +101,8 @@ def export_web(table, oni, preds, skill, next_summer):
                     for s in ("DJF", "SON")},
         "oni": [{"date": r.date.strftime("%Y-%m"), "season": r.season, "oni": float(r.oni)} for r in oni.itertuples()],
         "base_period": list(analysis.BASE),
+        "coords": {r.cidade: [r.latitude, r.longitude] for r in cities.itertuples()},
+        "thresholds": cuts.to_dict(orient="records"),
     }
     (WEB / "climate.json").write_text(json.dumps(climate, ensure_ascii=False, separators=(",", ":")))
     model = {"next_summer": next_summer, "z80": float(outlook.Z80),
@@ -128,14 +132,31 @@ def build_energy():
     last_full = max(full)
     a = area[(area["ano"] == last_full) & (area["clientes"] >= 5000)].sort_values("horas_por_cliente")
     top3 = worst.head(3)
-    month = d[d["ano"] <= last_full].groupby(d["data"].dt.month)["clientes_horas"].sum()
+    yearly = energia.yearly(d.drop(columns="ano"))
+    yearly.round(0).to_csv(OUT / "energia_por_ano.csv", index=False)
+    if energia.OFFICIAL.exists():
+        ovr = energia.official_vs_full(area)
+        ovr.round(2).to_csv(OUT / "energia_oficial_vs_real.csv", index=False)
+    else:
+        ovr = pd.read_csv(OUT / "energia_oficial_vs_real.csv")
+    weighted = (ovr.assign(o=ovr["dec_oficial"] * ovr["clientes"], r=ovr["horas_por_cliente"] * ovr["clientes"])
+                .groupby("ano").agg(o=("o", "sum"), r=("r", "sum"), c=("clientes", "sum"), meses=("meses", "max")))
+    ovr_year = pd.DataFrame({"ano": weighted.index, "oficial": weighted["o"] / weighted["c"],
+                             "real": weighted["r"] / weighted["c"], "meses": weighted["meses"]}).reset_index(drop=True)
+    ovr_year.round(2).to_csv(OUT / "energia_oficial_vs_real_por_ano.csv", index=False)
+    charts.official_vs_real(ovr_year, FIG / "09_luz_oficial_vs_real.png")
+    charts.outages_by_year(yearly, FIG / "10_luz_por_ano.png")
+    month = d[d["ano"].between(last_full - 2, last_full)].groupby(d["data"].dt.month)["clientes_horas"].sum()
     month_share = (month / month.sum()).round(4)
     month_share.rename("parcela").rename_axis("mes").reset_index().to_csv(OUT / "energia_por_mes.csv", index=False)
     WEB.mkdir(parents=True, exist_ok=True)
     web = {"daily": [{"d": r.data.strftime("%Y-%m-%d"), "ch": round(r.clientes_horas), "gust": r.rajada_kmh,
                       "rain": r.chuva_mm} for r in d.itertuples()],
            "areas": area.round(3).fillna(0).to_dict(orient="records"),
-           "month_share": month_share.to_dict(), "last_full_year": int(last_full)}
+           "month_share": month_share.to_dict(), "last_full_year": int(last_full),
+           "by_gust": gust.assign(faixa=gust["faixa"].astype(str)).to_dict(orient="records"),
+           "yearly": yearly.round(0).to_dict(orient="records"),
+           "official_vs_real": ovr_year.round(2).to_dict(orient="records")}
     (WEB / "outages.json").write_text(json.dumps(web, ensure_ascii=False, separators=(",", ":"), default=str))
     charts.outages_daily(d, worst, FIG / "06_luz_temporais.png")
     charts.outages_by_area(area, last_full, FIG / "07_luz_por_area.png")
@@ -149,6 +170,8 @@ def build_energy():
                     for y, r in years.iterrows()},
         "tres_piores_dias": [{"data": r.data.strftime("%Y-%m-%d"), "parcela_do_ano": round(r.parcela_do_ano, 3)}
                              for r in top3.itertuples()],
+        "oficial_vs_real": ovr_year.round(2).to_dict(orient="records"),
+        "por_ano_milhoes": {int(r.ano): round(r.clientes_horas / 1e6, 1) for r in yearly.itertuples()},
         "parcela_out_a_dez": round(float(month_share.loc[[10, 11, 12]].sum()), 3),
         "area_mais_atingida": {"area": a.iloc[-1]["conjunto"], "horas_por_cliente": round(a.iloc[-1]["horas_por_cliente"], 1)},
         "area_menos_atingida": {"area": a.iloc[0]["conjunto"], "horas_por_cliente": round(a.iloc[0]["horas_por_cliente"], 1)},

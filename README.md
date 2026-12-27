@@ -20,7 +20,7 @@ sem luz quando o tempo fecha.**
 | **Método** | Índice Oceânico Niño (ONI) da NOAA cruzado com o clima diário de 6 cidades desde 1950, por estação do ano. Uma regressão separa a tendência de longo prazo do efeito do El Niño. |
 | **Resultado** | El Niño forte deixa a primavera mais chuvosa (33 de 36 casos). No calor do verão pesa mais o aquecimento: hoje, um verão neutro tem mais dias de calor extremo que um verão de El Niño antes de 1989. |
 | **Ver** | [Página para leigos](https://tavarestn.github.io/elnino-sao-paulo/) · [interactive page in English](https://tavarestn.github.io/elnino-sao-paulo/en/) · [o que esperar e o que fazer (EN)](docs/ACTIONS.md) · dados em `data/processed/` · [dicionário de dados](docs/DICIONARIO_DE_DADOS.md) |
-| **Falta de luz** | Na área da Enel SP, três temporais concentram cerca de 40% das horas sem luz de cada ano, e um cliente de Juquitiba ficou 101 horas sem luz em 2025, contra 1 hora no Brigadeiro. |
+| **Falta de luz** | Na área da Enel SP, as horas sem luz triplicaram desde 2023 enquanto o indicador oficial ficou parado em cerca de 7 horas por cliente. Um único temporal chega a 40% das horas de um ano, e um cliente de Juquitiba ficou 101 horas sem luz em 2025, contra 1 hora no Brigadeiro. |
 | **Atualização** | Toda segunda-feira o próprio GitHub baixa os dias novos, refaz as contas e os gráficos. |
 
 ## O que os dados mostram
@@ -78,7 +78,7 @@ por 42%, 40% e 33% das horas sem luz do seu ano inteiro.
 ![Vento](docs/figures/08_luz_vento.png)
 
 **7. Vento e árvores são a causa principal.** Cerca de **80%** dos clientes-hora sem luz de 2023 a 2025 têm causa
-registrada como vento, árvore ou raio. Num dia com rajadas acima de 60 km/h, a mediana de horas sem luz é quase
+registrada como vento, árvore ou raio. Num dia com rajadas acima de 60 km/h, a mediana de horas sem luz é mais de
 10 vezes a de um dia calmo.
 
 ![Áreas](docs/figures/07_luz_por_area.png)
@@ -88,7 +88,21 @@ ficou **101 horas** sem luz; de Parelheiros, 61; de Caucaia (Cotia), 59. No Cent
 Uma explicação provável, que estes dados sozinhos não provam: são áreas com rede aérea mais longa, mais árvores
 perto dos fios e mais distantes das equipes.
 
-**9. A maior parte não entra no indicador oficial.** Cerca de **70%** dessas horas sem luz caíram em dias que a
+![Oficial x real](docs/figures/09_luz_oficial_vs_real.png)
+
+**9. O indicador oficial ficou parado enquanto as horas sem luz triplicaram.** Em 2020 e 2021, somar todas as
+interrupções dá quase exatamente o DEC oficial da ANEEL (7,3 contra 7,5 horas por cliente), o que confirma que as duas
+contas medem a mesma coisa. De 2023 em diante, o DEC oficial ficou perto de **7 horas** por ano, enquanto as horas
+que o cliente realmente passou sem luz foram para cerca de **20**.
+
+![Por ano](docs/figures/10_luz_por_ano.png)
+
+**10. Está piorando, e não só por causa dos temporais.** A área da Enel SP passou de 48 a 57 milhões de clientes-hora
+sem luz por ano (2018-2021) para 149 a 167 milhões (2023-2025). Mesmo tirando o pior dia de cada ano, o total quase
+dobrou. Em 2026, até outubro, o ano voltou ao nível antigo: a primavera mais chuvosa da série não trouxe um grande
+vendaval, mais um sinal de que é o vento, e não a chuva, que derruba a rede.
+
+**11. A maior parte não entra no indicador oficial.** Cerca de **70%** dessas horas sem luz caíram em dias que a
 regra da ANEEL permite tirar do indicador usado para as metas da distribuidora e as compensações aos clientes (os "expurgos" de dias críticos e emergências).
 O cliente ficou sem luz do mesmo jeito. A tabela por área está em `data/processed/energia_por_area_ano.csv`.
 
@@ -120,7 +134,10 @@ fontes, está em [docs/ACTIONS.md](docs/ACTIONS.md) (em inglês, para circular f
   Chuva forte é um dia acima do 1% mais chuvoso de 1961-1990.
 - **Correlação não é causa.** A regressão separa tendência e El Niño, mas outros fatores (urbanização,
   Atlântico Sul) também contam. Os intervalos e p-valores estão em `data/processed/efeitos_tendencia_el_nino.csv`.
-- **Falta de luz começa em 2023 e 2026 vai até outubro.** São os meses que a ANEEL já publicou. A área de cada
+- **Falta de luz vai de 2018 a outubro de 2026.** São os meses que a ANEEL já publicou; os temporais de dezembro
+  de 2026 ainda não entraram. Não dá para descartar que parte do salto de 2023 venha de mudança na forma de registrar,
+  mas a contagem bate com o indicador oficial nos anos sem grande temporal.
+- **Falta de luz por área:** São os meses que a ANEEL já publicou. A área de cada
   "conjunto elétrico" é definida pela distribuidora e nem sempre coincide com o bairro de mesmo nome.
 - **A primavera de 2026 pesa muito.** Sem ela, a relação linear entre ONI e chuva da primavera só passa no
   teste estatístico na capital e em São José dos Campos. A comparação "El Niño forte vs. mediana" (33 de 36)

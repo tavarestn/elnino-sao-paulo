@@ -164,3 +164,17 @@ def strong_vs_normal(table: pd.DataFrame, season: str, indicator: str, threshold
                     "n_strong": len(strong), "n_above_median": int((strong[indicator] > median).sum()),
                     "strong_mean": strong[indicator].mean()})
     return pd.DataFrame(out)
+
+
+def thresholds(weather: pd.DataFrame) -> pd.DataFrame:
+    """The cut-offs behind 'extreme-heat day' and 'warm night' for each city and season, in °C.
+    Published so that anyone (and the live forecast panel) can apply the same definitions to new days."""
+    rows = []
+    for season, months in SEASONS.items():
+        s = weather[weather["date"].dt.month.isin(months)].copy()
+        s["year"] = season_year(s["date"], season)
+        base = s[s["year"].between(*BASE)]
+        for city, d in base.groupby("city"):
+            rows.append({"city": city, "season": season, "hot_day_above": round(d["tmax"].quantile(0.9), 1),
+                         "warm_night_above": round(d["tmin"].quantile(0.9), 1)})
+    return pd.DataFrame(rows)

@@ -128,6 +128,31 @@
     "dados_ate": "2026-10-31",
     "ultimo_ano_completo": 2025,
     "por_ano": {
+      "2018": {
+        "milhoes_clientes_horas": 49.6,
+        "parcela_clima": 0.516,
+        "parcela_expurgada": 0.246
+      },
+      "2019": {
+        "milhoes_clientes_horas": 57.1,
+        "parcela_clima": 0.561,
+        "parcela_expurgada": 0.34
+      },
+      "2020": {
+        "milhoes_clientes_horas": 54.4,
+        "parcela_clima": 0.455,
+        "parcela_expurgada": 0.143
+      },
+      "2021": {
+        "milhoes_clientes_horas": 48.0,
+        "parcela_clima": 0.463,
+        "parcela_expurgada": 0.144
+      },
+      "2022": {
+        "milhoes_clientes_horas": 66.9,
+        "parcela_clima": 0.636,
+        "parcela_expurgada": 0.389
+      },
       "2023": {
         "milhoes_clientes_horas": 149.2,
         "parcela_clima": 0.82,
@@ -163,6 +188,61 @@
         "parcela_do_ano": 0.329
       }
     ],
+    "oficial_vs_real": [
+      {
+        "ano": 2020,
+        "oficial": 7.52,
+        "real": 7.33,
+        "meses": 12
+      },
+      {
+        "ano": 2021,
+        "oficial": 6.78,
+        "real": 6.37,
+        "meses": 12
+      },
+      {
+        "ano": 2022,
+        "oficial": 6.36,
+        "real": 8.71,
+        "meses": 12
+      },
+      {
+        "ano": 2023,
+        "oficial": 6.77,
+        "real": 19.01,
+        "meses": 12
+      },
+      {
+        "ano": 2024,
+        "oficial": 6.68,
+        "real": 21.02,
+        "meses": 12
+      },
+      {
+        "ano": 2025,
+        "oficial": 6.83,
+        "real": 20.09,
+        "meses": 12
+      },
+      {
+        "ano": 2026,
+        "oficial": 5.33,
+        "real": 6.31,
+        "meses": 10
+      }
+    ],
+    "por_ano_milhoes": {
+      "2018": 49.6,
+      "2019": 57.1,
+      "2020": 54.4,
+      "2021": 48.0,
+      "2022": 66.9,
+      "2023": 149.2,
+      "2024": 166.9,
+      "2025": 162.2,
+      "2026": 51.7
+    },
     "parcela_out_a_dez": 0.63,
     "area_mais_atingida": {
       "area": "JUQUITIBA",

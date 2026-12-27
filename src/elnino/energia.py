@@ -91,3 +91,32 @@ def by_gust(d: pd.DataFrame) -> pd.DataFrame:
     g = d.assign(faixa=pd.cut(d["rajada_kmh"], bins, labels=labels, right=True))
     return (g.groupby("faixa", observed=False)["clientes_horas"]
             .agg(dias="size", mediana="median", media="mean").reset_index())
+
+
+OFFICIAL = ROOT / "data" / "raw" / "aneel" / "indicadores-continuidade-coletivos-2020-2029.parquet"
+
+
+def official_vs_full(area: pd.DataFrame) -> pd.DataFrame:
+    """ANEEL's official DEC (hours without power per customer, after exclusions) next to the full count
+    from the interruption records, per area and year. The official file has one value per month."""
+    con = duckdb.connect()
+    dec = con.sql(f"""
+        select conjunto_id, ano, sum(valor) as dec_oficial, count(*) as meses from (
+            select distinct IdeConjUndConsumidoras as conjunto_id, AnoIndice as ano,
+                   NumPeriodoIndice as mes, VlrIndiceEnviado as valor
+            from '{OFFICIAL}'
+            where trim(SigAgente) = 'ELETROPAULO' and SigIndicador = 'DEC')
+        group by 1, 2""").df()
+    out = area.merge(dec, on=["conjunto_id", "ano"], how="inner")
+    out["horas_fora_do_oficial"] = out["horas_por_cliente"] - out["dec_oficial"]
+    return out[["conjunto_id", "conjunto", "ano", "meses", "clientes", "dec_oficial", "horas_por_cliente",
+                "horas_fora_do_oficial"]]
+
+
+def yearly(d: pd.DataFrame) -> pd.DataFrame:
+    d = d.assign(ano=d["data"].dt.year)
+    y = d.groupby("ano").agg(clientes_horas=("clientes_horas", "sum"), clima=("clientes_horas_clima", "sum"),
+                             expurgadas=("clientes_horas_expurgadas", "sum"), interrupcoes=("interrupcoes", "sum"),
+                             pior_dia=("clientes_horas", "max"), meses=("data", lambda s: s.dt.month.nunique()))
+    y["sem_o_pior_dia"] = y["clientes_horas"] - y["pior_dia"]
+    return y.reset_index()

@@ -16,6 +16,8 @@ open data and code; outside facts are linked to their source.*
 | Storm season is October to December | 63% of blackout hours in 2023-2025 | `energia_por_mes.csv` |
 | Weather is the main cause | About 80% of customer-hours: wind, trees, lightning | `energia_diario.csv` |
 | Most of it is left out of the official indicator | About 70% fell on days that can be excluded ("expurgos") | `energia_diario.csv` |
+| The official figure stayed flat while real hours tripled | Official DEC about 7 h per customer a year in 2020-2025; counting every cut, 6-9 h in 2020-2022 and 19-21 h in 2023-2025 | `energia_oficial_vs_real_por_ano.csv` |
+| It is getting worse beyond the big storms | 48-57 million customer-hours a year in 2018-2021, 149-167 million in 2023-2025; even without each year's worst day, almost double | `energia_por_ano.csv` |
 | Blackouts are very unequal | 101 hours per customer in Juquitiba vs 1-3 in central areas (2025) | `energia_por_area_ano.csv` |
 
 ## 2. What to expect this summer (December 2026 to February 2027)
@@ -69,7 +71,8 @@ open data and code; outside facts are linked to their source.*
 
 ### The utility and the regulator
 
-- **Report the full number.** Publish customer-hours with and without exclusions, side by side, by area.
+- **Report the full number.** Publish customer-hours with and without exclusions, side by side, by area. In 2023-2025
+  the official indicator showed about a third of the hours customers actually lost.
 - **Invest where the hours are.** The area table ranks every part of the concession by hours lost per customer.
 - **Pre-position crews on high-gust forecasts.** ANEEL data show the utility's average emergency response time rose
   from 9.13 hours in 2019 to 12.21 hours in 2024 ([InfoMoney](https://www.infomoney.com.br/?p=3137480)).

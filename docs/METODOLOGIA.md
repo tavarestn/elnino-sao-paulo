@@ -87,9 +87,15 @@ quanto foi expurgado. Assim dá para ver as horas que o cliente realmente passou
 Cuidados:
 
 - Só entram interrupções **não programadas** (as avisadas com antecedência ficam de fora).
-- A ANEEL mudou o formato do arquivo em janeiro de 2026. O código traduz os dois formatos para as mesmas colunas.
+- A ANEEL mudou o formato do arquivo em janeiro de 2026. O código traduz os dois formatos para as mesmas colunas. Até 2022, o campo de causa separava as partes com " - ", depois com ";"; o código lê os dois. Os registros vão de 2018 em diante (o arquivo de 2017 não traz a Enel SP).
 - Os arquivos de 2025 vinham com linhas repetidas; o código remove duplicatas.
 - O ano corrente só está completo até o último mês publicado pela ANEEL.
+
+**A prova de que a conta é a mesma da ANEEL.** A ANEEL publica também o DEC oficial de cada área, mês a mês. Em 2020 e
+2021, anos sem grande temporal, a soma de todas as interrupções deu 7,3 e 6,4 horas por cliente, e o DEC oficial
+7,5 e 6,8. Como os dois quase coincidem quando há pouco expurgo, a diferença dos anos seguintes mostra o tamanho
+dos expurgos, e não um erro de conta. Um teste (`test_full_count_matches_official_indicator_before_the_big_storms`)
+confere isso sempre que os dados mudam.
 
 Código: `scripts/fetch_energia.py` e `src/elnino/energia.py`.
 
@@ -104,3 +110,17 @@ Código: `scripts/fetch_energia.py` e `src/elnino/energia.py`.
 
 Achou um erro? Abra uma issue com o modelo "Erro nos dados". Erros encontrados e corrigidos ficam registrados no
 [CHANGELOG](../CHANGELOG.md).
+
+## 7. O painel dos próximos 7 dias e a estimativa do verão
+
+A página em inglês tem duas partes que olham para a frente:
+
+- **Próximos 7 dias:** o navegador de quem abre a página pede a previsão à Open-Meteo e aplica as mesmas réguas de
+  "calor extremo" e "noite abafada" de cada cidade (estão em `data/processed/limites_calor_por_cidade.csv`). O vento
+  é marcado a partir de 50 km/h e de 60 km/h, as faixas em que as horas sem luz mais subiram no passado. A previsão
+  vem de outro modelo, então o vento é só um aviso aproximado.
+- **Estimativa do verão:** a mesma regressão do item 4, calculada para o próximo verão em vários cenários de El Niño,
+  com uma faixa de 80%. Antes de mostrar, o projeto testou a conta em cada verão passado sem deixar o modelo ver o
+  ano testado: ela erra só um pouco menos que a média dos 30 anos anteriores, e cerca de 80% dos verões caíram dentro
+  da faixa. Por isso deve ser lida como mudança de chances, não como previsão certa. O teste está em
+  `data/processed/perspectiva_teste_de_acerto.csv`.

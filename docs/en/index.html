@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta property="og:title" content="El Niño or warming? São Paulo's heat, rain and blackouts">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tavarestn.github.io/elnino-sao-paulo/en/">
+<meta property="og:image" content="https://tavarestn.github.io/elnino-sao-paulo/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El Niño or warming? São Paulo's heat, rain and blackouts in open data</title>
 <meta name="description" content="Interactive, open-data look at São Paulo state: what the record 2026 El Niño changes, what long-term warming already changed, what to expect this summer, who loses power in storms, and what can be done.">
@@ -52,17 +57,24 @@
 </head>
 <body>
 <header>
-  <nav><a href="#explore">Explore a city</a><a href="#outlook">What to expect</a><a href="#power">Power cuts</a><a href="#actions">What can be done</a><a href="#method">How it works</a><a href="../">Português</a></nav>
+  <nav><a href="#week">Next 7 days</a><a href="#explore">Explore a city</a><a href="#outlook">What to expect</a><a href="#power">Power cuts</a><a href="#actions">What can be done</a><a href="#method">How it works</a><a href="../">Português</a></nav>
   <div class="kicker">Open data · 6 cities in São Paulo state · 1950 to 2026</div>
   <h1>El Niño or warming? São Paulo's heat, rain and blackouts</h1>
   <p class="lead">The 2026 El Niño is the strongest on record. This page separates what El Niño changes from what decades of warming already changed, estimates what this summer may bring, shows who loses power when storms hit, and lists what can be done about it. Every number comes from public data and open code.</p>
   <div class="stats" id="stats">
     <div class="stat"><b>+2.73 °C</b><span>El Niño index in Sep-Nov 2026, the highest since records began in 1950</span></div>
     <div class="stat"><b>16 vs 11</b><span>extreme-heat days: a summer <em>without</em> El Niño today vs a summer <em>with</em> El Niño before 1989</span></div>
-    <div class="stat"><b>~40%</b><span>of a year's hours without power in Enel SP's area came from a single storm, in 2023, 2024 and 2025</span></div>
+    <div class="stat"><b>6.8 vs 20</b><span>hours without power per customer in 2025: the regulator's official figure vs every hour actually lost</span></div>
   </div>
 </header>
 <main>
+
+<section id="week">
+  <h2>The next 7 days</h2>
+  <p>Live forecast for each city, checked against the same definitions used in the rest of this page: a 🔥 day is hotter than all but the warmest 10% of days of the season in 1961-1990, a 🌙 night is warmer than the same kind of cut-off, and 💨 marks gusts strong enough that, in the past, power cuts in Enel SP's area jumped. The forecast comes straight from <a href="https://open-meteo.com/">Open-Meteo</a> to your browser.</p>
+  <div class="tablewrap" style="max-height:none"><table id="weekTable"><thead></thead><tbody><tr><td class="muted">Loading forecast…</td></tr></tbody></table></div>
+  <p class="muted" id="weekNote" style="font-size:.85rem"></p>
+</section>
 
 <section id="explore">
   <h2>Explore a city</h2>
@@ -95,6 +107,10 @@
 <section id="power">
   <h2>Power cuts: who stays in the dark</h2>
   <p>Every unplanned power cut that Enel SP (the utility for São Paulo city and 23 nearby municipalities, about 8 million customers) reported to the regulator ANEEL, measured in <em>customer-hours</em>: customers without power times the hours until it came back.</p>
+  <h3>Getting worse, while the official figure stays flat</h3>
+  <p class="muted">In 2020-2021, adding up every recorded cut gives almost exactly ANEEL's official indicator (DEC), which is a good check that both measure the same thing. From 2023, the official number stayed near 7 hours a year while the hours customers really spent without power tripled, because most of the extra hours fell on storm days that the rules allow the utility to leave out.</p>
+  <div id="officialChart" class="chart" style="min-height:300px"></div>
+  <h3>A few storms, most of the damage</h3>
   <div id="outageDaily" class="chart"></div>
   <h3>Storm season is October to December</h3>
   <p class="muted" id="monthNote"></p>
@@ -130,7 +146,7 @@
       <li><b>Have a blackout plan</b> for October to December: backup power for critical equipment, and a rule for sending people home safely before a forecast storm.</li>
     </ul></div>
     <div class="card"><h3>The power utility and the regulator</h3><ul>
-      <li><b>Publish the full picture.</b> About 70% of the hours without power fell on days that can be excluded from the official indicator. Reporting both numbers side by side would show what customers actually go through.</li>
+      <li><b>Publish the full picture.</b> In 2023-2025 the official indicator said about 7 hours a year per customer; counting every cut, it was about 20. Reporting both numbers side by side, every month, would show what customers actually go through.</li>
       <li><b>Target the worst areas.</b> A customer in Juquitiba lost about 100 hours of power in 2025, one in the city centre about 3. Undergrounding, stronger poles and more crews should go first where the hours are highest.</li>
       <li><b>Pre-position crews</b> when forecasts show strong gusts: the cost of a storm is driven by how long restoration takes.</li>
     </ul></div>
@@ -150,10 +166,10 @@
 <section id="method">
   <h2>How it works, and what it cannot tell you</h2>
   <div class="note">
-    <p><b>Data.</b> El Niño: NOAA's Oceanic Niño Index. Weather: the ERA5 reanalysis (a weather model that rebuilds the past from millions of observations on a ~30 km grid), daily since 1950. Power cuts: ANEEL's record of every interruption, 2023 onwards.</p>
+    <p><b>Data.</b> El Niño: NOAA's Oceanic Niño Index. Weather: the ERA5 reanalysis (a weather model that rebuilds the past from millions of observations on a ~30 km grid), daily since 1950. Power cuts: ANEEL's record of every interruption, 2018 onwards, and ANEEL's official DEC indicator.</p>
     <p><b>"Extreme heat" is relative to each city:</b> a day hotter than all but the warmest 10% of days of the same season in 1961-1990, in that city. A "warm night" uses the same rule for the minimum.</p>
     <p><b>Separating El Niño from warming:</b> a regression of each measure on the year and on the El Niño index. The year term is the trend; the index term is El Niño's effect.</p>
-    <p><b>Limits.</b> ERA5 smooths local storms and underestimates gusts. Forecasting one season is hard: the outlook barely beats a 30-year average, so read it as shifted odds, not a promise. The power data start in 2023, and an area's name does not always match the neighbourhood's borders.</p>
+    <p><b>Limits.</b> ERA5 smooths local storms and underestimates gusts. Forecasting one season is hard: the outlook barely beats a 30-year average, so read it as shifted odds, not a promise. The power data start in 2018 and end with the last month ANEEL has published, and an area's name does not always match the neighbourhood's borders.</p>
     <p>Plain-language method guide (Portuguese): <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/METODOLOGIA.md">METODOLOGIA.md</a>. Data dictionary: <a href="https://github.com/tavarestn/elnino-sao-paulo/blob/main/docs/DICIONARIO_DE_DADOS.md">DICIONARIO_DE_DADOS.md</a>.</p>
   </div>
 </section>
@@ -236,6 +252,41 @@ function drawOutlook() {
     `What the model does well is give honest ranges: ${Math.round(hd.share_inside_80*100)}% of past summers fell inside its 80% range for heat days.`;
 }
 
+async function drawWeek() {
+  const ids = C.cities.map(c => c.id).filter(id => C.coords[id]);
+  const lat = ids.map(id => C.coords[id][0]).join(","), lon = ids.map(id => C.coords[id][1]).join(",");
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=temperature_2m_max,temperature_2m_min,wind_gusts_10m_max,precipitation_sum&timezone=America%2FSao_Paulo&forecast_days=7`;
+  let res;
+  try { res = await (await fetch(url)).json(); } catch (e) {
+    $("weekTable").querySelector("tbody").innerHTML = '<tr><td class="muted">The live forecast could not be loaded right now. Try again later.</td></tr>'; return; }
+  if (!Array.isArray(res)) res = [res];
+  if (!res[0] || !res[0].daily) {
+    $("weekTable").querySelector("tbody").innerHTML = '<tr><td class="muted">The live forecast service is busy right now. Try again in a few minutes.</td></tr>'; return; }
+  const days = res[0].daily.time;
+  const month = new Date(days[0] + "T12:00").getMonth() + 1;
+  const season = [9,10,11].includes(month) ? "SON" : "DJF";
+  const wk = d => new Date(d + "T12:00").toLocaleDateString("en-GB", {weekday:"short", day:"numeric"});
+  $("weekTable").querySelector("thead").innerHTML = "<tr><th>City</th>" + days.map(d => `<th class="num">${wk(d)}</th>`).join("") + "</tr>";
+  let hot = 0, nights = 0, windy = 0;
+  const body = ids.map((id, k) => {
+    const t = C.thresholds.find(x => x.city === id && x.season === season), d = res[k].daily;
+    const cells = days.map((_, i) => {
+      const tx = d.temperature_2m_max[i], tn = d.temperature_2m_min[i], g = d.wind_gusts_10m_max[i];
+      const marks = [];
+      if (tx > t.hot_day_above) { marks.push("🔥"); hot++; }
+      if (tn > t.warm_night_above) { marks.push("🌙"); nights++; }
+      if (g >= 60) { marks.push("💨💨"); windy++; } else if (g >= 50) { marks.push("💨"); windy++; }
+      return `<td class="num" title="max ${tx}°, min ${tn}°, gusts ${g} km/h, rain ${d.precipitation_sum[i]} mm">${Math.round(tx)}°/${Math.round(tn)}°<br>${marks.join("") || "&nbsp;"}</td>`;
+    }).join("");
+    return `<tr><td>${cityName(id)}</td>${cells}</tr>`;
+  }).join("");
+  $("weekTable").querySelector("tbody").innerHTML = body;
+  const g = P.by_gust, calm = g[0].mediana, risky = g[g.length-1].mediana;
+  $("weekNote").innerHTML = `Max°/min° per day. This week: ${hot} 🔥 city-days, ${nights} 🌙 city-nights, ${windy} 💨 city-days. ` +
+    `💨 = gusts from 50 km/h, 💨💨 = from 60 km/h. On past days with gusts above 60 km/h, the typical number of customer-hours without power was about ${Math.round(risky/calm)} times that of a calm day. ` +
+    `Forecast gusts come from a different model than the historical data, so treat 💨 as a rough warning. Heat cut-offs used: the ${season === "SON" ? "spring" : "summer"} ones. If you see 🔥 or 💨💨, see <a href="#actions">what can be done</a>.`;
+}
+
 let areaSort = {k:"horas_por_cliente", dir:-1};
 function drawAreas() {
   const year = parseInt($("areaYear").value), q = $("areaSearch").value.trim().toLowerCase();
@@ -256,6 +307,12 @@ function drawOutages() {
     hovertemplate:"%{x}<br>%{y:.2f} million customer-hours<br>gust %{customdata[0]} km/h, rain %{customdata[1]} mm<extra></extra>"}],
     {margin:{t:30,r:10,b:40,l:55}, title:{text:"Customer-hours without power, per day", x:0, font:{size:15}},
      yaxis:{title:"Millions"}, bargap:0}, CFG);
+  const ov = P.official_vs_real;
+  const lab = ov.map(r => r.ano + (r.meses < 12 ? "*" : ""));
+  Plotly.react("officialChart", [
+    {type:"bar", name:"Official indicator (DEC, after exclusions)", x:lab, y:ov.map(r=>r.oficial), marker:{color:"#a3a3a3"}, hovertemplate:"%{x}: %{y:.1f} h<extra>official</extra>"},
+    {type:"bar", name:"Every hour lost (interruption records)", x:lab, y:ov.map(r=>r.real), marker:{color:"#c2410c"}, hovertemplate:"%{x}: %{y:.1f} h<extra>all hours</extra>"}],
+    {barmode:"group", margin:{t:10,r:10,b:40,l:50}, xaxis:{type:"category"}, yaxis:{title:"Hours per customer"}, legend:{orientation:"h", y:1.15}}, CFG);
   const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   const share = months.map((_,i)=>P.month_share[i+1] || 0);
   Plotly.react("outageMonth", [{type:"bar", x:months, y:share.map(s=>s*100),
@@ -279,7 +336,7 @@ Promise.all(["climate","outlook","outages"].map(n => fetch(`../data/${n}.json`).
   $("areaSearch").addEventListener("input", drawAreas); $("areaYear").addEventListener("change", drawAreas);
   document.querySelectorAll("#areaTable th").forEach(th => th.addEventListener("click", () => {
     const k = th.dataset.k; areaSort = {k, dir: areaSort.k === k ? -areaSort.dir : (k === "conjunto" ? 1 : -1)}; drawAreas(); }));
-  drawHistory(); drawOutlook(); drawOutages();
+  drawHistory(); drawOutlook(); drawOutages(); drawWeek();
 });
 </script>
 </body>

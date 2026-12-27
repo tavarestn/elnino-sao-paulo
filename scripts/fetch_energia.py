@@ -2,7 +2,7 @@
 de-duplicated table of interruptions: data/processed/energia_interrupcoes.parquet is NOT kept in git
 (it is large); the daily and per-area summaries built from it are.
 
-ANEEL changed the layout in January 2026, so the two layouts are mapped to the same columns here.
+Until 2022 the cause field used " - " between its parts, later ";". ANEEL changed the layout in January 2026, so the two layouts are mapped to the same columns here.
 """
 import json
 import sys
@@ -14,9 +14,12 @@ import duckdb
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "aneel"
 OUT = ROOT / "data" / "interim"
-YEARS = [2023, 2024, 2025, 2026]
+YEARS = list(range(2018, 2027))  # 2017 has no Enel SP rows
 PACKAGE = ("https://dadosabertos.aneel.gov.br/api/3/action/package_show?"
            "id=interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao")
+OFFICIAL_PACKAGE = ("https://dadosabertos.aneel.gov.br/api/3/action/package_show?"
+                    "id=indicadores-coletivos-de-continuidade-dec-e-fec")
+OFFICIAL_FILE = "indicadores-continuidade-coletivos-2020-2029.parquet"
 AGENT = "ELETROPAULO"
 
 OLD = """
@@ -26,8 +29,8 @@ select distinct
   DatInicioInterrupcao as inicio, DatFimInterrupcao as fim,
   NumUnidadeConsumidora as clientes_afetados, NumConsumidorConjunto as clientes_conjunto,
   DscTipoInterrupcao as tipo, IdeMotivoInterrupcao <> 0 as expurgada,
-  upper(split_part(DscFatoGeradorInterrupcao, ';', 3)) as causa,
-  upper(split_part(DscFatoGeradorInterrupcao, ';', 4)) as detalhe
+  upper(strip_accents(trim(split_part(replace(DscFatoGeradorInterrupcao, ' - ', ';'), ';', 3)))) as causa,
+  upper(strip_accents(trim(split_part(replace(DscFatoGeradorInterrupcao, ' - ', ';'), ';', 4)))) as detalhe
 from read_parquet({files}) where trim(SigAgente) = '{agent}'
 """
 NEW = """
@@ -52,10 +55,16 @@ def download():
                     continue  # past years do not change; the current one does
                 print("downloading", path.name)
                 urllib.request.urlretrieve(res["url"], path)
+    # the official DEC indicator, to compare with the full count
+    with urllib.request.urlopen(OFFICIAL_PACKAGE, timeout=120) as r:
+        for res in json.load(r)["result"]["resources"]:
+            if res["format"] == "PARQUET" and res["name"] == OFFICIAL_FILE.removesuffix(".parquet") + ".parquet":
+                print("downloading", OFFICIAL_FILE)
+                urllib.request.urlretrieve(res["url"], RAW / OFFICIAL_FILE)
 
 
 WEATHER = ("https://archive-api.open-meteo.com/v1/archive?latitude=-23.55&longitude=-46.63"
-           "&start_date=2023-01-01&end_date={end}&daily=precipitation_sum,wind_gusts_10m_max,"
+           "&start_date=2018-01-01&end_date={end}&daily=precipitation_sum,wind_gusts_10m_max,"
            "temperature_2m_max&timezone=America%2FSao_Paulo")
 
 
