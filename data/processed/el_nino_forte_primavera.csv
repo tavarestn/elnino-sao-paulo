@@ -1,0 +1,7 @@
+city,season,indicator,median,strong_years,n_strong,n_above_median,strong_mean
+Campinas,SON,rain,372.5,"1965, 1972, 1982, 1997, 2015, 2023",6,5,491.6
+Presidente Prudente,SON,rain,309.4,"1965, 1972, 1982, 1997, 2015, 2023",6,5,435.5
+Ribeirao Preto,SON,rain,358.9,"1965, 1972, 1982, 1997, 2015, 2023",6,5,446.6
+Santos,SON,rain,475.6,"1965, 1972, 1982, 1997, 2015, 2023",6,6,548.4
+Sao Jose dos Campos,SON,rain,336.0,"1965, 1972, 1982, 1997, 2015, 2023",6,6,416.2
+Sao Paulo,SON,rain,364.9,"1965, 1972, 1982, 1997, 2015, 2023",6,6,469.1

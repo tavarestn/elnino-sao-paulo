@@ -1,0 +1,7 @@
+city,season,indicator,median,strong_years,n_strong,n_above_median,strong_mean
+Campinas,DJF,rain,629.4,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,5,665.1
+Presidente Prudente,DJF,rain,543.0,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,3,497.8
+Ribeirao Preto,DJF,rain,644.6,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,5,650.4
+Santos,DJF,rain,810.4,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,3,828.7
+Sao Jose dos Campos,DJF,rain,562.0,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,4,595.2
+Sao Paulo,DJF,rain,600.2,"1958, 1973, 1983, 1992, 1998, 2016, 2024",7,3,611.6

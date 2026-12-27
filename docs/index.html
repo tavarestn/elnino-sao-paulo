@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Niño ou aquecimento? O clima de São Paulo em dados</title>
+<meta name="description" content="O El Niño de 2026 é o mais forte desde 1950. O que ele muda no calor e na chuva de São Paulo, e o que já vinha mudando sem ele.">
+<style>
+  :root { --bg:#0d2619; --lime:#c5f03a; --ink:#f4f7f1; --muted:#b7c4b9; --card:#13331f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  header, main, footer { max-width:880px; margin:0 auto; padding:0 20px; }
+  header { padding-top:48px; }
+  .kicker { color:var(--lime); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
+  h1 { font-size:clamp(1.9rem,5vw,2.9rem); line-height:1.1; margin:.3em 0; }
+  .lead { color:var(--muted); font-size:1.1rem; max-width:680px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:32px 0; }
+  .stat { background:var(--card); border-radius:14px; padding:18px; }
+  .stat b { display:block; font-size:2rem; color:var(--lime); line-height:1.1; }
+  .stat span { color:var(--muted); font-size:.92rem; }
+  section { margin:44px 0; }
+  h2 { font-size:1.35rem; margin-bottom:.3em; }
+  section p { color:var(--muted); }
+  figure { margin:16px 0 0; background:#fff; border-radius:12px; padding:10px; }
+  figure img { width:100%; height:auto; display:block; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; margin-top:12px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #2a4a35; }
+  th { color:var(--lime); font-weight:600; }
+  .note { background:var(--card); border-left:4px solid var(--lime); padding:14px 18px; border-radius:8px; color:var(--muted); }
+  a { color:var(--lime); }
+  footer { padding:32px 20px 56px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Dados abertos · 6 cidades · 1950 a 2026</div>
+  <h1>El Niño ou aquecimento? O clima de São Paulo em dados</h1>
+  <p class="lead">O El Niño de 2026 é o mais forte desde 1950. Ele explica a primavera encharcada, mas o calor que cresce há décadas não depende dele.</p>
+  <div class="stats">
+    <div class="stat"><b>+2,73 °C</b><span>pico do El Niño em set-nov de 2026, o maior da série</span></div>
+    <div class="stat"><b>33 de 36</b><span>primaveras com El Niño forte choveram acima do normal</span></div>
+    <div class="stat"><b>16 × 11</b><span>dias de calor extremo: verão neutro de hoje contra verão de El Niño antes de 1989</span></div>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>1. Este El Niño é recorde</h2>
+    <p>O índice da NOAA mede quanto o Pacífico central está mais quente que o normal. Em set-nov de 2026 chegou a +2,73 °C, acima de 2015, 1997 e 1982-83.</p>
+    <figure><img src="figures/01_el_nino_historico.png" alt="Índice ONI de 1950 a 2026, com o pico de 2026 em +2,73 °C" loading="lazy"></figure>
+  </section>
+  <section>
+    <h2>2. Na chuva, o El Niño pesa na primavera</h2>
+    <p>Nas primaveras com El Niño forte antes de 2026, choveu acima da mediana em 33 de 36 casos nas seis cidades. No verão o sinal some: 23 de 42.</p>
+    <figure><img src="figures/02_primavera_chuva_el_nino.png" alt="Chuva da primavera contra o índice do El Niño, por cidade" loading="lazy"></figure>
+  </section>
+  <section>
+    <h2>3. A primavera de 2026 foi fora da curva</h2>
+    <p>Choveu quase todo dia. Em cinco das seis cidades foi a primavera com mais dias de chuva desde 1950.</p>
+    <figure><img src="figures/03_primavera_dias_com_chuva.png" alt="Dias com chuva na primavera em São Paulo, 1950 a 2026" loading="lazy"></figure>
+    <table>
+      <tr><th>Cidade</th><th>Chuva set-nov</th><th>Normal</th><th>Dias com chuva</th></tr>
+      <tr><td>São Paulo</td><td>715 mm (1ª)</td><td>366 mm</td><td>66 (1ª)</td></tr>
+      <tr><td>Santos</td><td>837 mm (1ª)</td><td>478 mm</td><td>75 (1ª)</td></tr>
+      <tr><td>São José dos Campos</td><td>731 mm (1ª)</td><td>336 mm</td><td>67 (1ª)</td></tr>
+      <tr><td>Presidente Prudente</td><td>584 mm (2ª)</td><td>310 mm</td><td>57 (1ª)</td></tr>
+      <tr><td>Campinas</td><td>613 mm (3ª)</td><td>373 mm</td><td>63 (1ª)</td></tr>
+      <tr><td>Ribeirão Preto</td><td>459 mm (16ª)</td><td>363 mm</td><td>58 (4ª)</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>4. No calor, pesa mais o aquecimento</h2>
+    <p>Um verão neutro de 1989 a 2026 teve, em média, 16 dias de calor extremo. Um verão com El Niño antes de 1989 tinha 11.</p>
+    <figure><img src="figures/04_calor_verao_por_periodo.png" alt="Dias de calor extremo no verão por fase do El Niño, antes e depois de 1989" loading="lazy"></figure>
+  </section>
+  <section>
+    <h2>5. Noites abafadas: os dois empurram para cima</h2>
+    <p>A tendência de 75 anos acrescentou de 13 a 23 noites abafadas por verão; um El Niño forte soma mais 7 a 9. O verão 2026/27 junta as duas coisas.</p>
+    <figure><img src="figures/05_aquecimento_vs_el_nino.png" alt="Quanto o aquecimento e um El Niño forte acrescentam em dias quentes e noites abafadas" loading="lazy"></figure>
+  </section>
+  <section>
+    <div class="note"><b>Como ler:</b> os dados de clima vêm da reanálise ERA5, um modelo que junta observações num quadriculado de cerca de 30 km. Serve bem para comparar anos e tendências, mas suaviza temporais localizados e pode diferir da estação oficial do INMET. "Calor extremo" é relativo a cada cidade: um dia acima do que só 10% dos dias passavam em 1961-1990.</div>
+  </section>
+</main>
+<footer>
+  Fontes: NOAA Climate Prediction Center (ONI) e ERA5/Copernicus via Open-Meteo. Código, dados e método em
+  <a href="https://github.com/tavarestn/elnino-sao-paulo">github.com/tavarestn/elnino-sao-paulo</a>. Atualizado toda semana.
+</footer>
+</body>
+</html>

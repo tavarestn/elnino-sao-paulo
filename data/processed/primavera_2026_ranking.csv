@@ -1,0 +1,7 @@
+city,season,year,oni,n_years,rain,rain_rank,tmax,tmax_rank,hot_days,hot_days_rank,warm_nights,warm_nights_rank,heavy_rain_days,heavy_rain_days_rank,rainy_days,rainy_days_rank
+Campinas,SON,2026,2.73,77,613.4,3,26.0,55,4,51,10,28,1,19,63,1
+Presidente Prudente,SON,2026,2.73,77,584.2,2,27.97,60,6,40,11,30,2,16,57,1
+Ribeirao Preto,SON,2026,2.73,77,458.5,16,30.04,33,13,24,17,18,1,25,58,4
+Santos,SON,2026,2.73,77,836.8,1,24.71,33,7,43,18,8,0,25,75,1
+Sao Jose dos Campos,SON,2026,2.73,77,730.9,1,26.29,23,14,22,17,15,3,4,67,1
+Sao Paulo,SON,2026,2.73,77,714.9,1,25.03,22,15,19,16,10,2,12,66,1

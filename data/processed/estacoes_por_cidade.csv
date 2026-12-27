@@ -1,0 +1,919 @@
+city,season,year,days,rain,tmax,tmin,hot_days,warm_nights,heavy_rain_days,rainy_days,oni,phase
+Campinas,DJF,1951,90,666.7,26.71,18.46,0,2,1,79,-0.66,La Niña
+Campinas,DJF,1952,91,631.3,26.18,18.07,0,3,2,66,0.52,El Niño
+Campinas,DJF,1953,90,457.1,26.78,18.53,1,1,0,61,0.25,Neutro
+Campinas,DJF,1954,90,780.8,27.24,18.66,8,4,3,71,0.41,Neutro
+Campinas,DJF,1955,90,666.5,27.16,18.2,10,2,2,63,-0.5,La Niña
+Campinas,DJF,1956,91,507.1,28.63,19.08,34,13,0,55,-1.17,La Niña
+Campinas,DJF,1957,90,651.0,26.2,18.05,0,0,3,63,-0.27,Neutro
+Campinas,DJF,1958,90,678.9,27.6,19.13,12,16,2,57,1.69,El Niño
+Campinas,DJF,1959,90,546.6,28.0,19.06,18,10,3,55,0.6,El Niño
+Campinas,DJF,1960,91,593.0,27.37,17.62,11,2,1,65,0.02,Neutro
+Campinas,DJF,1961,90,637.6,27.16,18.52,1,1,2,67,0.0,Neutro
+Campinas,DJF,1962,90,817.9,25.98,18.41,1,2,1,72,-0.16,Neutro
+Campinas,DJF,1963,90,765.2,26.27,18.43,0,2,1,69,-0.33,Neutro
+Campinas,DJF,1964,91,625.7,26.85,18.37,3,13,1,63,0.95,El Niño
+Campinas,DJF,1965,90,834.6,25.5,17.64,0,1,2,74,-0.51,La Niña
+Campinas,DJF,1966,90,809.9,27.17,19.15,9,8,1,82,1.24,El Niño
+Campinas,DJF,1967,90,793.7,26.69,18.94,5,10,3,77,-0.46,Neutro
+Campinas,DJF,1968,91,386.4,26.14,17.48,1,0,0,52,-0.62,La Niña
+Campinas,DJF,1969,90,385.5,28.45,19.04,25,14,0,53,0.98,El Niño
+Campinas,DJF,1970,90,530.3,26.98,18.02,7,6,1,55,0.46,Neutro
+Campinas,DJF,1971,90,290.8,30.33,19.39,55,25,0,47,-1.29,La Niña
+Campinas,DJF,1972,91,790.9,26.84,18.18,3,2,3,72,-0.57,La Niña
+Campinas,DJF,1973,90,411.5,28.01,19.14,14,19,0,60,1.55,El Niño
+Campinas,DJF,1974,90,712.8,27.0,18.69,2,1,3,67,-1.87,La Niña
+Campinas,DJF,1975,90,718.5,26.25,18.14,3,2,3,74,-0.56,La Niña
+Campinas,DJF,1976,91,607.3,26.77,18.55,4,7,1,72,-1.49,La Niña
+Campinas,DJF,1977,90,739.9,27.38,18.89,13,6,1,56,0.71,El Niño
+Campinas,DJF,1978,90,481.4,27.33,18.51,15,5,1,52,0.71,El Niño
+Campinas,DJF,1979,90,580.2,26.41,17.84,2,5,5,54,0.19,Neutro
+Campinas,DJF,1980,91,683.0,26.34,18.51,4,6,0,70,0.62,El Niño
+Campinas,DJF,1981,90,613.8,27.43,19.14,0,6,0,70,-0.27,Neutro
+Campinas,DJF,1982,90,589.7,26.21,18.01,0,4,1,51,-0.05,Neutro
+Campinas,DJF,1983,90,1002.1,26.19,18.93,2,10,7,74,2.14,El Niño
+Campinas,DJF,1984,91,479.2,28.58,19.46,30,22,0,57,-0.63,La Niña
+Campinas,DJF,1985,90,577.5,26.45,18.34,2,1,1,68,-1.01,La Niña
+Campinas,DJF,1986,90,559.6,27.72,18.64,7,6,0,60,-0.4,Neutro
+Campinas,DJF,1987,90,662.7,26.9,18.98,9,15,0,78,1.18,El Niño
+Campinas,DJF,1988,91,621.6,27.56,19.37,11,28,1,62,0.63,El Niño
+Campinas,DJF,1989,90,686.3,27.42,19.02,11,10,0,66,-1.64,La Niña
+Campinas,DJF,1990,90,540.1,27.71,19.2,15,17,4,51,0.18,Neutro
+Campinas,DJF,1991,90,655.3,26.94,18.53,2,9,1,55,0.35,Neutro
+Campinas,DJF,1992,91,796.9,27.05,18.75,4,9,4,68,1.54,El Niño
+Campinas,DJF,1993,90,604.1,26.99,18.38,4,4,0,58,0.13,Neutro
+Campinas,DJF,1994,90,522.4,27.51,19.21,13,22,0,62,0.07,Neutro
+Campinas,DJF,1995,90,929.7,27.49,19.56,13,22,5,68,0.88,El Niño
+Campinas,DJF,1996,91,629.2,27.37,19.05,8,10,1,64,-0.88,La Niña
+Campinas,DJF,1997,90,708.8,27.06,19.05,0,5,0,71,-0.41,Neutro
+Campinas,DJF,1998,90,631.2,27.91,19.86,16,40,2,74,2.22,El Niño
+Campinas,DJF,1999,90,904.7,27.37,19.31,6,9,3,76,-1.51,La Niña
+Campinas,DJF,2000,91,761.3,26.92,18.57,2,4,4,61,-1.47,La Niña
+Campinas,DJF,2001,90,491.5,27.61,19.23,1,17,0,64,-0.76,La Niña
+Campinas,DJF,2002,90,715.5,26.54,18.58,0,9,0,65,-0.15,Neutro
+Campinas,DJF,2003,90,668.7,27.81,19.75,16,21,1,60,0.9,El Niño
+Campinas,DJF,2004,91,624.8,26.62,18.65,3,12,2,64,0.34,Neutro
+Campinas,DJF,2005,90,625.1,26.73,18.29,4,10,0,58,0.62,El Niño
+Campinas,DJF,2006,90,608.1,27.09,18.65,9,10,3,57,-0.86,La Niña
+Campinas,DJF,2007,90,720.3,26.93,19.27,3,19,0,64,0.62,El Niño
+Campinas,DJF,2008,91,646.0,26.77,18.64,10,8,2,64,-1.76,La Niña
+Campinas,DJF,2009,90,730.4,27.02,18.63,4,5,1,56,-0.89,La Niña
+Campinas,DJF,2010,90,619.1,27.69,19.73,14,32,1,60,1.47,El Niño
+Campinas,DJF,2011,90,667.7,28.03,19.61,17,20,1,66,-1.29,La Niña
+Campinas,DJF,2012,91,566.8,27.01,18.32,5,9,1,58,-0.71,La Niña
+Campinas,DJF,2013,90,632.4,27.85,19.65,19,26,1,71,-0.24,Neutro
+Campinas,DJF,2014,90,295.6,31.02,20.21,56,48,0,40,-0.24,Neutro
+Campinas,DJF,2015,90,486.9,29.16,19.88,27,36,0,58,0.73,El Niño
+Campinas,DJF,2016,91,711.9,27.69,20.03,17,44,3,65,2.5,El Niño
+Campinas,DJF,2017,90,508.6,29.0,19.66,35,32,1,57,-0.08,Neutro
+Campinas,DJF,2018,90,465.8,27.6,18.99,16,12,1,51,-0.71,La Niña
+Campinas,DJF,2019,90,462.1,30.29,19.57,47,37,1,50,0.99,El Niño
+Campinas,DJF,2020,91,623.8,27.74,18.93,18,21,3,60,0.71,El Niño
+Campinas,DJF,2021,90,499.6,28.5,19.24,17,20,0,63,-0.99,La Niña
+Campinas,DJF,2022,90,593.0,28.31,18.4,24,6,2,52,-0.76,La Niña
+Campinas,DJF,2023,90,762.3,26.83,18.52,3,5,1,68,-0.55,La Niña
+Campinas,DJF,2024,91,423.5,30.02,19.4,47,30,0,47,1.84,El Niño
+Campinas,DJF,2025,90,629.5,29.19,19.57,33,27,1,56,-0.46,Neutro
+Campinas,DJF,2026,90,630.4,28.93,19.48,29,26,0,62,-0.39,Neutro
+Presidente Prudente,DJF,1951,90,859.7,27.92,20.5,0,0,2,80,-0.66,La Niña
+Presidente Prudente,DJF,1952,91,615.1,27.65,20.55,0,0,0,67,0.52,El Niño
+Presidente Prudente,DJF,1953,90,401.3,28.05,20.82,0,0,0,50,0.25,Neutro
+Presidente Prudente,DJF,1954,90,565.4,28.98,21.07,5,5,1,75,0.41,Neutro
+Presidente Prudente,DJF,1955,90,466.1,28.82,20.77,10,6,0,63,-0.5,La Niña
+Presidente Prudente,DJF,1956,91,666.5,29.81,21.48,15,13,1,66,-1.17,La Niña
+Presidente Prudente,DJF,1957,90,573.4,28.06,20.27,0,0,1,58,-0.27,Neutro
+Presidente Prudente,DJF,1958,90,538.8,29.24,21.51,15,11,3,62,1.69,El Niño
+Presidente Prudente,DJF,1959,90,480.5,29.56,21.39,15,12,2,62,0.6,El Niño
+Presidente Prudente,DJF,1960,91,611.3,28.22,20.51,5,2,2,61,0.02,Neutro
+Presidente Prudente,DJF,1961,90,626.4,28.88,21.08,9,3,2,67,0.0,Neutro
+Presidente Prudente,DJF,1962,90,620.8,27.29,20.64,0,2,1,62,-0.16,Neutro
+Presidente Prudente,DJF,1963,90,779.3,27.64,20.67,0,0,1,75,-0.33,Neutro
+Presidente Prudente,DJF,1964,91,500.3,29.17,21.08,4,7,2,63,0.95,El Niño
+Presidente Prudente,DJF,1965,90,710.9,27.26,19.88,0,1,2,61,-0.51,La Niña
+Presidente Prudente,DJF,1966,90,622.7,29.0,21.32,8,7,1,69,1.24,El Niño
+Presidente Prudente,DJF,1967,90,730.0,28.23,20.96,1,10,1,74,-0.46,Neutro
+Presidente Prudente,DJF,1968,91,408.9,28.77,20.2,1,2,1,44,-0.62,La Niña
+Presidente Prudente,DJF,1969,90,497.1,30.03,21.51,19,19,2,53,0.98,El Niño
+Presidente Prudente,DJF,1970,90,368.8,29.36,20.7,16,8,0,49,0.46,Neutro
+Presidente Prudente,DJF,1971,90,311.3,30.46,21.35,29,19,0,46,-1.29,La Niña
+Presidente Prudente,DJF,1972,91,673.6,28.57,20.69,5,1,2,62,-0.57,La Niña
+Presidente Prudente,DJF,1973,90,353.7,29.77,21.61,15,21,0,42,1.55,El Niño
+Presidente Prudente,DJF,1974,90,667.4,28.56,21.01,1,1,2,66,-1.87,La Niña
+Presidente Prudente,DJF,1975,90,556.8,28.1,20.46,1,1,0,63,-0.56,La Niña
+Presidente Prudente,DJF,1976,91,577.3,28.43,20.82,3,5,0,70,-1.49,La Niña
+Presidente Prudente,DJF,1977,90,460.4,28.62,21.03,9,3,1,54,0.71,El Niño
+Presidente Prudente,DJF,1978,90,454.9,29.29,21.13,22,9,3,47,0.71,El Niño
+Presidente Prudente,DJF,1979,90,389.3,28.76,20.53,5,3,0,38,0.19,Neutro
+Presidente Prudente,DJF,1980,91,653.0,28.04,20.69,5,3,1,65,0.62,El Niño
+Presidente Prudente,DJF,1981,90,465.1,29.18,21.28,3,6,0,56,-0.27,Neutro
+Presidente Prudente,DJF,1982,90,511.5,28.44,20.58,1,2,1,52,-0.05,Neutro
+Presidente Prudente,DJF,1983,90,580.6,28.05,21.01,0,8,0,68,2.14,El Niño
+Presidente Prudente,DJF,1984,91,368.2,29.82,21.48,16,16,0,59,-0.63,La Niña
+Presidente Prudente,DJF,1985,90,398.9,28.81,20.95,5,11,1,49,-1.01,La Niña
+Presidente Prudente,DJF,1986,90,348.9,30.74,21.79,24,18,0,57,-0.4,Neutro
+Presidente Prudente,DJF,1987,90,605.3,28.6,21.24,5,9,1,69,1.18,El Niño
+Presidente Prudente,DJF,1988,91,547.3,29.53,21.53,14,21,1,61,0.63,El Niño
+Presidente Prudente,DJF,1989,90,783.3,29.06,21.29,14,12,3,71,-1.64,La Niña
+Presidente Prudente,DJF,1990,90,494.5,29.34,21.32,14,13,1,47,0.18,Neutro
+Presidente Prudente,DJF,1991,90,619.4,29.11,21.01,9,9,4,51,0.35,Neutro
+Presidente Prudente,DJF,1992,91,410.0,29.39,21.48,10,10,0,48,1.54,El Niño
+Presidente Prudente,DJF,1993,90,602.7,28.77,20.84,14,8,1,56,0.13,Neutro
+Presidente Prudente,DJF,1994,90,578.1,28.89,21.26,8,12,0,64,0.07,Neutro
+Presidente Prudente,DJF,1995,90,774.4,28.97,21.67,10,12,3,69,0.88,El Niño
+Presidente Prudente,DJF,1996,91,532.1,29.49,21.45,13,6,0,68,-0.88,La Niña
+Presidente Prudente,DJF,1997,90,811.9,28.55,21.3,1,7,4,66,-0.41,Neutro
+Presidente Prudente,DJF,1998,90,608.4,29.53,22.26,13,43,1,63,2.22,El Niño
+Presidente Prudente,DJF,1999,90,646.2,28.84,21.29,6,12,1,68,-1.51,La Niña
+Presidente Prudente,DJF,2000,91,597.5,29.34,21.25,21,14,3,63,-1.47,La Niña
+Presidente Prudente,DJF,2001,90,504.3,29.19,21.5,1,8,2,65,-0.76,La Niña
+Presidente Prudente,DJF,2002,90,531.1,28.4,20.77,1,4,2,58,-0.15,Neutro
+Presidente Prudente,DJF,2003,90,619.5,29.55,21.96,15,19,3,65,0.9,El Niño
+Presidente Prudente,DJF,2004,91,399.5,29.48,21.36,8,13,2,55,0.34,Neutro
+Presidente Prudente,DJF,2005,90,519.1,28.88,20.9,10,11,1,49,0.62,El Niño
+Presidente Prudente,DJF,2006,90,490.8,28.95,21.1,11,12,0,52,-0.86,La Niña
+Presidente Prudente,DJF,2007,90,697.9,28.64,21.83,1,22,2,69,0.62,El Niño
+Presidente Prudente,DJF,2008,91,554.9,28.63,20.85,6,3,1,60,-1.76,La Niña
+Presidente Prudente,DJF,2009,90,601.3,29.6,21.31,21,12,5,49,-0.89,La Niña
+Presidente Prudente,DJF,2010,90,645.2,28.88,21.89,8,19,3,62,1.47,El Niño
+Presidente Prudente,DJF,2011,90,581.5,29.08,21.49,5,9,0,66,-1.29,La Niña
+Presidente Prudente,DJF,2012,91,432.8,29.77,20.9,18,7,0,47,-0.71,La Niña
+Presidente Prudente,DJF,2013,90,458.7,29.59,21.89,16,28,1,57,-0.24,Neutro
+Presidente Prudente,DJF,2014,90,330.6,30.97,22.08,32,28,0,41,-0.24,Neutro
+Presidente Prudente,DJF,2015,90,495.5,30.09,21.97,21,26,1,53,0.73,El Niño
+Presidente Prudente,DJF,2016,91,622.1,29.16,22.18,6,36,2,63,2.5,El Niño
+Presidente Prudente,DJF,2017,90,520.4,30.25,21.83,20,24,1,58,-0.08,Neutro
+Presidente Prudente,DJF,2018,90,529.2,29.46,21.13,18,11,1,53,-0.71,La Niña
+Presidente Prudente,DJF,2019,90,386.0,32.08,22.27,52,38,3,45,0.99,El Niño
+Presidente Prudente,DJF,2020,91,651.0,29.85,21.22,23,15,2,52,0.71,El Niño
+Presidente Prudente,DJF,2021,90,523.4,30.18,21.27,19,13,0,62,-0.99,La Niña
+Presidente Prudente,DJF,2022,90,422.9,31.3,20.82,39,15,1,46,-0.76,La Niña
+Presidente Prudente,DJF,2023,90,751.8,28.97,20.34,6,2,2,65,-0.55,La Niña
+Presidente Prudente,DJF,2024,91,371.2,32.64,22.06,63,39,2,40,1.84,El Niño
+Presidente Prudente,DJF,2025,90,511.0,31.55,21.64,46,19,1,56,-0.46,Neutro
+Presidente Prudente,DJF,2026,90,461.5,31.12,21.39,36,20,3,50,-0.39,Neutro
+Ribeirao Preto,DJF,1951,90,633.7,28.02,19.69,0,0,0,76,-0.66,La Niña
+Ribeirao Preto,DJF,1952,91,714.9,27.23,19.97,0,2,1,74,0.52,El Niño
+Ribeirao Preto,DJF,1953,90,504.1,27.85,20.02,0,1,0,59,0.25,Neutro
+Ribeirao Preto,DJF,1954,90,906.8,28.79,20.24,10,3,5,76,0.41,Neutro
+Ribeirao Preto,DJF,1955,90,689.8,28.49,19.84,8,0,2,66,-0.5,La Niña
+Ribeirao Preto,DJF,1956,91,519.5,30.37,20.66,39,18,1,53,-1.17,La Niña
+Ribeirao Preto,DJF,1957,90,617.1,27.7,19.77,0,0,0,70,-0.27,Neutro
+Ribeirao Preto,DJF,1958,90,728.6,28.85,20.63,12,13,2,67,1.69,El Niño
+Ribeirao Preto,DJF,1959,90,424.2,29.95,20.77,27,24,1,43,0.6,El Niño
+Ribeirao Preto,DJF,1960,91,727.6,28.88,19.95,13,6,2,70,0.02,Neutro
+Ribeirao Preto,DJF,1961,90,990.7,28.71,20.13,6,2,4,82,0.0,Neutro
+Ribeirao Preto,DJF,1962,90,942.1,27.25,20.28,1,2,5,83,-0.16,Neutro
+Ribeirao Preto,DJF,1963,90,748.0,27.59,20.1,0,1,0,70,-0.33,Neutro
+Ribeirao Preto,DJF,1964,91,779.9,28.33,20.52,10,27,2,71,0.95,El Niño
+Ribeirao Preto,DJF,1965,90,881.1,26.98,19.35,0,0,2,78,-0.51,La Niña
+Ribeirao Preto,DJF,1966,90,753.3,28.57,20.41,7,6,3,74,1.24,El Niño
+Ribeirao Preto,DJF,1967,90,790.6,28.53,20.43,4,9,2,77,-0.46,Neutro
+Ribeirao Preto,DJF,1968,91,412.2,27.89,19.31,0,1,0,60,-0.62,La Niña
+Ribeirao Preto,DJF,1969,90,416.0,30.33,20.81,29,23,1,53,0.98,El Niño
+Ribeirao Preto,DJF,1970,90,369.7,28.83,20.05,9,7,0,52,0.46,Neutro
+Ribeirao Preto,DJF,1971,90,259.5,32.14,20.9,60,28,0,51,-1.29,La Niña
+Ribeirao Preto,DJF,1972,91,685.1,28.52,19.8,1,2,3,67,-0.57,La Niña
+Ribeirao Preto,DJF,1973,90,425.7,29.67,20.59,12,14,2,59,1.55,El Niño
+Ribeirao Preto,DJF,1974,90,575.2,29.25,20.27,8,4,1,68,-1.87,La Niña
+Ribeirao Preto,DJF,1975,90,754.6,28.19,19.91,3,1,5,71,-0.56,La Niña
+Ribeirao Preto,DJF,1976,91,613.0,28.64,20.19,1,4,0,68,-1.49,La Niña
+Ribeirao Preto,DJF,1977,90,580.9,28.69,20.06,11,1,1,61,0.71,El Niño
+Ribeirao Preto,DJF,1978,90,516.2,28.78,20.23,14,7,1,60,0.71,El Niño
+Ribeirao Preto,DJF,1979,90,610.5,27.73,19.73,0,2,2,57,0.19,Neutro
+Ribeirao Preto,DJF,1980,91,768.0,27.94,20.1,5,4,4,69,0.62,El Niño
+Ribeirao Preto,DJF,1981,90,547.5,28.77,20.48,0,2,0,66,-0.27,Neutro
+Ribeirao Preto,DJF,1982,90,656.9,28.05,19.76,1,1,2,62,-0.05,Neutro
+Ribeirao Preto,DJF,1983,90,886.3,27.39,20.39,2,2,3,78,2.14,El Niño
+Ribeirao Preto,DJF,1984,91,618.4,29.52,20.59,19,14,0,67,-0.63,La Niña
+Ribeirao Preto,DJF,1985,90,729.1,28.1,20.26,2,3,3,66,-1.01,La Niña
+Ribeirao Preto,DJF,1986,90,450.7,29.11,20.26,7,8,0,59,-0.4,Neutro
+Ribeirao Preto,DJF,1987,90,653.7,28.43,20.51,5,16,2,68,1.18,El Niño
+Ribeirao Preto,DJF,1988,91,569.2,29.36,21.06,16,29,1,67,0.63,El Niño
+Ribeirao Preto,DJF,1989,90,670.4,28.9,20.38,5,5,0,63,-1.64,La Niña
+Ribeirao Preto,DJF,1990,90,553.1,29.01,20.7,17,19,3,44,0.18,Neutro
+Ribeirao Preto,DJF,1991,90,716.7,28.81,20.59,8,8,3,63,0.35,Neutro
+Ribeirao Preto,DJF,1992,91,759.6,28.23,20.21,2,5,3,65,1.54,El Niño
+Ribeirao Preto,DJF,1993,90,661.9,28.19,20.08,3,2,2,62,0.13,Neutro
+Ribeirao Preto,DJF,1994,90,716.0,28.69,20.62,7,16,2,71,0.07,Neutro
+Ribeirao Preto,DJF,1995,90,806.2,28.8,21.0,12,18,4,66,0.88,El Niño
+Ribeirao Preto,DJF,1996,91,657.8,28.93,20.55,8,3,1,65,-0.88,La Niña
+Ribeirao Preto,DJF,1997,90,721.4,28.43,20.4,2,7,2,78,-0.41,Neutro
+Ribeirao Preto,DJF,1998,90,665.6,29.37,21.34,15,38,1,76,2.22,El Niño
+Ribeirao Preto,DJF,1999,90,847.9,28.92,20.74,10,7,2,79,-1.51,La Niña
+Ribeirao Preto,DJF,2000,91,846.5,28.48,20.4,2,4,4,63,-1.47,La Niña
+Ribeirao Preto,DJF,2001,90,516.9,29.21,20.56,4,8,2,60,-0.76,La Niña
+Ribeirao Preto,DJF,2002,90,670.5,28.04,20.3,1,10,1,69,-0.15,Neutro
+Ribeirao Preto,DJF,2003,90,677.6,29.17,21.15,11,22,0,67,0.9,El Niño
+Ribeirao Preto,DJF,2004,91,690.8,28.51,20.68,7,15,4,65,0.34,Neutro
+Ribeirao Preto,DJF,2005,90,635.5,28.61,20.22,7,12,4,60,0.62,El Niño
+Ribeirao Preto,DJF,2006,90,791.5,28.59,20.4,6,11,2,59,-0.86,La Niña
+Ribeirao Preto,DJF,2007,90,920.5,28.17,20.91,0,15,6,73,0.62,El Niño
+Ribeirao Preto,DJF,2008,91,590.9,28.45,20.49,11,9,0,65,-1.76,La Niña
+Ribeirao Preto,DJF,2009,90,696.5,28.74,20.44,9,6,1,68,-0.89,La Niña
+Ribeirao Preto,DJF,2010,90,552.3,29.18,21.16,11,22,1,66,1.47,El Niño
+Ribeirao Preto,DJF,2011,90,623.4,29.52,21.15,9,20,1,61,-1.29,La Niña
+Ribeirao Preto,DJF,2012,91,580.3,28.63,20.04,6,3,2,62,-0.71,La Niña
+Ribeirao Preto,DJF,2013,90,588.3,29.5,21.2,18,39,0,68,-0.24,Neutro
+Ribeirao Preto,DJF,2014,90,276.3,31.13,21.32,44,28,0,44,-0.24,Neutro
+Ribeirao Preto,DJF,2015,90,454.5,29.91,21.18,25,27,3,55,0.73,El Niño
+Ribeirao Preto,DJF,2016,91,775.9,29.24,21.55,9,47,3,67,2.5,El Niño
+Ribeirao Preto,DJF,2017,90,502.9,29.83,21.31,22,33,1,64,-0.08,Neutro
+Ribeirao Preto,DJF,2018,90,464.8,29.53,21.0,18,21,2,61,-0.71,La Niña
+Ribeirao Preto,DJF,2019,90,413.1,30.69,21.23,41,33,1,47,0.99,El Niño
+Ribeirao Preto,DJF,2020,91,571.4,28.91,20.85,5,24,0,67,0.71,El Niño
+Ribeirao Preto,DJF,2021,90,463.2,30.04,20.89,24,25,1,59,-0.99,La Niña
+Ribeirao Preto,DJF,2022,90,492.1,29.64,20.12,22,9,0,53,-0.76,La Niña
+Ribeirao Preto,DJF,2023,90,751.0,28.73,20.02,4,1,4,68,-0.55,La Niña
+Ribeirao Preto,DJF,2024,91,311.2,31.59,21.09,47,38,0,44,1.84,El Niño
+Ribeirao Preto,DJF,2025,90,596.9,30.89,21.23,37,30,1,54,-0.46,Neutro
+Ribeirao Preto,DJF,2026,90,629.4,29.96,20.85,25,20,4,56,-0.39,Neutro
+Santos,DJF,1951,90,1571.7,28.41,22.63,7,9,6,83,-0.66,La Niña
+Santos,DJF,1952,91,717.6,26.35,21.44,1,1,1,77,0.52,El Niño
+Santos,DJF,1953,90,643.1,27.63,22.31,6,6,1,70,0.25,Neutro
+Santos,DJF,1954,90,836.0,27.72,22.64,5,9,1,82,0.41,Neutro
+Santos,DJF,1955,90,678.9,27.58,21.98,6,1,2,75,-0.5,La Niña
+Santos,DJF,1956,91,621.5,28.71,22.88,13,8,0,69,-1.17,La Niña
+Santos,DJF,1957,90,838.4,27.0,21.79,0,3,2,73,-0.27,Neutro
+Santos,DJF,1958,90,955.9,28.16,22.79,7,11,3,67,1.69,El Niño
+Santos,DJF,1959,90,820.1,28.26,22.93,10,5,3,71,0.6,El Niño
+Santos,DJF,1960,91,706.8,26.64,21.1,3,1,1,71,0.02,Neutro
+Santos,DJF,1961,90,910.4,27.87,22.46,8,9,2,82,0.0,Neutro
+Santos,DJF,1962,90,1414.2,26.8,22.06,4,1,6,84,-0.16,Neutro
+Santos,DJF,1963,90,1196.4,27.08,22.21,5,7,5,77,-0.33,Neutro
+Santos,DJF,1964,91,727.0,26.55,21.63,2,3,2,81,0.95,El Niño
+Santos,DJF,1965,90,974.5,26.85,21.61,2,4,2,73,-0.51,La Niña
+Santos,DJF,1966,90,1500.2,28.83,23.39,19,18,6,81,1.24,El Niño
+Santos,DJF,1967,90,1154.3,27.61,22.56,9,6,4,77,-0.46,Neutro
+Santos,DJF,1968,91,597.7,26.62,21.28,6,3,0,70,-0.62,La Niña
+Santos,DJF,1969,90,574.1,28.59,22.93,23,16,1,60,0.98,El Niño
+Santos,DJF,1970,90,677.2,27.12,21.85,6,6,0,67,0.46,Neutro
+Santos,DJF,1971,90,632.8,29.29,22.99,21,11,2,60,-1.29,La Niña
+Santos,DJF,1972,91,949.9,27.77,22.23,11,2,2,71,-0.57,La Niña
+Santos,DJF,1973,90,723.2,28.83,23.37,21,25,1,68,1.55,El Niño
+Santos,DJF,1974,90,731.6,27.89,22.58,6,4,0,75,-1.87,La Niña
+Santos,DJF,1975,90,1017.0,27.46,22.2,10,8,3,74,-0.56,La Niña
+Santos,DJF,1976,91,1001.7,27.82,22.51,6,8,2,82,-1.49,La Niña
+Santos,DJF,1977,90,748.4,28.51,22.95,7,6,0,72,0.71,El Niño
+Santos,DJF,1978,90,612.0,27.84,22.29,12,10,1,64,0.71,El Niño
+Santos,DJF,1979,90,619.3,26.57,21.39,7,2,1,63,0.19,Neutro
+Santos,DJF,1980,91,1124.0,27.52,22.3,6,6,3,72,0.62,El Niño
+Santos,DJF,1981,90,794.5,27.92,22.82,10,5,1,75,-0.27,Neutro
+Santos,DJF,1982,90,699.2,26.96,21.75,6,3,1,66,-0.05,Neutro
+Santos,DJF,1983,90,914.3,27.9,22.88,8,17,1,82,2.14,El Niño
+Santos,DJF,1984,91,638.8,28.83,23.42,11,22,2,65,-0.63,La Niña
+Santos,DJF,1985,90,872.4,26.51,21.83,2,3,1,75,-1.01,La Niña
+Santos,DJF,1986,90,731.5,28.01,22.5,8,9,0,71,-0.4,Neutro
+Santos,DJF,1987,90,820.0,28.32,23.14,11,23,1,77,1.18,El Niño
+Santos,DJF,1988,91,1016.1,27.83,22.9,12,17,2,78,0.63,El Niño
+Santos,DJF,1989,90,1037.5,27.64,22.67,6,6,2,77,-1.64,La Niña
+Santos,DJF,1990,90,769.5,27.6,22.62,5,8,1,62,0.18,Neutro
+Santos,DJF,1991,90,775.4,27.06,21.92,4,4,0,67,0.35,Neutro
+Santos,DJF,1992,91,746.0,28.33,22.83,11,12,3,63,1.54,El Niño
+Santos,DJF,1993,90,757.5,27.59,22.17,8,9,0,61,0.13,Neutro
+Santos,DJF,1994,90,928.0,28.2,22.98,11,19,1,69,0.07,Neutro
+Santos,DJF,1995,90,1196.4,28.79,23.61,15,25,3,74,0.88,El Niño
+Santos,DJF,1996,91,884.1,28.35,22.95,12,16,0,71,-0.88,La Niña
+Santos,DJF,1997,90,983.6,27.99,22.87,5,6,1,78,-0.41,Neutro
+Santos,DJF,1998,90,808.0,29.3,23.82,20,35,0,80,2.22,El Niño
+Santos,DJF,1999,90,1066.5,28.36,23.24,8,11,1,75,-1.51,La Niña
+Santos,DJF,2000,91,851.6,27.53,22.32,6,9,1,67,-1.47,La Niña
+Santos,DJF,2001,90,797.0,28.97,23.49,14,29,1,73,-0.76,La Niña
+Santos,DJF,2002,90,866.0,27.62,22.59,4,7,0,80,-0.15,Neutro
+Santos,DJF,2003,90,839.6,28.95,23.61,16,24,2,69,0.9,El Niño
+Santos,DJF,2004,91,972.5,27.05,22.04,7,2,3,72,0.34,Neutro
+Santos,DJF,2005,90,802.8,27.0,21.99,2,6,3,64,0.62,El Niño
+Santos,DJF,2006,90,691.1,27.7,22.49,5,6,1,63,-0.86,La Niña
+Santos,DJF,2007,90,871.7,27.78,22.81,6,8,2,76,0.62,El Niño
+Santos,DJF,2008,91,787.0,27.3,22.32,7,7,1,76,-1.76,La Niña
+Santos,DJF,2009,90,991.6,27.19,22.2,3,6,4,77,-0.89,La Niña
+Santos,DJF,2010,90,1033.5,29.25,23.9,21,33,2,67,1.47,El Niño
+Santos,DJF,2011,90,1141.1,28.55,23.6,8,26,4,84,-1.29,La Niña
+Santos,DJF,2012,91,747.7,27.66,22.12,6,4,0,67,-0.71,La Niña
+Santos,DJF,2013,90,1033.3,28.33,23.27,16,15,2,81,-0.24,Neutro
+Santos,DJF,2014,90,570.5,29.19,23.42,21,20,1,59,-0.24,Neutro
+Santos,DJF,2015,90,812.9,28.97,23.5,15,25,1,67,0.73,El Niño
+Santos,DJF,2016,91,1010.1,28.64,23.65,15,34,3,64,2.5,El Niño
+Santos,DJF,2017,90,518.0,28.88,23.57,10,28,0,56,-0.08,Neutro
+Santos,DJF,2018,90,671.7,27.78,23.05,11,15,1,70,-0.71,La Niña
+Santos,DJF,2019,90,769.2,29.11,23.44,16,28,5,45,0.99,El Niño
+Santos,DJF,2020,91,847.1,27.5,22.41,8,10,2,64,0.71,El Niño
+Santos,DJF,2021,90,558.5,28.67,23.31,16,19,2,66,-0.99,La Niña
+Santos,DJF,2022,90,480.2,27.69,22.27,6,5,0,58,-0.76,La Niña
+Santos,DJF,2023,90,743.1,28.23,22.68,15,11,2,65,-0.55,La Niña
+Santos,DJF,2024,91,643.3,28.88,23.15,13,15,1,57,1.84,El Niño
+Santos,DJF,2025,90,588.6,29.15,22.89,22,11,0,65,-0.46,Neutro
+Santos,DJF,2026,90,823.9,28.88,22.8,15,10,4,63,-0.39,Neutro
+Sao Jose dos Campos,DJF,1951,90,669.5,27.43,18.47,5,1,1,71,-0.66,La Niña
+Sao Jose dos Campos,DJF,1952,91,523.1,26.07,18.1,2,2,0,63,0.52,El Niño
+Sao Jose dos Campos,DJF,1953,90,458.0,26.92,18.58,2,1,1,61,0.25,Neutro
+Sao Jose dos Campos,DJF,1954,90,718.1,27.4,19.04,8,13,3,71,0.41,Neutro
+Sao Jose dos Campos,DJF,1955,90,522.7,27.21,18.19,10,1,0,64,-0.5,La Niña
+Sao Jose dos Campos,DJF,1956,91,472.2,28.95,19.17,30,10,0,60,-1.17,La Niña
+Sao Jose dos Campos,DJF,1957,90,537.2,26.63,18.25,3,2,2,67,-0.27,Neutro
+Sao Jose dos Campos,DJF,1958,90,628.3,27.73,19.23,11,18,1,62,1.69,El Niño
+Sao Jose dos Campos,DJF,1959,90,538.5,27.85,19.11,14,7,3,57,0.6,El Niño
+Sao Jose dos Campos,DJF,1960,91,411.9,27.43,17.65,11,2,1,63,0.02,Neutro
+Sao Jose dos Campos,DJF,1961,90,525.9,27.5,18.82,4,4,1,70,0.0,Neutro
+Sao Jose dos Campos,DJF,1962,90,880.7,25.91,18.58,3,3,3,80,-0.16,Neutro
+Sao Jose dos Campos,DJF,1963,90,723.0,26.56,18.7,1,1,1,73,-0.33,Neutro
+Sao Jose dos Campos,DJF,1964,91,593.4,26.23,18.17,0,8,2,67,0.95,El Niño
+Sao Jose dos Campos,DJF,1965,90,793.1,25.67,17.76,0,0,2,74,-0.51,La Niña
+Sao Jose dos Campos,DJF,1966,90,745.3,27.73,19.4,10,11,4,72,1.24,El Niño
+Sao Jose dos Campos,DJF,1967,90,742.7,26.93,18.99,7,8,3,69,-0.46,Neutro
+Sao Jose dos Campos,DJF,1968,91,345.9,25.83,17.35,2,1,0,58,-0.62,La Niña
+Sao Jose dos Campos,DJF,1969,90,405.3,28.21,19.14,21,12,1,55,0.98,El Niño
+Sao Jose dos Campos,DJF,1970,90,503.3,26.8,18.03,10,8,2,53,0.46,Neutro
+Sao Jose dos Campos,DJF,1971,90,292.2,29.46,19.09,42,12,0,50,-1.29,La Niña
+Sao Jose dos Campos,DJF,1972,91,646.0,27.12,18.33,4,2,2,67,-0.57,La Niña
+Sao Jose dos Campos,DJF,1973,90,469.8,28.18,19.35,20,23,1,59,1.55,El Niño
+Sao Jose dos Campos,DJF,1974,90,569.5,27.2,18.96,1,2,1,62,-1.87,La Niña
+Sao Jose dos Campos,DJF,1975,90,675.1,26.51,18.4,6,4,3,71,-0.56,La Niña
+Sao Jose dos Campos,DJF,1976,91,547.8,26.94,18.58,6,7,0,70,-1.49,La Niña
+Sao Jose dos Campos,DJF,1977,90,622.3,27.82,19.04,12,7,3,57,0.71,El Niño
+Sao Jose dos Campos,DJF,1978,90,462.7,27.16,18.49,14,7,0,58,0.71,El Niño
+Sao Jose dos Campos,DJF,1979,90,459.1,26.09,17.86,1,1,1,53,0.19,Neutro
+Sao Jose dos Campos,DJF,1980,91,565.3,26.58,18.69,3,9,0,63,0.62,El Niño
+Sao Jose dos Campos,DJF,1981,90,626.9,27.58,19.26,4,8,2,60,-0.27,Neutro
+Sao Jose dos Campos,DJF,1982,90,511.0,26.35,18.17,4,1,1,60,-0.05,Neutro
+Sao Jose dos Campos,DJF,1983,90,774.8,26.48,19.01,8,8,3,71,2.14,El Niño
+Sao Jose dos Campos,DJF,1984,91,353.0,28.72,19.69,26,28,0,52,-0.63,La Niña
+Sao Jose dos Campos,DJF,1985,90,645.4,26.08,18.57,3,5,2,72,-1.01,La Niña
+Sao Jose dos Campos,DJF,1986,90,573.8,27.48,18.73,7,6,1,61,-0.4,Neutro
+Sao Jose dos Campos,DJF,1987,90,716.8,27.2,19.17,11,13,3,66,1.18,El Niño
+Sao Jose dos Campos,DJF,1988,91,556.4,27.47,19.56,14,24,1,73,0.63,El Niño
+Sao Jose dos Campos,DJF,1989,90,691.4,27.35,19.23,8,9,1,66,-1.64,La Niña
+Sao Jose dos Campos,DJF,1990,90,505.3,27.52,19.04,9,13,3,53,0.18,Neutro
+Sao Jose dos Campos,DJF,1991,90,624.4,26.71,18.46,3,7,4,56,0.35,Neutro
+Sao Jose dos Campos,DJF,1992,91,657.2,27.46,19.13,8,13,4,57,1.54,El Niño
+Sao Jose dos Campos,DJF,1993,90,541.1,27.11,18.56,5,4,2,55,0.13,Neutro
+Sao Jose dos Campos,DJF,1994,90,470.7,27.73,19.52,13,25,0,58,0.07,Neutro
+Sao Jose dos Campos,DJF,1995,90,873.7,28.1,19.92,16,27,8,63,0.88,El Niño
+Sao Jose dos Campos,DJF,1996,91,613.5,27.59,19.19,12,10,1,66,-0.88,La Niña
+Sao Jose dos Campos,DJF,1997,90,523.8,27.52,19.08,2,8,0,69,-0.41,Neutro
+Sao Jose dos Campos,DJF,1998,90,537.0,28.5,20.08,22,41,0,73,2.22,El Niño
+Sao Jose dos Campos,DJF,1999,90,827.4,27.75,19.47,9,13,2,74,-1.51,La Niña
+Sao Jose dos Campos,DJF,2000,91,695.9,27.13,18.68,5,5,3,58,-1.47,La Niña
+Sao Jose dos Campos,DJF,2001,90,411.0,28.03,19.19,3,16,1,58,-0.76,La Niña
+Sao Jose dos Campos,DJF,2002,90,649.7,26.7,18.64,4,4,2,67,-0.15,Neutro
+Sao Jose dos Campos,DJF,2003,90,551.7,28.24,19.92,19,29,0,59,0.9,El Niño
+Sao Jose dos Campos,DJF,2004,91,570.5,26.58,18.61,4,5,1,65,0.34,Neutro
+Sao Jose dos Campos,DJF,2005,90,551.6,26.52,18.32,2,12,2,57,0.62,El Niño
+Sao Jose dos Campos,DJF,2006,90,551.2,27.38,18.77,10,11,2,56,-0.86,La Niña
+Sao Jose dos Campos,DJF,2007,90,555.3,27.18,19.3,2,12,1,58,0.62,El Niño
+Sao Jose dos Campos,DJF,2008,91,467.0,26.87,18.84,11,8,2,60,-1.76,La Niña
+Sao Jose dos Campos,DJF,2009,90,647.2,26.79,18.79,4,3,3,63,-0.89,La Niña
+Sao Jose dos Campos,DJF,2010,90,678.9,28.22,19.91,21,32,4,69,1.47,El Niño
+Sao Jose dos Campos,DJF,2011,90,664.8,28.05,20.09,12,26,3,68,-1.29,La Niña
+Sao Jose dos Campos,DJF,2012,91,549.8,27.03,18.29,9,6,2,53,-0.71,La Niña
+Sao Jose dos Campos,DJF,2013,90,604.7,27.65,19.7,16,26,2,72,-0.24,Neutro
+Sao Jose dos Campos,DJF,2014,90,260.6,29.92,20.05,41,33,0,33,-0.24,Neutro
+Sao Jose dos Campos,DJF,2015,90,473.0,29.31,20.13,27,35,1,62,0.73,El Niño
+Sao Jose dos Campos,DJF,2016,91,624.2,27.9,19.89,14,26,1,66,2.5,El Niño
+Sao Jose dos Campos,DJF,2017,90,438.6,29.23,19.65,31,25,0,63,-0.08,Neutro
+Sao Jose dos Campos,DJF,2018,90,476.9,28.07,19.34,14,17,2,65,-0.71,La Niña
+Sao Jose dos Campos,DJF,2019,90,490.9,29.72,19.45,42,31,3,53,0.99,El Niño
+Sao Jose dos Campos,DJF,2020,91,558.7,28.51,19.12,25,16,1,66,0.71,El Niño
+Sao Jose dos Campos,DJF,2021,90,615.1,28.72,19.28,21,12,3,70,-0.99,La Niña
+Sao Jose dos Campos,DJF,2022,90,702.3,28.3,18.33,23,2,2,61,-0.76,La Niña
+Sao Jose dos Campos,DJF,2023,90,757.5,27.57,18.46,10,5,1,78,-0.55,La Niña
+Sao Jose dos Campos,DJF,2024,91,475.2,30.16,19.32,42,20,1,56,1.84,El Niño
+Sao Jose dos Campos,DJF,2025,90,612.6,29.08,19.12,30,7,2,62,-0.46,Neutro
+Sao Jose dos Campos,DJF,2026,90,756.8,28.64,19.12,28,14,4,61,-0.39,Neutro
+Sao Paulo,DJF,1951,90,671.2,26.28,18.22,5,0,1,77,-0.66,La Niña
+Sao Paulo,DJF,1952,91,582.0,25.03,17.59,2,0,1,72,0.52,El Niño
+Sao Paulo,DJF,1953,90,452.3,25.85,18.17,3,1,1,67,0.25,Neutro
+Sao Paulo,DJF,1954,90,735.3,26.33,18.57,10,8,3,70,0.41,Neutro
+Sao Paulo,DJF,1955,90,551.3,26.17,17.85,7,2,1,68,-0.5,La Niña
+Sao Paulo,DJF,1956,91,508.3,27.82,18.88,29,10,0,59,-1.17,La Niña
+Sao Paulo,DJF,1957,90,623.9,25.34,17.68,2,0,1,69,-0.27,Neutro
+Sao Paulo,DJF,1958,90,760.8,26.78,18.82,16,13,4,65,1.69,El Niño
+Sao Paulo,DJF,1959,90,604.4,26.78,18.88,17,12,3,64,0.6,El Niño
+Sao Paulo,DJF,1960,91,503.7,25.71,16.91,9,2,0,71,0.02,Neutro
+Sao Paulo,DJF,1961,90,614.5,26.16,18.25,2,4,1,75,0.0,Neutro
+Sao Paulo,DJF,1962,90,823.4,24.76,18.0,2,2,0,81,-0.16,Neutro
+Sao Paulo,DJF,1963,90,803.6,25.32,18.16,0,4,3,76,-0.33,Neutro
+Sao Paulo,DJF,1964,91,607.8,24.98,17.76,1,9,2,74,0.95,El Niño
+Sao Paulo,DJF,1965,90,783.0,24.63,17.37,0,2,1,73,-0.51,La Niña
+Sao Paulo,DJF,1966,90,897.9,26.55,19.19,11,13,2,81,1.24,El Niño
+Sao Paulo,DJF,1967,90,739.5,25.77,18.63,7,6,2,76,-0.46,Neutro
+Sao Paulo,DJF,1968,91,356.7,24.72,17.06,2,2,0,59,-0.62,La Niña
+Sao Paulo,DJF,1969,90,438.8,27.12,18.85,21,17,1,56,0.98,El Niño
+Sao Paulo,DJF,1970,90,549.5,25.57,17.62,10,5,1,58,0.46,Neutro
+Sao Paulo,DJF,1971,90,363.7,28.46,18.97,40,17,0,60,-1.29,La Niña
+Sao Paulo,DJF,1972,91,722.9,26.01,18.02,7,1,2,70,-0.57,La Niña
+Sao Paulo,DJF,1973,90,451.8,27.11,19.04,17,24,1,63,1.55,El Niño
+Sao Paulo,DJF,1974,90,673.0,26.05,18.43,1,4,2,70,-1.87,La Niña
+Sao Paulo,DJF,1975,90,690.6,25.31,17.84,8,4,3,76,-0.56,La Niña
+Sao Paulo,DJF,1976,91,599.5,25.99,18.32,7,8,0,75,-1.49,La Niña
+Sao Paulo,DJF,1977,90,688.5,26.59,18.8,8,8,3,64,0.71,El Niño
+Sao Paulo,DJF,1978,90,479.0,26.2,18.14,15,10,1,58,0.71,El Niño
+Sao Paulo,DJF,1979,90,470.9,24.83,17.25,1,2,1,55,0.19,Neutro
+Sao Paulo,DJF,1980,91,550.2,25.45,18.16,2,6,2,66,0.62,El Niño
+Sao Paulo,DJF,1981,90,697.5,26.38,18.95,5,6,3,68,-0.27,Neutro
+Sao Paulo,DJF,1982,90,523.6,25.15,17.59,3,2,1,64,-0.05,Neutro
+Sao Paulo,DJF,1983,90,763.6,25.57,18.69,5,10,2,76,2.14,El Niño
+Sao Paulo,DJF,1984,91,426.9,27.6,19.4,25,26,0,63,-0.63,La Niña
+Sao Paulo,DJF,1985,90,637.4,25.01,17.84,4,3,1,69,-1.01,La Niña
+Sao Paulo,DJF,1986,90,560.7,26.73,18.39,9,7,0,65,-0.4,Neutro
+Sao Paulo,DJF,1987,90,692.8,26.22,18.84,10,15,1,70,1.18,El Niño
+Sao Paulo,DJF,1988,91,626.0,26.26,18.97,13,24,1,77,0.63,El Niño
+Sao Paulo,DJF,1989,90,608.1,26.19,18.77,6,7,0,67,-1.64,La Niña
+Sao Paulo,DJF,1990,90,496.9,26.44,18.69,12,10,1,60,0.18,Neutro
+Sao Paulo,DJF,1991,90,740.1,25.53,17.91,1,6,5,62,0.35,Neutro
+Sao Paulo,DJF,1992,91,558.6,26.35,18.6,7,11,2,69,1.54,El Niño
+Sao Paulo,DJF,1993,90,581.5,25.96,18.03,5,3,2,57,0.13,Neutro
+Sao Paulo,DJF,1994,90,483.9,26.54,18.97,13,19,1,65,0.07,Neutro
+Sao Paulo,DJF,1995,90,878.2,26.79,19.52,15,26,5,67,0.88,El Niño
+Sao Paulo,DJF,1996,91,568.5,26.66,18.78,12,13,0,68,-0.88,La Niña
+Sao Paulo,DJF,1997,90,600.9,26.37,18.85,1,8,0,77,-0.41,Neutro
+Sao Paulo,DJF,1998,90,579.1,27.28,19.57,23,39,1,79,2.22,El Niño
+Sao Paulo,DJF,1999,90,810.9,26.5,19.19,6,15,2,73,-1.51,La Niña
+Sao Paulo,DJF,2000,91,645.0,25.89,18.14,2,3,2,61,-1.47,La Niña
+Sao Paulo,DJF,2001,90,451.9,27.0,19.01,5,17,0,68,-0.76,La Niña
+Sao Paulo,DJF,2002,90,641.0,25.54,18.18,4,6,0,71,-0.15,Neutro
+Sao Paulo,DJF,2003,90,559.3,27.14,19.37,24,28,0,65,0.9,El Niño
+Sao Paulo,DJF,2004,91,607.1,25.25,17.98,4,8,0,67,0.34,Neutro
+Sao Paulo,DJF,2005,90,572.5,25.42,17.85,1,9,0,63,0.62,El Niño
+Sao Paulo,DJF,2006,90,450.3,26.3,18.36,11,9,0,57,-0.86,La Niña
+Sao Paulo,DJF,2007,90,626.1,26.05,18.82,4,14,2,62,0.62,El Niño
+Sao Paulo,DJF,2008,91,473.3,25.72,18.27,8,10,1,67,-1.76,La Niña
+Sao Paulo,DJF,2009,90,636.6,25.7,18.26,2,6,2,63,-0.89,La Niña
+Sao Paulo,DJF,2010,90,799.0,27.06,19.31,19,26,3,69,1.47,El Niño
+Sao Paulo,DJF,2011,90,745.0,26.83,19.45,11,18,4,73,-1.29,La Niña
+Sao Paulo,DJF,2012,91,546.9,26.06,17.96,10,3,1,57,-0.71,La Niña
+Sao Paulo,DJF,2013,90,564.5,26.55,19.25,17,21,2,74,-0.24,Neutro
+Sao Paulo,DJF,2014,90,311.9,28.61,19.4,40,30,0,48,-0.24,Neutro
+Sao Paulo,DJF,2015,90,532.9,27.74,19.41,25,28,1,63,0.73,El Niño
+Sao Paulo,DJF,2016,91,713.4,26.7,19.5,16,29,1,66,2.5,El Niño
+Sao Paulo,DJF,2017,90,528.7,27.58,18.83,25,16,2,64,-0.08,Neutro
+Sao Paulo,DJF,2018,90,441.0,25.87,18.25,4,1,0,63,-0.71,La Niña
+Sao Paulo,DJF,2019,90,525.0,28.31,18.64,43,25,3,56,0.99,El Niño
+Sao Paulo,DJF,2020,91,607.5,26.17,18.02,12,14,3,66,0.71,El Niño
+Sao Paulo,DJF,2021,90,529.3,27.24,18.51,16,12,0,75,-0.99,La Niña
+Sao Paulo,DJF,2022,90,593.0,26.54,17.72,16,5,2,61,-0.76,La Niña
+Sao Paulo,DJF,2023,90,716.8,26.01,17.86,4,4,1,77,-0.55,La Niña
+Sao Paulo,DJF,2024,91,453.6,28.27,18.48,38,17,0,54,1.84,El Niño
+Sao Paulo,DJF,2025,90,667.3,28.93,19.49,43,30,3,71,-0.46,Neutro
+Sao Paulo,DJF,2026,90,725.0,28.18,19.29,33,23,0,70,-0.39,Neutro
+Campinas,SON,1950,91,526.9,24.76,15.13,1,1,1,51,-0.62,La Niña
+Campinas,SON,1951,91,311.9,26.97,16.18,6,10,0,50,1.03,El Niño
+Campinas,SON,1952,91,446.1,25.46,16.06,1,2,2,45,0.04,Neutro
+Campinas,SON,1953,91,577.3,25.44,16.73,0,3,0,59,0.78,El Niño
+Campinas,SON,1954,91,320.8,27.16,16.66,8,4,0,42,-0.52,La Niña
+Campinas,SON,1955,91,343.2,28.09,15.49,22,3,1,36,-1.44,La Niña
+Campinas,SON,1956,91,220.3,26.09,15.04,4,0,1,28,-0.39,Neutro
+Campinas,SON,1957,91,400.1,25.75,16.01,3,2,1,47,1.15,El Niño
+Campinas,SON,1958,91,380.5,26.61,16.21,3,9,0,40,0.3,Neutro
+Campinas,SON,1959,91,272.4,29.96,16.45,41,11,0,31,0.11,Neutro
+Campinas,SON,1960,91,508.3,29.78,16.66,41,14,0,55,0.08,Neutro
+Campinas,SON,1961,91,356.6,32.27,19.45,53,52,1,40,-0.22,Neutro
+Campinas,SON,1962,91,301.0,25.1,14.93,2,2,0,30,-0.25,Neutro
+Campinas,SON,1963,91,280.4,30.29,18.32,46,35,0,40,1.13,El Niño
+Campinas,SON,1964,91,506.2,24.92,15.37,0,0,1,49,-0.8,La Niña
+Campinas,SON,1965,91,400.6,26.96,16.92,8,7,2,45,1.7,El Niño
+Campinas,SON,1966,91,450.3,25.46,15.54,6,2,0,37,-0.12,Neutro
+Campinas,SON,1967,91,349.2,26.95,16.78,8,7,0,45,-0.4,Neutro
+Campinas,SON,1968,91,261.9,27.14,15.85,12,17,1,24,0.5,El Niño
+Campinas,SON,1969,91,421.2,27.1,16.66,14,10,0,43,0.71,El Niño
+Campinas,SON,1970,91,246.0,25.34,15.15,1,1,0,34,-0.72,La Niña
+Campinas,SON,1971,91,299.1,25.77,15.22,4,0,0,37,-0.78,La Niña
+Campinas,SON,1972,91,647.2,25.57,16.3,2,8,2,45,1.69,El Niño
+Campinas,SON,1973,91,473.5,24.56,14.97,0,1,3,39,-1.58,La Niña
+Campinas,SON,1974,91,376.1,26.97,15.52,6,0,2,39,-0.69,La Niña
+Campinas,SON,1975,91,523.8,26.3,16.48,7,4,0,45,-1.32,La Niña
+Campinas,SON,1976,91,496.2,24.38,14.98,0,0,1,51,0.79,El Niño
+Campinas,SON,1977,91,427.6,26.45,16.81,3,8,0,46,0.68,El Niño
+Campinas,SON,1978,91,399.9,27.0,16.1,4,6,1,36,-0.27,Neutro
+Campinas,SON,1979,91,509.6,25.26,15.72,0,5,3,43,0.47,Neutro
+Campinas,SON,1980,91,365.8,25.34,15.31,6,9,1,37,-0.07,Neutro
+Campinas,SON,1981,91,456.5,26.17,15.78,7,2,2,50,-0.16,Neutro
+Campinas,SON,1982,91,494.2,26.19,16.72,0,16,1,47,1.82,El Niño
+Campinas,SON,1983,91,745.3,24.28,15.75,0,1,3,52,-0.76,La Niña
+Campinas,SON,1984,91,319.5,26.5,15.87,8,12,2,30,-0.62,La Niña
+Campinas,SON,1985,91,294.1,28.2,16.25,20,4,1,30,-0.3,Neutro
+Campinas,SON,1986,91,217.8,26.92,15.71,20,13,0,27,0.86,El Niño
+Campinas,SON,1987,91,475.5,25.95,16.01,7,5,1,41,1.41,El Niño
+Campinas,SON,1988,91,347.9,26.41,15.84,11,6,0,33,-1.54,La Niña
+Campinas,SON,1989,91,397.0,24.94,14.94,1,6,1,40,-0.25,Neutro
+Campinas,SON,1990,91,373.8,26.15,16.18,6,22,1,40,0.27,Neutro
+Campinas,SON,1991,91,379.8,26.27,15.78,1,3,1,33,0.83,El Niño
+Campinas,SON,1992,91,353.0,24.51,16.16,0,2,0,50,-0.22,Neutro
+Campinas,SON,1993,91,438.4,26.58,16.58,2,10,1,40,0.2,Neutro
+Campinas,SON,1994,91,317.0,28.19,17.1,21,19,1,33,0.66,El Niño
+Campinas,SON,1995,91,497.7,25.82,15.55,2,2,3,41,-0.97,La Niña
+Campinas,SON,1996,91,549.5,25.16,15.95,0,4,5,38,-0.33,Neutro
+Campinas,SON,1997,91,602.2,27.3,17.12,10,21,5,45,2.24,El Niño
+Campinas,SON,1998,91,421.2,25.6,16.32,1,2,1,43,-1.12,La Niña
+Campinas,SON,1999,91,273.8,25.86,15.15,9,3,0,32,-1.13,La Niña
+Campinas,SON,2000,91,435.6,26.82,17.15,11,16,3,40,-0.54,La Niña
+Campinas,SON,2001,91,377.8,26.49,16.58,5,10,0,38,-0.26,Neutro
+Campinas,SON,2002,91,343.5,27.89,17.22,19,30,2,34,0.99,El Niño
+Campinas,SON,2003,91,311.4,27.35,16.44,13,13,0,30,0.23,Neutro
+Campinas,SON,2004,91,372.9,27.38,16.72,14,11,1,31,0.61,El Niño
+Campinas,SON,2005,91,376.8,26.43,16.91,5,14,0,50,-0.27,Neutro
+Campinas,SON,2006,91,372.2,26.35,16.19,7,9,0,43,0.71,El Niño
+Campinas,SON,2007,91,358.6,28.07,17.14,16,13,2,33,-1.38,La Niña
+Campinas,SON,2008,91,383.0,26.32,16.26,6,10,0,42,-0.36,Neutro
+Campinas,SON,2009,91,432.6,26.75,17.68,0,25,0,49,0.92,El Niño
+Campinas,SON,2010,91,383.5,27.04,16.3,13,8,0,40,-1.54,La Niña
+Campinas,SON,2011,91,371.4,27.2,15.64,11,3,2,31,-0.94,La Niña
+Campinas,SON,2012,91,275.4,28.43,17.06,23,17,1,34,0.28,Neutro
+Campinas,SON,2013,91,355.8,26.6,16.21,7,7,0,38,-0.14,Neutro
+Campinas,SON,2014,91,314.0,29.21,17.38,27,25,1,34,0.51,El Niño
+Campinas,SON,2015,91,476.1,28.69,18.56,26,37,2,47,2.28,El Niño
+Campinas,SON,2016,91,319.6,27.24,16.3,8,12,0,40,-0.51,La Niña
+Campinas,SON,2017,91,275.8,28.59,16.95,21,11,1,33,-0.44,Neutro
+Campinas,SON,2018,91,349.2,26.99,16.66,10,7,1,40,0.82,El Niño
+Campinas,SON,2019,91,225.4,29.59,17.3,37,19,0,34,0.51,El Niño
+Campinas,SON,2020,91,162.9,30.43,17.18,45,17,0,23,-1.0,La Niña
+Campinas,SON,2021,91,347.3,28.61,16.56,27,6,1,30,-0.77,La Niña
+Campinas,SON,2022,91,300.7,26.79,15.29,11,2,0,41,-0.89,La Niña
+Campinas,SON,2023,91,329.0,29.48,18.03,26,30,2,33,1.74,El Niño
+Campinas,SON,2024,91,296.3,30.27,17.81,36,22,1,28,-0.19,Neutro
+Campinas,SON,2025,91,284.4,27.94,16.23,20,8,1,27,-0.57,La Niña
+Campinas,SON,2026,91,613.4,26.0,16.95,4,10,1,63,2.73,El Niño
+Presidente Prudente,SON,1950,91,395.7,27.24,17.95,0,0,1,37,-0.62,La Niña
+Presidente Prudente,SON,1951,91,291.8,28.87,18.93,5,11,0,43,1.03,El Niño
+Presidente Prudente,SON,1952,91,305.5,27.33,18.21,1,0,0,45,0.04,Neutro
+Presidente Prudente,SON,1953,91,627.2,26.92,19.23,0,0,3,51,0.78,El Niño
+Presidente Prudente,SON,1954,91,180.3,30.68,19.75,8,7,0,35,-0.52,La Niña
+Presidente Prudente,SON,1955,91,223.3,30.37,18.85,23,4,0,20,-1.44,La Niña
+Presidente Prudente,SON,1956,91,218.7,28.29,17.83,2,1,1,24,-0.39,Neutro
+Presidente Prudente,SON,1957,91,342.3,27.69,18.37,0,4,2,41,1.15,El Niño
+Presidente Prudente,SON,1958,91,263.6,28.67,18.71,6,7,1,35,0.3,Neutro
+Presidente Prudente,SON,1959,91,273.0,33.25,20.8,46,32,0,34,0.11,Neutro
+Presidente Prudente,SON,1960,91,491.9,31.91,20.15,42,34,3,52,0.08,Neutro
+Presidente Prudente,SON,1961,91,308.4,33.7,21.99,50,46,0,32,-0.22,Neutro
+Presidente Prudente,SON,1962,91,308.2,27.99,17.78,5,1,2,24,-0.25,Neutro
+Presidente Prudente,SON,1963,91,189.5,32.66,21.29,44,31,0,26,1.13,El Niño
+Presidente Prudente,SON,1964,91,391.2,27.41,17.8,5,0,2,39,-0.8,La Niña
+Presidente Prudente,SON,1965,91,256.6,27.98,18.8,2,0,0,35,1.7,El Niño
+Presidente Prudente,SON,1966,91,261.0,27.42,17.92,2,3,0,30,-0.12,Neutro
+Presidente Prudente,SON,1967,91,250.3,30.01,19.7,9,10,1,35,-0.4,Neutro
+Presidente Prudente,SON,1968,91,167.9,30.27,19.3,17,20,1,20,0.5,El Niño
+Presidente Prudente,SON,1969,91,300.6,29.5,19.43,10,11,1,35,0.71,El Niño
+Presidente Prudente,SON,1970,91,237.2,27.89,17.8,0,2,0,31,-0.72,La Niña
+Presidente Prudente,SON,1971,91,310.3,27.96,17.84,2,0,2,35,-0.78,La Niña
+Presidente Prudente,SON,1972,91,429.0,28.06,18.68,2,4,3,36,1.69,El Niño
+Presidente Prudente,SON,1973,91,365.2,27.27,18.11,2,0,1,33,-1.58,La Niña
+Presidente Prudente,SON,1974,91,325.7,28.82,18.07,3,2,1,35,-0.69,La Niña
+Presidente Prudente,SON,1975,91,524.8,28.57,19.23,6,2,3,39,-1.32,La Niña
+Presidente Prudente,SON,1976,91,389.1,26.34,17.06,0,0,0,39,0.79,El Niño
+Presidente Prudente,SON,1977,91,317.5,29.15,19.73,4,11,0,41,0.68,El Niño
+Presidente Prudente,SON,1978,91,286.6,28.68,18.74,2,8,1,31,-0.27,Neutro
+Presidente Prudente,SON,1979,91,401.9,27.41,18.26,1,4,3,37,0.47,Neutro
+Presidente Prudente,SON,1980,91,402.2,27.63,17.9,6,9,1,40,-0.07,Neutro
+Presidente Prudente,SON,1981,91,298.1,28.89,18.65,8,3,1,32,-0.16,Neutro
+Presidente Prudente,SON,1982,91,504.5,28.08,19.17,0,7,3,49,1.82,El Niño
+Presidente Prudente,SON,1983,91,528.5,26.46,18.01,0,0,3,44,-0.76,La Niña
+Presidente Prudente,SON,1984,91,284.0,29.4,18.74,11,12,2,30,-0.62,La Niña
+Presidente Prudente,SON,1985,91,233.7,31.01,19.78,25,13,1,27,-0.3,Neutro
+Presidente Prudente,SON,1986,91,239.8,29.49,18.59,21,18,1,26,0.86,El Niño
+Presidente Prudente,SON,1987,91,332.7,28.99,18.72,9,10,2,33,1.41,El Niño
+Presidente Prudente,SON,1988,91,230.3,29.76,18.97,12,11,1,28,-1.54,La Niña
+Presidente Prudente,SON,1989,91,272.6,27.75,17.64,1,7,1,31,-0.25,Neutro
+Presidente Prudente,SON,1990,91,402.3,28.22,18.63,4,17,3,39,0.27,Neutro
+Presidente Prudente,SON,1991,91,303.5,29.23,19.37,0,9,1,33,0.83,El Niño
+Presidente Prudente,SON,1992,91,464.7,26.63,18.52,0,4,0,46,-0.22,Neutro
+Presidente Prudente,SON,1993,91,380.4,28.85,19.36,1,8,2,33,0.2,Neutro
+Presidente Prudente,SON,1994,91,244.1,30.37,19.92,15,17,0,36,0.66,El Niño
+Presidente Prudente,SON,1995,91,388.8,28.65,18.71,7,2,3,36,-0.97,La Niña
+Presidente Prudente,SON,1996,91,404.7,27.7,18.76,0,10,2,45,-0.33,Neutro
+Presidente Prudente,SON,1997,91,530.2,29.32,20.26,7,26,4,39,2.24,El Niño
+Presidente Prudente,SON,1998,91,538.5,27.53,18.98,0,1,7,35,-1.12,La Niña
+Presidente Prudente,SON,1999,91,244.6,28.78,18.3,9,5,2,27,-1.13,La Niña
+Presidente Prudente,SON,2000,91,470.7,28.52,19.5,8,8,3,46,-0.54,La Niña
+Presidente Prudente,SON,2001,91,425.8,28.47,19.24,2,6,2,39,-0.26,Neutro
+Presidente Prudente,SON,2002,91,241.5,30.55,20.33,18,36,1,29,0.99,El Niño
+Presidente Prudente,SON,2003,91,253.1,29.58,18.87,11,12,0,30,0.23,Neutro
+Presidente Prudente,SON,2004,91,388.9,29.67,19.41,18,14,1,33,0.61,El Niño
+Presidente Prudente,SON,2005,91,419.0,28.18,19.2,1,14,2,45,-0.27,Neutro
+Presidente Prudente,SON,2006,91,244.6,29.11,19.59,9,23,0,34,0.71,El Niño
+Presidente Prudente,SON,2007,91,266.3,30.98,20.48,18,19,0,27,-1.38,La Niña
+Presidente Prudente,SON,2008,91,219.9,29.17,18.85,14,9,0,33,-0.36,Neutro
+Presidente Prudente,SON,2009,91,567.5,28.13,19.97,0,17,1,50,0.92,El Niño
+Presidente Prudente,SON,2010,91,433.6,28.54,18.4,5,3,2,30,-1.54,La Niña
+Presidente Prudente,SON,2011,91,285.4,29.25,18.62,7,6,0,24,-0.94,La Niña
+Presidente Prudente,SON,2012,91,264.6,30.45,20.02,15,27,3,23,0.28,Neutro
+Presidente Prudente,SON,2013,91,304.5,28.84,19.01,3,12,2,28,-0.14,Neutro
+Presidente Prudente,SON,2014,91,360.4,30.66,20.13,17,14,1,32,0.51,El Niño
+Presidente Prudente,SON,2015,91,552.3,29.75,20.45,14,26,3,49,2.28,El Niño
+Presidente Prudente,SON,2016,91,181.3,29.44,18.5,12,16,0,30,-0.51,La Niña
+Presidente Prudente,SON,2017,91,321.0,30.89,19.83,24,14,3,27,-0.44,Neutro
+Presidente Prudente,SON,2018,91,376.2,29.62,19.16,7,10,2,41,0.82,El Niño
+Presidente Prudente,SON,2019,91,144.3,32.92,20.86,43,42,0,19,0.51,El Niño
+Presidente Prudente,SON,2020,91,78.6,34.3,20.64,54,26,0,19,-1.0,La Niña
+Presidente Prudente,SON,2021,91,333.3,31.45,19.59,26,14,1,29,-0.77,La Niña
+Presidente Prudente,SON,2022,91,428.1,28.34,17.36,3,0,2,36,-0.89,La Niña
+Presidente Prudente,SON,2023,91,340.5,33.27,21.04,47,41,1,38,1.74,El Niño
+Presidente Prudente,SON,2024,91,360.2,32.83,20.49,41,20,1,33,-0.19,Neutro
+Presidente Prudente,SON,2025,91,273.3,30.91,19.03,25,10,0,29,-0.57,La Niña
+Presidente Prudente,SON,2026,91,584.2,27.97,18.84,6,11,2,57,2.73,El Niño
+Ribeirao Preto,SON,1950,91,603.3,27.73,18.16,2,0,1,54,-0.62,La Niña
+Ribeirao Preto,SON,1951,91,281.4,30.18,19.13,8,15,0,51,1.03,El Niño
+Ribeirao Preto,SON,1952,91,482.6,27.71,18.31,0,0,0,46,0.04,Neutro
+Ribeirao Preto,SON,1953,91,641.2,27.61,19.12,0,0,2,63,0.78,El Niño
+Ribeirao Preto,SON,1954,91,354.7,30.28,19.27,12,3,0,47,-0.52,La Niña
+Ribeirao Preto,SON,1955,91,263.0,31.0,18.95,28,10,1,32,-1.44,La Niña
+Ribeirao Preto,SON,1956,91,303.0,29.12,18.04,6,1,0,31,-0.39,Neutro
+Ribeirao Preto,SON,1957,91,323.8,29.44,18.65,7,8,1,48,1.15,El Niño
+Ribeirao Preto,SON,1958,91,230.2,30.32,18.99,14,11,0,34,0.3,Neutro
+Ribeirao Preto,SON,1959,91,385.8,33.39,20.02,45,24,0,37,0.11,Neutro
+Ribeirao Preto,SON,1960,91,555.2,32.73,19.99,53,25,3,59,0.08,Neutro
+Ribeirao Preto,SON,1961,91,218.3,35.24,22.75,65,63,0,32,-0.22,Neutro
+Ribeirao Preto,SON,1962,91,388.6,28.44,17.82,4,0,2,41,-0.25,Neutro
+Ribeirao Preto,SON,1963,91,259.0,33.87,21.7,48,45,1,33,1.13,El Niño
+Ribeirao Preto,SON,1964,91,507.2,27.82,18.04,1,1,1,52,-0.8,La Niña
+Ribeirao Preto,SON,1965,91,450.9,29.53,19.42,12,6,2,49,1.7,El Niño
+Ribeirao Preto,SON,1966,91,459.6,28.81,18.17,7,0,1,44,-0.12,Neutro
+Ribeirao Preto,SON,1967,91,389.6,29.76,19.7,5,10,0,44,-0.4,Neutro
+Ribeirao Preto,SON,1968,91,275.9,30.39,19.03,14,19,2,26,0.5,El Niño
+Ribeirao Preto,SON,1969,91,379.1,30.5,19.52,15,5,1,45,0.71,El Niño
+Ribeirao Preto,SON,1970,91,284.8,28.84,17.85,2,1,1,37,-0.72,La Niña
+Ribeirao Preto,SON,1971,91,314.0,28.32,17.74,3,0,0,41,-0.78,La Niña
+Ribeirao Preto,SON,1972,91,560.2,28.58,18.51,1,1,2,51,1.69,El Niño
+Ribeirao Preto,SON,1973,91,449.4,28.15,17.95,4,1,3,39,-1.58,La Niña
+Ribeirao Preto,SON,1974,91,262.9,30.22,18.28,5,2,1,33,-0.69,La Niña
+Ribeirao Preto,SON,1975,91,436.0,29.55,19.32,4,2,2,49,-1.32,La Niña
+Ribeirao Preto,SON,1976,91,483.9,26.98,17.22,0,0,2,51,0.79,El Niño
+Ribeirao Preto,SON,1977,91,495.4,28.79,19.03,0,7,1,53,0.68,El Niño
+Ribeirao Preto,SON,1978,91,435.1,29.35,18.73,3,0,1,43,-0.27,Neutro
+Ribeirao Preto,SON,1979,91,410.1,28.37,18.33,2,6,1,34,0.47,Neutro
+Ribeirao Preto,SON,1980,91,350.8,29.26,18.58,5,10,1,33,-0.07,Neutro
+Ribeirao Preto,SON,1981,91,399.8,29.25,18.79,9,3,1,51,-0.16,Neutro
+Ribeirao Preto,SON,1982,91,505.2,29.1,19.39,0,8,1,52,1.82,El Niño
+Ribeirao Preto,SON,1983,91,629.2,26.9,18.29,0,0,2,59,-0.76,La Niña
+Ribeirao Preto,SON,1984,91,318.4,29.26,18.56,5,15,1,34,-0.62,La Niña
+Ribeirao Preto,SON,1985,91,383.7,30.39,19.2,11,8,1,34,-0.3,Neutro
+Ribeirao Preto,SON,1986,91,193.8,29.75,18.28,11,11,0,24,0.86,El Niño
+Ribeirao Preto,SON,1987,91,364.8,29.94,19.31,10,9,3,40,1.41,El Niño
+Ribeirao Preto,SON,1988,91,289.9,29.94,18.82,10,10,1,39,-1.54,La Niña
+Ribeirao Preto,SON,1989,91,403.2,28.7,17.98,1,2,1,43,-0.25,Neutro
+Ribeirao Preto,SON,1990,91,284.1,29.65,18.9,11,20,0,41,0.27,Neutro
+Ribeirao Preto,SON,1991,91,328.8,29.53,19.11,2,4,0,30,0.83,El Niño
+Ribeirao Preto,SON,1992,91,470.7,26.92,18.58,0,0,1,57,-0.22,Neutro
+Ribeirao Preto,SON,1993,91,363.1,29.58,19.15,0,6,1,39,0.2,Neutro
+Ribeirao Preto,SON,1994,91,283.3,31.13,20.09,17,20,0,37,0.66,El Niño
+Ribeirao Preto,SON,1995,91,497.5,28.86,18.26,2,1,3,40,-0.97,La Niña
+Ribeirao Preto,SON,1996,91,528.8,27.99,18.65,0,2,3,43,-0.33,Neutro
+Ribeirao Preto,SON,1997,91,487.2,30.76,20.0,11,22,2,45,2.24,El Niño
+Ribeirao Preto,SON,1998,91,328.8,29.04,19.32,3,2,1,41,-1.12,La Niña
+Ribeirao Preto,SON,1999,91,208.5,29.3,18.55,12,8,0,28,-1.13,La Niña
+Ribeirao Preto,SON,2000,91,435.5,29.16,19.53,10,11,2,48,-0.54,La Niña
+Ribeirao Preto,SON,2001,91,422.1,29.07,19.02,2,5,0,47,-0.26,Neutro
+Ribeirao Preto,SON,2002,91,293.6,30.64,19.85,21,30,0,36,0.99,El Niño
+Ribeirao Preto,SON,2003,91,249.8,30.39,19.23,11,9,0,33,0.23,Neutro
+Ribeirao Preto,SON,2004,91,395.9,30.06,19.28,7,5,2,34,0.61,El Niño
+Ribeirao Preto,SON,2005,91,343.4,29.89,19.84,9,12,0,46,-0.27,Neutro
+Ribeirao Preto,SON,2006,91,343.0,28.77,18.85,1,4,0,40,0.71,El Niño
+Ribeirao Preto,SON,2007,91,226.6,31.44,20.43,23,27,0,27,-1.38,La Niña
+Ribeirao Preto,SON,2008,91,232.0,30.15,19.25,14,12,0,31,-0.36,Neutro
+Ribeirao Preto,SON,2009,91,451.1,29.31,19.82,0,14,0,50,0.92,El Niño
+Ribeirao Preto,SON,2010,91,399.5,30.21,19.05,10,5,2,41,-1.54,La Niña
+Ribeirao Preto,SON,2011,91,271.2,29.64,18.71,8,3,1,28,-0.94,La Niña
+Ribeirao Preto,SON,2012,91,285.6,31.3,19.98,21,27,3,30,0.28,Neutro
+Ribeirao Preto,SON,2013,91,364.7,29.47,18.93,4,10,1,40,-0.14,Neutro
+Ribeirao Preto,SON,2014,91,344.7,31.58,20.46,26,25,2,31,0.51,El Niño
+Ribeirao Preto,SON,2015,91,432.5,31.4,20.92,19,42,3,37,2.28,El Niño
+Ribeirao Preto,SON,2016,91,309.0,30.38,19.14,7,12,0,38,-0.51,La Niña
+Ribeirao Preto,SON,2017,91,256.4,31.18,19.89,14,10,0,31,-0.44,Neutro
+Ribeirao Preto,SON,2018,91,415.8,29.36,19.43,3,10,1,43,0.82,El Niño
+Ribeirao Preto,SON,2019,91,232.0,32.32,20.59,34,28,1,29,0.51,El Niño
+Ribeirao Preto,SON,2020,91,160.4,33.22,20.2,40,21,0,22,-1.0,La Niña
+Ribeirao Preto,SON,2021,91,412.7,32.04,20.06,33,13,4,34,-0.77,La Niña
+Ribeirao Preto,SON,2022,91,319.7,30.45,18.43,14,2,3,35,-0.89,La Niña
+Ribeirao Preto,SON,2023,91,243.6,32.44,20.74,26,32,1,31,1.74,El Niño
+Ribeirao Preto,SON,2024,91,339.4,32.78,20.73,40,32,2,32,-0.19,Neutro
+Ribeirao Preto,SON,2025,91,304.8,31.31,18.9,21,9,2,28,-0.57,La Niña
+Ribeirao Preto,SON,2026,91,458.5,30.04,19.49,13,17,1,58,2.73,El Niño
+Santos,SON,1950,91,540.4,23.68,18.19,5,4,0,71,-0.62,La Niña
+Santos,SON,1951,91,368.5,24.82,18.66,12,6,0,57,1.03,El Niño
+Santos,SON,1952,91,511.6,23.98,19.13,5,6,1,64,0.04,Neutro
+Santos,SON,1953,91,606.8,24.66,19.54,6,9,1,72,0.78,El Niño
+Santos,SON,1954,91,418.7,24.98,19.56,7,3,0,66,-0.52,La Niña
+Santos,SON,1955,91,301.8,23.77,17.48,6,0,0,46,-1.44,La Niña
+Santos,SON,1956,91,369.7,23.59,17.99,0,0,0,51,-0.39,Neutro
+Santos,SON,1957,91,507.8,23.97,18.84,6,3,0,58,1.15,El Niño
+Santos,SON,1958,91,650.0,25.16,19.37,14,10,1,61,0.3,Neutro
+Santos,SON,1959,91,377.7,25.19,18.49,13,5,1,49,0.11,Neutro
+Santos,SON,1960,91,688.3,25.81,18.91,24,11,1,62,0.08,Neutro
+Santos,SON,1961,91,406.8,26.76,20.36,18,20,0,51,-0.22,Neutro
+Santos,SON,1962,91,419.5,23.58,18.31,5,4,0,56,-0.25,Neutro
+Santos,SON,1963,91,533.0,25.98,19.84,14,15,0,45,1.13,El Niño
+Santos,SON,1964,91,542.4,23.85,18.38,5,2,0,64,-0.8,La Niña
+Santos,SON,1965,91,523.7,25.39,19.66,8,14,0,54,1.7,El Niño
+Santos,SON,1966,91,650.9,24.07,18.53,9,5,1,62,-0.12,Neutro
+Santos,SON,1967,91,441.3,25.48,19.75,13,11,0,58,-0.4,Neutro
+Santos,SON,1968,91,323.9,24.66,18.69,7,8,1,32,0.5,El Niño
+Santos,SON,1969,91,459.9,24.74,18.99,14,8,0,53,0.71,El Niño
+Santos,SON,1970,91,364.5,23.44,18.19,2,1,0,48,-0.72,La Niña
+Santos,SON,1971,91,363.1,23.45,17.98,4,0,0,48,-0.78,La Niña
+Santos,SON,1972,91,542.2,24.69,19.23,7,15,0,56,1.69,El Niño
+Santos,SON,1973,91,587.3,23.44,18.01,2,1,1,54,-1.58,La Niña
+Santos,SON,1974,91,499.0,24.26,18.39,10,7,0,53,-0.69,La Niña
+Santos,SON,1975,91,565.9,24.09,18.91,8,5,0,62,-1.32,La Niña
+Santos,SON,1976,91,559.2,24.11,18.56,7,7,1,54,0.79,El Niño
+Santos,SON,1977,91,627.1,25.19,19.91,5,13,0,57,0.68,El Niño
+Santos,SON,1978,91,473.6,25.13,19.14,8,10,1,47,-0.27,Neutro
+Santos,SON,1979,91,592.7,24.68,19.01,13,7,2,47,0.47,Neutro
+Santos,SON,1980,91,501.3,24.02,18.42,10,13,0,50,-0.07,Neutro
+Santos,SON,1981,91,473.4,24.68,18.8,11,9,0,55,-0.16,Neutro
+Santos,SON,1982,91,511.0,25.41,19.63,15,19,0,54,1.82,El Niño
+Santos,SON,1983,91,711.9,24.2,19.04,7,11,1,56,-0.76,La Niña
+Santos,SON,1984,91,558.0,24.24,18.56,8,6,1,49,-0.62,La Niña
+Santos,SON,1985,91,335.9,24.44,18.66,3,4,0,40,-0.3,Neutro
+Santos,SON,1986,91,408.4,25.03,19.06,15,10,0,37,0.86,El Niño
+Santos,SON,1987,91,524.8,24.31,18.75,6,5,0,52,1.41,El Niño
+Santos,SON,1988,91,449.7,24.3,18.78,10,5,0,49,-1.54,La Niña
+Santos,SON,1989,91,408.4,23.72,18.15,7,5,0,55,-0.25,Neutro
+Santos,SON,1990,91,433.7,25.03,19.07,8,17,1,48,0.27,Neutro
+Santos,SON,1991,91,357.8,24.55,18.57,9,7,0,43,0.83,El Niño
+Santos,SON,1992,91,674.8,23.96,18.81,11,5,2,58,-0.22,Neutro
+Santos,SON,1993,91,435.2,25.26,19.44,15,17,0,43,0.2,Neutro
+Santos,SON,1994,91,408.6,25.32,19.47,13,20,1,50,0.66,El Niño
+Santos,SON,1995,91,582.4,24.64,18.75,13,5,0,52,-0.97,La Niña
+Santos,SON,1996,91,593.8,23.99,18.53,4,5,0,53,-0.33,Neutro
+Santos,SON,1997,91,591.7,25.57,19.66,14,17,2,56,2.24,El Niño
+Santos,SON,1998,91,535.1,24.4,19.11,8,5,0,57,-1.12,La Niña
+Santos,SON,1999,91,388.5,23.93,18.07,6,1,0,47,-1.13,La Niña
+Santos,SON,2000,91,529.6,25.05,19.54,13,14,2,56,-0.54,La Niña
+Santos,SON,2001,91,344.7,24.68,19.18,3,10,0,47,-0.26,Neutro
+Santos,SON,2002,91,402.4,25.83,19.71,17,19,0,48,0.99,El Niño
+Santos,SON,2003,91,457.5,24.81,19.05,14,9,1,47,0.23,Neutro
+Santos,SON,2004,91,415.4,25.27,19.36,11,9,0,52,0.61,El Niño
+Santos,SON,2005,91,536.5,24.65,19.49,8,12,0,67,-0.27,Neutro
+Santos,SON,2006,91,531.0,24.59,18.98,8,10,0,49,0.71,El Niño
+Santos,SON,2007,91,341.7,25.14,19.3,6,8,0,38,-1.38,La Niña
+Santos,SON,2008,91,573.2,24.24,19.01,4,1,1,68,-0.36,Neutro
+Santos,SON,2009,91,595.5,25.92,20.56,19,26,0,57,0.92,El Niño
+Santos,SON,2010,91,441.8,24.31,18.55,6,2,0,51,-1.54,La Niña
+Santos,SON,2011,91,396.9,23.75,17.83,5,2,3,38,-0.94,La Niña
+Santos,SON,2012,91,313.2,25.25,19.32,10,11,0,43,0.28,Neutro
+Santos,SON,2013,91,573.1,24.93,18.86,11,6,2,46,-0.14,Neutro
+Santos,SON,2014,91,292.8,25.51,19.43,9,10,0,38,0.51,El Niño
+Santos,SON,2015,91,644.4,26.07,20.64,13,29,1,58,2.28,El Niño
+Santos,SON,2016,91,492.9,24.42,19.14,8,9,1,56,-0.51,La Niña
+Santos,SON,2017,91,290.8,25.28,19.61,8,10,0,43,-0.44,Neutro
+Santos,SON,2018,91,535.2,24.41,19.6,4,6,0,61,0.82,El Niño
+Santos,SON,2019,91,425.5,24.63,19.9,5,14,0,51,0.51,El Niño
+Santos,SON,2020,91,404.2,24.94,19.81,6,13,0,44,-1.0,La Niña
+Santos,SON,2021,91,377.1,24.17,19.24,4,4,0,53,-0.77,La Niña
+Santos,SON,2022,91,501.0,24.09,18.53,4,5,0,60,-0.89,La Niña
+Santos,SON,2023,91,477.5,26.61,20.77,20,27,0,50,1.74,El Niño
+Santos,SON,2024,91,418.8,25.06,19.81,7,15,0,47,-0.19,Neutro
+Santos,SON,2025,91,430.2,24.37,18.27,5,0,0,49,-0.57,La Niña
+Santos,SON,2026,91,836.8,24.71,19.8,7,18,0,75,2.73,El Niño
+Sao Jose dos Campos,SON,1950,91,433.2,23.92,15.06,3,3,0,56,-0.62,La Niña
+Sao Jose dos Campos,SON,1951,91,300.3,26.27,15.85,15,7,0,49,1.03,El Niño
+Sao Jose dos Campos,SON,1952,91,351.8,24.65,16.06,1,2,1,53,0.04,Neutro
+Sao Jose dos Campos,SON,1953,91,447.8,25.26,16.78,0,10,0,56,0.78,El Niño
+Sao Jose dos Campos,SON,1954,91,321.1,26.23,16.68,10,7,0,52,-0.52,La Niña
+Sao Jose dos Campos,SON,1955,91,216.0,26.61,14.97,21,3,0,36,-1.44,La Niña
+Sao Jose dos Campos,SON,1956,91,281.4,25.23,15.11,6,0,2,32,-0.39,Neutro
+Sao Jose dos Campos,SON,1957,91,393.1,25.23,16.17,4,6,1,53,1.15,El Niño
+Sao Jose dos Campos,SON,1958,91,363.6,25.9,15.96,9,13,2,43,0.3,Neutro
+Sao Jose dos Campos,SON,1959,91,219.0,28.91,15.91,39,12,0,33,0.11,Neutro
+Sao Jose dos Campos,SON,1960,91,459.3,28.41,16.05,36,10,0,53,0.08,Neutro
+Sao Jose dos Campos,SON,1961,91,291.1,30.92,18.27,50,34,0,43,-0.22,Neutro
+Sao Jose dos Campos,SON,1962,91,320.8,24.13,15.1,2,1,1,45,-0.25,Neutro
+Sao Jose dos Campos,SON,1963,91,291.4,28.57,17.46,37,18,1,41,1.13,El Niño
+Sao Jose dos Campos,SON,1964,91,411.7,24.18,15.3,0,0,0,57,-0.8,La Niña
+Sao Jose dos Campos,SON,1965,91,368.5,26.46,16.65,8,8,0,51,1.7,El Niño
+Sao Jose dos Campos,SON,1966,91,375.1,24.55,15.49,7,4,0,46,-0.12,Neutro
+Sao Jose dos Campos,SON,1967,91,381.1,26.15,16.53,11,5,1,51,-0.4,Neutro
+Sao Jose dos Campos,SON,1968,91,252.3,26.16,15.66,13,15,1,26,0.5,El Niño
+Sao Jose dos Campos,SON,1969,91,348.4,26.28,16.42,13,8,0,44,0.71,El Niño
+Sao Jose dos Campos,SON,1970,91,302.3,24.24,15.24,2,2,0,43,-0.72,La Niña
+Sao Jose dos Campos,SON,1971,91,283.6,24.61,15.16,4,0,0,39,-0.78,La Niña
+Sao Jose dos Campos,SON,1972,91,449.2,25.27,16.17,8,12,3,53,1.69,El Niño
+Sao Jose dos Campos,SON,1973,91,435.6,23.87,15.02,2,1,2,46,-1.58,La Niña
+Sao Jose dos Campos,SON,1974,91,339.8,25.85,15.47,10,7,1,44,-0.69,La Niña
+Sao Jose dos Campos,SON,1975,91,424.4,25.51,16.35,5,6,2,51,-1.32,La Niña
+Sao Jose dos Campos,SON,1976,91,457.9,24.01,15.33,1,3,1,46,0.79,El Niño
+Sao Jose dos Campos,SON,1977,91,494.1,25.76,16.94,6,15,2,49,0.68,El Niño
+Sao Jose dos Campos,SON,1978,91,367.1,26.09,15.82,7,6,1,40,-0.27,Neutro
+Sao Jose dos Campos,SON,1979,91,371.2,24.79,15.9,4,12,1,43,0.47,Neutro
+Sao Jose dos Campos,SON,1980,91,298.1,24.46,15.32,6,8,0,45,-0.07,Neutro
+Sao Jose dos Campos,SON,1981,91,317.8,25.33,15.75,8,9,0,48,-0.16,Neutro
+Sao Jose dos Campos,SON,1982,91,336.2,25.55,16.54,4,24,0,48,1.82,El Niño
+Sao Jose dos Campos,SON,1983,91,542.7,24.06,15.98,0,7,2,47,-0.76,La Niña
+Sao Jose dos Campos,SON,1984,91,306.6,25.56,15.78,8,11,1,32,-0.62,La Niña
+Sao Jose dos Campos,SON,1985,91,294.6,26.12,15.91,9,6,0,31,-0.3,Neutro
+Sao Jose dos Campos,SON,1986,91,292.4,25.73,15.68,16,14,1,27,0.86,El Niño
+Sao Jose dos Campos,SON,1987,91,391.6,24.9,16.04,4,7,2,44,1.41,El Niño
+Sao Jose dos Campos,SON,1988,91,253.3,25.28,15.61,13,6,1,40,-1.54,La Niña
+Sao Jose dos Campos,SON,1989,91,284.5,24.06,14.85,3,3,0,37,-0.25,Neutro
+Sao Jose dos Campos,SON,1990,91,335.7,25.82,16.14,11,21,1,40,0.27,Neutro
+Sao Jose dos Campos,SON,1991,91,287.5,25.44,15.65,4,4,0,35,0.83,El Niño
+Sao Jose dos Campos,SON,1992,91,350.6,24.15,16.08,0,3,1,48,-0.22,Neutro
+Sao Jose dos Campos,SON,1993,91,354.0,26.1,16.56,7,17,1,45,0.2,Neutro
+Sao Jose dos Campos,SON,1994,91,246.2,27.17,16.91,28,25,1,40,0.66,El Niño
+Sao Jose dos Campos,SON,1995,91,440.0,24.9,15.63,5,2,4,40,-0.97,La Niña
+Sao Jose dos Campos,SON,1996,91,484.7,24.37,15.66,0,6,4,47,-0.33,Neutro
+Sao Jose dos Campos,SON,1997,91,517.1,26.96,17.23,20,26,4,43,2.24,El Niño
+Sao Jose dos Campos,SON,1998,91,299.8,24.94,16.05,2,1,1,44,-1.12,La Niña
+Sao Jose dos Campos,SON,1999,91,228.3,24.86,14.89,10,1,0,39,-1.13,La Niña
+Sao Jose dos Campos,SON,2000,91,431.7,26.15,16.92,9,15,3,42,-0.54,La Niña
+Sao Jose dos Campos,SON,2001,91,274.0,25.88,16.2,7,11,0,40,-0.26,Neutro
+Sao Jose dos Campos,SON,2002,91,272.5,27.28,16.73,23,25,1,37,0.99,El Niño
+Sao Jose dos Campos,SON,2003,91,286.9,25.8,15.99,8,8,0,36,0.23,Neutro
+Sao Jose dos Campos,SON,2004,91,365.6,26.47,16.37,15,14,1,39,0.61,El Niño
+Sao Jose dos Campos,SON,2005,91,316.0,25.69,16.67,8,14,0,50,-0.27,Neutro
+Sao Jose dos Campos,SON,2006,91,345.0,25.17,15.83,7,13,0,44,0.71,El Niño
+Sao Jose dos Campos,SON,2007,91,272.4,27.35,16.61,17,12,1,33,-1.38,La Niña
+Sao Jose dos Campos,SON,2008,91,368.6,25.1,16.09,8,9,0,51,-0.36,Neutro
+Sao Jose dos Campos,SON,2009,91,363.3,26.52,17.77,9,27,0,50,0.92,El Niño
+Sao Jose dos Campos,SON,2010,91,319.7,25.67,15.82,11,6,1,41,-1.54,La Niña
+Sao Jose dos Campos,SON,2011,91,265.7,25.72,14.95,8,2,2,29,-0.94,La Niña
+Sao Jose dos Campos,SON,2012,91,242.1,27.3,16.68,18,18,0,32,0.28,Neutro
+Sao Jose dos Campos,SON,2013,91,338.3,25.7,15.81,9,10,0,42,-0.14,Neutro
+Sao Jose dos Campos,SON,2014,91,254.5,27.86,16.6,23,23,1,30,0.51,El Niño
+Sao Jose dos Campos,SON,2015,91,453.3,27.5,18.02,23,35,0,50,2.28,El Niño
+Sao Jose dos Campos,SON,2016,91,354.4,25.77,16.42,10,11,2,35,-0.51,La Niña
+Sao Jose dos Campos,SON,2017,91,225.8,28.56,16.51,25,12,1,34,-0.44,Neutro
+Sao Jose dos Campos,SON,2018,91,375.0,26.19,16.47,8,9,0,50,0.82,El Niño
+Sao Jose dos Campos,SON,2019,91,227.3,28.88,17.41,39,24,0,36,0.51,El Niño
+Sao Jose dos Campos,SON,2020,91,247.2,29.62,17.06,44,19,1,28,-1.0,La Niña
+Sao Jose dos Campos,SON,2021,91,296.9,28.69,16.51,33,8,1,35,-0.77,La Niña
+Sao Jose dos Campos,SON,2022,91,416.5,26.25,15.3,10,4,0,52,-0.89,La Niña
+Sao Jose dos Campos,SON,2023,91,372.7,29.49,17.9,39,27,1,42,1.74,El Niño
+Sao Jose dos Campos,SON,2024,91,231.7,29.85,17.22,45,15,1,33,-0.19,Neutro
+Sao Jose dos Campos,SON,2025,91,308.2,26.67,15.47,9,0,1,30,-0.57,La Niña
+Sao Jose dos Campos,SON,2026,91,730.9,26.29,17.0,14,17,3,67,2.73,El Niño
+Sao Paulo,SON,1950,91,437.3,22.73,14.45,2,2,1,58,-0.62,La Niña
+Sao Paulo,SON,1951,91,366.4,24.93,15.36,15,9,0,48,1.03,El Niño
+Sao Paulo,SON,1952,91,368.0,23.32,15.52,0,3,2,52,0.04,Neutro
+Sao Paulo,SON,1953,91,498.4,23.96,16.13,0,8,1,60,0.78,El Niño
+Sao Paulo,SON,1954,91,323.7,24.81,16.06,7,4,0,51,-0.52,La Niña
+Sao Paulo,SON,1955,91,250.9,24.86,14.28,13,0,0,36,-1.44,La Niña
+Sao Paulo,SON,1956,91,246.7,23.87,14.38,3,0,1,33,-0.39,Neutro
+Sao Paulo,SON,1957,91,506.1,23.91,15.35,5,2,2,50,1.15,El Niño
+Sao Paulo,SON,1958,91,456.5,24.4,15.67,7,9,3,48,0.3,Neutro
+Sao Paulo,SON,1959,91,277.9,27.05,15.21,31,7,1,36,0.11,Neutro
+Sao Paulo,SON,1960,91,536.3,26.77,15.52,30,9,0,58,0.08,Neutro
+Sao Paulo,SON,1961,91,301.3,29.29,17.83,44,32,1,44,-0.22,Neutro
+Sao Paulo,SON,1962,91,303.3,22.98,14.52,3,2,0,46,-0.25,Neutro
+Sao Paulo,SON,1963,91,335.6,27.36,17.05,34,19,1,40,1.13,El Niño
+Sao Paulo,SON,1964,91,444.6,22.99,14.78,1,0,0,55,-0.8,La Niña
+Sao Paulo,SON,1965,91,416.8,25.26,16.13,10,11,2,50,1.7,El Niño
+Sao Paulo,SON,1966,91,444.0,23.2,14.91,5,5,0,45,-0.12,Neutro
+Sao Paulo,SON,1967,91,356.7,24.89,16.16,13,8,0,57,-0.4,Neutro
+Sao Paulo,SON,1968,91,262.4,24.87,15.08,13,14,2,27,0.5,El Niño
+Sao Paulo,SON,1969,91,385.0,25.01,15.93,15,11,0,46,0.71,El Niño
+Sao Paulo,SON,1970,91,286.6,23.13,14.47,2,3,1,44,-0.72,La Niña
+Sao Paulo,SON,1971,91,313.7,23.3,14.42,4,0,0,51,-0.78,La Niña
+Sao Paulo,SON,1972,91,502.7,23.84,15.64,7,11,3,48,1.69,El Niño
+Sao Paulo,SON,1973,91,501.6,22.54,14.17,1,2,4,49,-1.58,La Niña
+Sao Paulo,SON,1974,91,383.9,24.64,14.76,11,1,2,44,-0.69,La Niña
+Sao Paulo,SON,1975,91,494.7,24.17,15.73,4,6,0,52,-1.32,La Niña
+Sao Paulo,SON,1976,91,488.8,22.8,14.53,1,1,3,53,0.79,El Niño
+Sao Paulo,SON,1977,91,464.1,24.41,16.23,4,8,2,50,0.68,El Niño
+Sao Paulo,SON,1978,91,389.2,24.85,15.29,6,9,2,40,-0.27,Neutro
+Sao Paulo,SON,1979,91,462.4,23.5,15.18,7,9,3,45,0.47,Neutro
+Sao Paulo,SON,1980,91,344.8,22.89,14.55,6,12,0,45,-0.07,Neutro
+Sao Paulo,SON,1981,91,371.4,23.91,15.01,6,7,0,51,-0.16,Neutro
+Sao Paulo,SON,1982,91,406.5,24.36,15.89,5,15,1,50,1.82,El Niño
+Sao Paulo,SON,1983,91,591.6,22.69,15.3,0,8,3,49,-0.76,La Niña
+Sao Paulo,SON,1984,91,363.4,24.21,15.16,9,11,2,35,-0.62,La Niña
+Sao Paulo,SON,1985,91,248.6,25.36,15.22,11,7,0,32,-0.3,Neutro
+Sao Paulo,SON,1986,91,253.7,24.35,15.13,17,15,1,26,0.86,El Niño
+Sao Paulo,SON,1987,91,429.2,23.64,15.15,6,6,1,42,1.41,El Niño
+Sao Paulo,SON,1988,91,327.9,23.82,15.01,13,6,0,44,-1.54,La Niña
+Sao Paulo,SON,1989,91,356.9,22.63,14.21,2,6,2,37,-0.25,Neutro
+Sao Paulo,SON,1990,91,375.8,24.57,15.57,12,21,2,49,0.27,Neutro
+Sao Paulo,SON,1991,91,328.8,24.14,15.02,6,3,1,35,0.83,El Niño
+Sao Paulo,SON,1992,91,345.9,22.81,15.35,0,7,0,51,-0.22,Neutro
+Sao Paulo,SON,1993,91,392.4,24.8,15.94,9,15,0,36,0.2,Neutro
+Sao Paulo,SON,1994,91,282.8,25.96,16.39,24,24,1,38,0.66,El Niño
+Sao Paulo,SON,1995,91,438.0,23.76,15.1,7,2,1,46,-0.97,La Niña
+Sao Paulo,SON,1996,91,501.5,23.29,15.11,0,6,3,49,-0.33,Neutro
+Sao Paulo,SON,1997,91,570.9,25.6,16.44,18,14,4,47,2.24,El Niño
+Sao Paulo,SON,1998,91,362.0,23.52,15.54,3,2,1,46,-1.12,La Niña
+Sao Paulo,SON,1999,91,283.6,23.32,14.17,12,1,0,35,-1.13,La Niña
+Sao Paulo,SON,2000,91,455.3,24.84,16.31,11,11,3,50,-0.54,La Niña
+Sao Paulo,SON,2001,91,290.1,24.42,15.68,4,8,0,38,-0.26,Neutro
+Sao Paulo,SON,2002,91,296.0,26.03,16.22,22,24,0,39,0.99,El Niño
+Sao Paulo,SON,2003,91,308.2,24.74,15.45,11,7,0,37,0.23,Neutro
+Sao Paulo,SON,2004,91,310.2,25.35,15.86,15,12,0,39,0.61,El Niño
+Sao Paulo,SON,2005,91,363.0,24.13,16.03,8,12,0,53,-0.27,Neutro
+Sao Paulo,SON,2006,91,392.1,23.97,15.21,7,9,0,47,0.71,El Niño
+Sao Paulo,SON,2007,91,298.1,26.06,16.03,18,12,2,38,-1.38,La Niña
+Sao Paulo,SON,2008,91,384.8,23.77,15.31,8,2,1,53,-0.36,Neutro
+Sao Paulo,SON,2009,91,438.4,25.01,17.09,7,23,0,48,0.92,El Niño
+Sao Paulo,SON,2010,91,376.9,24.27,15.28,13,8,1,43,-1.54,La Niña
+Sao Paulo,SON,2011,91,308.3,24.39,14.44,9,2,3,30,-0.94,La Niña
+Sao Paulo,SON,2012,91,295.0,25.84,16.06,20,14,1,30,0.28,Neutro
+Sao Paulo,SON,2013,91,381.0,24.32,15.22,10,7,1,38,-0.14,Neutro
+Sao Paulo,SON,2014,91,259.7,26.35,15.97,22,14,0,35,0.51,El Niño
+Sao Paulo,SON,2015,91,542.5,26.17,17.46,21,28,5,49,2.28,El Niño
+Sao Paulo,SON,2016,91,386.9,24.16,15.43,9,12,2,42,-0.51,La Niña
+Sao Paulo,SON,2017,91,206.5,26.3,15.56,18,4,0,33,-0.44,Neutro
+Sao Paulo,SON,2018,91,360.9,24.25,15.43,10,4,0,49,0.82,El Niño
+Sao Paulo,SON,2019,91,211.4,26.22,16.11,28,10,0,31,0.51,El Niño
+Sao Paulo,SON,2020,91,253.3,27.01,15.8,31,8,1,31,-1.0,La Niña
+Sao Paulo,SON,2021,91,229.6,25.54,15.2,15,5,0,35,-0.77,La Niña
+Sao Paulo,SON,2022,91,416.8,23.79,14.05,8,2,0,51,-0.89,La Niña
+Sao Paulo,SON,2023,91,375.0,27.69,16.85,35,23,1,47,1.74,El Niño
+Sao Paulo,SON,2024,91,305.0,27.6,16.42,32,17,1,37,-0.19,Neutro
+Sao Paulo,SON,2025,91,323.3,25.75,15.43,19,7,0,37,-0.57,La Niña
+Sao Paulo,SON,2026,91,714.9,25.03,16.44,15,16,2,66,2.73,El Niño

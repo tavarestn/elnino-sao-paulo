@@ -1,0 +1,127 @@
+{
+  "data_ate": "2026-12-26",
+  "oni_ultimo": {
+    "estacao": "SON 2026",
+    "valor": 2.73
+  },
+  "maiores_el_ninos": [
+    {
+      "start": "2026-05",
+      "end": "2026-10",
+      "peak_oni": 2.73,
+      "peak_season": "SON 2026",
+      "ongoing": true
+    },
+    {
+      "start": "2014-10",
+      "end": "2016-05",
+      "peak_oni": 2.59,
+      "peak_season": "NDJ 2015",
+      "ongoing": false
+    },
+    {
+      "start": "1997-05",
+      "end": "1998-04",
+      "peak_oni": 2.37,
+      "peak_season": "NDJ 1997",
+      "ongoing": false
+    },
+    {
+      "start": "1982-05",
+      "end": "1983-06",
+      "peak_oni": 2.14,
+      "peak_season": "DJF 1983",
+      "ongoing": false
+    },
+    {
+      "start": "2023-06",
+      "end": "2024-04",
+      "peak_oni": 1.99,
+      "peak_season": "NDJ 2023",
+      "ongoing": false
+    }
+  ],
+  "primavera": {
+    "ano": 2026,
+    "cidades_recorde_dias_com_chuva": 5,
+    "cidades_recorde_chuva_total": 3,
+    "por_cidade": [
+      {
+        "city": "Campinas",
+        "rain": 613.4,
+        "rain_rank": 3,
+        "rainy_days": 63,
+        "rainy_days_rank": 1,
+        "heavy_rain_days": 1,
+        "heavy_rain_days_rank": 19
+      },
+      {
+        "city": "Presidente Prudente",
+        "rain": 584.2,
+        "rain_rank": 2,
+        "rainy_days": 57,
+        "rainy_days_rank": 1,
+        "heavy_rain_days": 2,
+        "heavy_rain_days_rank": 16
+      },
+      {
+        "city": "Ribeirao Preto",
+        "rain": 458.5,
+        "rain_rank": 16,
+        "rainy_days": 58,
+        "rainy_days_rank": 4,
+        "heavy_rain_days": 1,
+        "heavy_rain_days_rank": 25
+      },
+      {
+        "city": "Santos",
+        "rain": 836.8,
+        "rain_rank": 1,
+        "rainy_days": 75,
+        "rainy_days_rank": 1,
+        "heavy_rain_days": 0,
+        "heavy_rain_days_rank": 25
+      },
+      {
+        "city": "Sao Jose dos Campos",
+        "rain": 730.9,
+        "rain_rank": 1,
+        "rainy_days": 67,
+        "rainy_days_rank": 1,
+        "heavy_rain_days": 3,
+        "heavy_rain_days_rank": 4
+      },
+      {
+        "city": "Sao Paulo",
+        "rain": 714.9,
+        "rain_rank": 1,
+        "rainy_days": 66,
+        "rainy_days_rank": 1,
+        "heavy_rain_days": 2,
+        "heavy_rain_days_rank": 12
+      }
+    ]
+  },
+  "el_nino_forte_primavera_acima_da_mediana": [
+    33,
+    36
+  ],
+  "el_nino_forte_verao_acima_da_mediana": [
+    23,
+    42
+  ],
+  "dias_calor_verao_por_fase_e_periodo": {
+    "El Niño": {
+      "1951-1988": 10.7,
+      "1989-2026": 17.6
+    },
+    "La Niña": {
+      "1951-1988": 10.3,
+      "1989-2026": 10.2
+    },
+    "Neutro": {
+      "1951-1988": 4.7,
+      "1989-2026": 15.5
+    }
+  }
+}
