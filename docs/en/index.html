@@ -12,7 +12,7 @@
 <meta name="description" content="Interactive, open-data look at São Paulo state: what the record 2026 El Niño changes, what long-term warming already changed, what to expect this summer, who loses power in storms, and what can be done.">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly-basic.min.js"></script>
 <style>
-  :root { --bg:#0d2619; --lime:#c5f03a; --ink:#f4f7f1; --muted:#b7c4b9; --card:#13331f; --line:#2a4a35; --warm:#f08a4b; --cold:#7aa7ff; }
+  :root { --bg:#FAFAF7; --lime:#111111; --ink:#111111; --muted:#8A8A8F; --card:#FFFFFF; --line:#D8D8D2; --warm:#f08a4b; --cold:#7aa7ff; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
   header, main, footer { max-width:960px; margin:0 auto; padding:0 18px; }
@@ -31,7 +31,7 @@
   section { margin:56px 0; scroll-margin-top:16px; }
   section > p { color:var(--muted); max-width:760px; }
   .controls { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; align-items:center; }
-  select, input[type=search] { background:#0a1f14; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:.95rem; }
+  select, input[type=search] { background:#FFFFFF; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:.95rem; }
   input[type=range] { width:220px; accent-color:var(--lime); }
   .chart { background:#fff; border-radius:12px; min-height:340px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
@@ -50,7 +50,7 @@
   .actions .card h3 { margin-top:0; }
   .actions ul { padding-left:18px; margin:6px 0 0; }
   .actions li { margin:6px 0; color:var(--ink); }
-  .tag { display:inline-block; font-size:.72rem; padding:2px 8px; border-radius:10px; background:#24452f; color:var(--lime); margin-left:6px; }
+  .tag { display:inline-block; font-size:.72rem; padding:2px 8px; border-radius:10px; background:#111111; color:#FAFAF7; margin-left:6px; }
   a { color:var(--lime); }
   footer { padding:28px 18px 56px; color:var(--muted); font-size:.88rem; }
 </style>
@@ -206,14 +206,14 @@ function drawHistory() {
     {type:"bar", x:xs, y:ys, marker:{color:r.map(d=>PHASE_COLOR[d.phase])},
      text:r.map(d=>PHASE_EN[d.phase] + ", ONI " + d.oni), hovertemplate:"%{x}: %{y}<br>%{text}<extra></extra>"},
     {type:"scatter", mode:"lines", x:[xs[0], xs[xs.length-1]], y:[t.a+t.b*xs[0], t.a+t.b*xs[xs.length-1]],
-     line:{color:"#0d2619", width:2}, hoverinfo:"skip"}],
+     line:{color:"#FAFAF7", width:2}, hoverinfo:"skip"}],
     {margin:{t:30,r:10,b:40,l:50}, showlegend:false, title:{text:cityName(city) + ": " + LABEL[ind], x:0, font:{size:15}},
      yaxis:{title:LABEL[ind]}}, CFG);
   const per = t.b*10;
   $("historyNote").textContent = `Trend: ${per >= 0 ? "+" : ""}${ind === "tmax" ? per.toFixed(2) + " °C" : per.toFixed(1)} per decade (${xs[0]}-${xs[xs.length-1]}).`;
   Plotly.react("scatter", [{type:"scatter", mode:"markers", x:r.map(d=>d.oni), y:ys,
      marker:{color:r.map(d=>PHASE_COLOR[d.phase]), size:r.map(d=>d.year === xs[xs.length-1] ? 13 : 8),
-             line:{color:"#0d2619", width:r.map(d=>d.year === xs[xs.length-1] ? 2 : 0)}},
+             line:{color:"#FAFAF7", width:r.map(d=>d.year === xs[xs.length-1] ? 2 : 0)}},
      text:xs, hovertemplate:"%{text}: %{y}<br>ONI %{x}<extra></extra>"}],
     {margin:{t:10,r:10,b:45,l:50}, xaxis:{title:"El Niño index (ONI, °C)"}, yaxis:{title:LABEL[ind]}}, CFG);
 }
